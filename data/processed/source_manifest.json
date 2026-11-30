@@ -1,0 +1,289 @@
+{
+  "allowlist_count": 16,
+  "missing_count": 0,
+  "sources": [
+    {
+      "source_id": "stallings_7e",
+      "source_title": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings",
+      "source_type": "primary_textbook",
+      "path": "/mnt/d/College/Semester 5/Crypto/Books/Cryptography and Network Security- Principles and Practice-7th edition.pdf",
+      "symlink_name": "stallings_cns_7e.pdf",
+      "format": "pdf",
+      "body_pdf_pages": [
+        20,
+        744
+      ],
+      "retrieval_priority": 1.25,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 12125954,
+      "raw_symlink": "data/raw/stallings_cns_7e.pdf"
+    },
+    {
+      "source_id": "cseg3040_syllabus",
+      "source_title": "UPES CSEG3040 Cryptography and Network Security Syllabus",
+      "source_type": "course_syllabus",
+      "path": "/mnt/d/College/Semester 5/Crypto/Syllabus_CSEG3040_CNS.pdf",
+      "symlink_name": "cseg3040_syllabus.pdf",
+      "format": "pdf",
+      "body_pdf_pages": [
+        1,
+        4
+      ],
+      "retrieval_priority": 1.15,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 192982,
+      "raw_symlink": "data/raw/cseg3040_syllabus.pdf"
+    },
+    {
+      "source_id": "cseg3040_course_plan",
+      "source_title": "UPES CSEG3040 Course Plan (B25-26-27)",
+      "source_type": "course_plan",
+      "path": "/mnt/d/College/Semester 5/Crypto/Course Plan_B25-26-27_Cryptography and Network Security_CSEG3040.docx",
+      "symlink_name": "cseg3040_course_plan.docx",
+      "format": "docx",
+      "retrieval_priority": 1.15,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 125893,
+      "raw_symlink": "data/raw/cseg3040_course_plan.docx"
+    },
+    {
+      "source_id": "notes_secure_comm",
+      "source_title": "Teacher Notes: Secure Communication Principles",
+      "source_type": "course_notes",
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Additional/1. Secure_Communication_Principles.pdf",
+      "symlink_name": "notes_1_secure_comm.pdf",
+      "format": "pdf",
+      "retrieval_priority": 1.15,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 196273,
+      "raw_symlink": "data/raw/notes_1_secure_comm.pdf"
+    },
+    {
+      "source_id": "notes_auth_access",
+      "source_title": "Teacher Notes: Authentication and Access Control",
+      "source_type": "course_notes",
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Additional/2. Authentication_and_Access_Control.pdf",
+      "symlink_name": "notes_2_auth_access.pdf",
+      "format": "pdf",
+      "retrieval_priority": 1.15,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 181187,
+      "raw_symlink": "data/raw/notes_2_auth_access.pdf"
+    },
+    {
+      "source_id": "notes_attacks_vpn",
+      "source_title": "Teacher Notes: Network Attacks and Virtual Private Network",
+      "source_type": "course_notes",
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Additional/3. Network Attacks and Virtual Private Network.pdf",
+      "symlink_name": "notes_3_attacks_vpn.pdf",
+      "format": "pdf",
+      "retrieval_priority": 1.15,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 269722,
+      "raw_symlink": "data/raw/notes_3_attacks_vpn.pdf"
+    },
+    {
+      "source_id": "notes_ldap",
+      "source_title": "Teacher Notes: Directory Authentication Service - LDAP",
+      "source_type": "course_notes",
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Additional/Directory authentication service \u2013 LDAP.pdf",
+      "symlink_name": "notes_ldap.pdf",
+      "format": "pdf",
+      "retrieval_priority": 1.15,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 379354,
+      "raw_symlink": "data/raw/notes_ldap.pdf"
+    },
+    {
+      "source_id": "notes_basic_concepts",
+      "source_title": "Teacher Notes: Basic Concepts and Terminology",
+      "source_type": "course_notes",
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Additional/Files/Basic concepts and terminology.pdf",
+      "symlink_name": "notes_basic_concepts.pdf",
+      "format": "pdf",
+      "retrieval_priority": 1.15,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 250430,
+      "raw_symlink": "data/raw/notes_basic_concepts.pdf"
+    },
+    {
+      "source_id": "notes_classical_crypto",
+      "source_title": "Teacher Notes: Classical Cryptography and its Limitations",
+      "source_type": "course_notes",
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Additional/Files/Classical Cryptography and its limitations.pdf",
+      "symlink_name": "notes_classical_crypto.pdf",
+      "format": "pdf",
+      "retrieval_priority": 1.15,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 528020,
+      "raw_symlink": "data/raw/notes_classical_crypto.pdf"
+    },
+    {
+      "source_id": "notes_historical_crypto",
+      "source_title": "Teacher Notes: Historical Development of Cryptography",
+      "source_type": "course_notes",
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Additional/Files/Historical development of Cryptography.pdf",
+      "symlink_name": "notes_historical_crypto.pdf",
+      "format": "pdf",
+      "retrieval_priority": 1.15,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 285211,
+      "raw_symlink": "data/raw/notes_historical_crypto.pdf"
+    },
+    {
+      "source_id": "notes_traffic_conf",
+      "source_title": "Teacher Notes: Traffic Confidentiality",
+      "source_type": "course_notes",
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Additional/Files/Traffic Confidentiality.pdf",
+      "symlink_name": "notes_traffic_confidentiality.pdf",
+      "format": "pdf",
+      "retrieval_priority": 1.15,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 700672,
+      "raw_symlink": "data/raw/notes_traffic_confidentiality.pdf"
+    },
+    {
+      "source_id": "practice_unit4",
+      "source_title": "CSEG3040 Practice Questions for Test-2 (Unit-4)",
+      "source_type": "practice_questions",
+      "path": "/mnt/d/College/Semester 5/Crypto/Practice questions for Test-2 (Unit-4).pdf",
+      "symlink_name": "practice_questions_unit4.pdf",
+      "format": "pdf",
+      "retrieval_priority": 1.0,
+      "include_in_pretrain": false,
+      "include_in_retrieval": false,
+      "exists": true,
+      "size_bytes": 149683,
+      "raw_symlink": "data/raw/practice_questions_unit4.pdf"
+    },
+    {
+      "source_id": "practice_unit5",
+      "source_title": "CSEG3040 Practice Questions Unit 5",
+      "source_type": "practice_questions",
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Unit 5/Practice Questions Unit 5.pdf",
+      "symlink_name": "practice_questions_unit5.pdf",
+      "format": "pdf",
+      "retrieval_priority": 1.0,
+      "include_in_pretrain": false,
+      "include_in_retrieval": false,
+      "exists": true,
+      "size_bytes": 118196,
+      "raw_symlink": "data/raw/practice_questions_unit5.pdf"
+    },
+    {
+      "source_id": "paar_understanding_crypto",
+      "source_title": "Understanding Cryptography - Christof Paar and Jan Pelzl",
+      "source_type": "supplementary_book",
+      "path": "/mnt/d/College/Semester 5/Crypto/Books/2.understanding-cryptography-by-christof-paar-.pdf",
+      "symlink_name": "supp_paar_understanding_crypto.pdf",
+      "format": "pdf",
+      "body_pdf_pages": [
+        17,
+        368
+      ],
+      "retrieval_priority": 0.9,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 4933576,
+      "raw_symlink": "data/raw/supp_paar_understanding_crypto.pdf"
+    },
+    {
+      "source_id": "trappe_washington_2e",
+      "source_title": "Introduction to Cryptography with Coding Theory (2nd Edition) - Trappe and Washington",
+      "source_type": "supplementary_book",
+      "path": "/mnt/d/College/Semester 5/Crypto/Books/Introduction to Cryptography with Coding Theory, 2nd edition. Wade Trappe, Lawrence C. Washington.pdf",
+      "symlink_name": "supp_trappe_washington_2e.pdf",
+      "format": "pdf",
+      "body_pdf_pages": [
+        7,
+        290
+      ],
+      "retrieval_priority": 0.85,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 21754524,
+      "raw_symlink": "data/raw/supp_trappe_washington_2e.pdf"
+    },
+    {
+      "source_id": "stallings_nse_6e",
+      "source_title": "Network Security Essentials: Applications and Standards (6th Edition) - William Stallings",
+      "source_type": "supplementary_book",
+      "path": "/mnt/d/College/Semester 5/Crypto/Books/Network_Security_Essentials_Applications_and_Standards_6th_Edition.pdf",
+      "symlink_name": "supp_stallings_nse_6e.pdf",
+      "format": "pdf",
+      "body_pdf_pages": [
+        18,
+        442
+      ],
+      "retrieval_priority": 0.9,
+      "include_in_pretrain": true,
+      "include_in_retrieval": true,
+      "exists": true,
+      "size_bytes": 14085362,
+      "raw_symlink": "data/raw/supp_stallings_nse_6e.pdf"
+    }
+  ],
+  "missing_sources": [],
+  "excluded_sources": [
+    {
+      "path": "/home/saksham/CipherTutor/Object-Oriented Modeling and Design with UML.pdf",
+      "reason": "Unrelated OOAD/UML textbook accidentally present in workspace root."
+    },
+    {
+      "path": "/mnt/d/College/Semester 5/Crypto/cryptonotes.pdf",
+      "reason": "48-page image-only scanned PDF with 0 selectable characters."
+    },
+    {
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Additional/Primality testing.pdf",
+      "reason": "PowerPoint export where pages 2-5 contain 0 selectable characters (image-only)."
+    },
+    {
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Unit-1-20261118/Unit-1.zip",
+      "reason": "Image-based PPTX slide decks (1-22 XML words per deck)."
+    },
+    {
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Unit-2 Part-1-20261118/Unit-2 Part-1.zip",
+      "reason": "Mostly image-based PPTX slide decks."
+    },
+    {
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Unit-2 Part-2-20261118/Unit-2 Part-2.zip",
+      "reason": "Image-based PPTX slide decks (4-8 XML words per deck)."
+    },
+    {
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/Unit 3/*.pptx",
+      "reason": "Image-based PPTX slide decks (2-24 XML words per deck)."
+    },
+    {
+      "path": "/mnt/d/College/Semester 5/Crypto/Teacher notes/unit 4/*.pptx",
+      "reason": "Image-based PPTX slide decks (6-26 XML words per deck)."
+    },
+    {
+      "path": "/mnt/d/College/Semester 5/Crypto/Assignment/Firewall_Rule_Simulation_Batch_27_Report.pdf",
+      "reason": "Student PBL activity report, not authoritative textbook/course notes."
+    }
+  ]
+}

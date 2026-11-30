@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Large raw PDFs / symlinks
+data/raw/*.pdf
+data/raw/*.docx
+
+# Generated large artifacts (keep configs & small reports)
+checkpoints/**/weights*
+checkpoints/**/*.weights.h5
+checkpoints/**/*.keras
+logs/*.log
+
+# Secrets / local API env
+.env.api
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+
+.api_key

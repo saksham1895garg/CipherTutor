@@ -1,0 +1,6 @@
+{
+  "step": 200,
+  "train_loss": 6.7037513256073,
+  "val_loss": 6.745513677597046,
+  "tokens_processed": 819200
+}

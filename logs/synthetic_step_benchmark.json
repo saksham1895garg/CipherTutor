@@ -1,0 +1,11 @@
+{
+  "micro_batch_size": 2,
+  "sequence_length": 512,
+  "loss": 8.747230529785156,
+  "grad_norm": 1.4193053245544434,
+  "step_time_seconds": 5.459,
+  "gpu_memory": {
+    "current_mib": 146.28,
+    "peak_mib": 677.21
+  }
+}

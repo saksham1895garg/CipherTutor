@@ -1,0 +1,297 @@
+{"source_id": "stallings_7e", "pdf_page": 34, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:19"]}
+{"source_id": "stallings_7e", "pdf_page": 50, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_7e", "pdf_page": 52, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_7e", "pdf_page": 53, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.362"]}
+{"source_id": "stallings_7e", "pdf_page": 56, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:81", "stripped_fragmented_column_lines:81", "stripped_fragmented_column_lines:24"]}
+{"source_id": "stallings_7e", "pdf_page": 58, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8"]}
+{"source_id": "stallings_7e", "pdf_page": 59, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_7e", "pdf_page": 60, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "stallings_7e", "pdf_page": 61, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12"]}
+{"source_id": "stallings_7e", "pdf_page": 62, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:11"]}
+{"source_id": "stallings_7e", "pdf_page": 63, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.012"]}
+{"source_id": "stallings_7e", "pdf_page": 67, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:21", "stripped_fragmented_column_lines:21", "stripped_fragmented_column_lines:20"]}
+{"source_id": "stallings_7e", "pdf_page": 69, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … j … k"]}
+{"source_id": "stallings_7e", "pdf_page": 72, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … k"]}
+{"source_id": "stallings_7e", "pdf_page": 73, "rule": "bounded_range_ellipsis_to_le", "count": 3, "samples": ["1 … i … k", "1 … i … k", "1 … i … k"]}
+{"source_id": "stallings_7e", "pdf_page": 76, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:324"]}
+{"source_id": "stallings_7e", "pdf_page": 77, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_7e", "pdf_page": 79, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18"]}
+{"source_id": "stallings_7e", "pdf_page": 80, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … k … 8"]}
+{"source_id": "stallings_7e", "pdf_page": 93, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:52"]}
+{"source_id": "stallings_7e", "pdf_page": 96, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:13", "stripped_fragmented_column_lines:12"]}
+{"source_id": "stallings_7e", "pdf_page": 98, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13", "stripped_fragmented_column_lines:11"]}
+{"source_id": "stallings_7e", "pdf_page": 99, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "stallings_7e", "pdf_page": 102, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … j … m"]}
+{"source_id": "stallings_7e", "pdf_page": 102, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:20", "stripped_fragmented_column_lines:10"]}
+{"source_id": "stallings_7e", "pdf_page": 104, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:13", "stripped_fragmented_column_lines:13", "stripped_fragmented_column_lines:13"]}
+{"source_id": "stallings_7e", "pdf_page": 110, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:208", "stripped_fragmented_column_lines:208"]}
+{"source_id": "stallings_7e", "pdf_page": 116, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:24"]}
+{"source_id": "stallings_7e", "pdf_page": 117, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:10"]}
+{"source_id": "stallings_7e", "pdf_page": 122, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16"]}
+{"source_id": "stallings_7e", "pdf_page": 123, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32"]}
+{"source_id": "stallings_7e", "pdf_page": 130, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
+{"source_id": "stallings_7e", "pdf_page": 131, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "stallings_7e", "pdf_page": 134, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.352"]}
+{"source_id": "stallings_7e", "pdf_page": 139, "rule": "math_hyphen_at_bit", "count": 1, "samples": ["128@bit"]}
+{"source_id": "stallings_7e", "pdf_page": 139, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … t"]}
+{"source_id": "stallings_7e", "pdf_page": 149, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_7e", "pdf_page": 151, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:81", "stripped_fragmented_column_lines:81", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:64", "stripped_fragmented_column_lines:64", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_7e", "pdf_page": 153, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_7e", "pdf_page": 154, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:13"]}
+{"source_id": "stallings_7e", "pdf_page": 156, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:24"]}
+{"source_id": "stallings_7e", "pdf_page": 157, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_7e", "pdf_page": 159, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:7"]}
+{"source_id": "stallings_7e", "pdf_page": 160, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:24"]}
+{"source_id": "stallings_7e", "pdf_page": 163, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "excluded_low_alpha_ratio:0.214"]}
+{"source_id": "stallings_7e", "pdf_page": 164, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12"]}
+{"source_id": "stallings_7e", "pdf_page": 169, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "excluded_low_alpha_ratio:0.234"]}
+{"source_id": "stallings_7e", "pdf_page": 170, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:50"]}
+{"source_id": "stallings_7e", "pdf_page": 177, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:6", "excluded_low_alpha_ratio:0.419"]}
+{"source_id": "stallings_7e", "pdf_page": 180, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:29"]}
+{"source_id": "stallings_7e", "pdf_page": 181, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:24"]}
+{"source_id": "stallings_7e", "pdf_page": 182, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:290", "stripped_fragmented_column_lines:290", "low_word_count:9"]}
+{"source_id": "stallings_7e", "pdf_page": 183, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:33", "stripped_fragmented_column_lines:90", "stripped_fragmented_column_lines:92", "stripped_fragmented_column_lines:12"]}
+{"source_id": "stallings_7e", "pdf_page": 184, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:64", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:65", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9"]}
+{"source_id": "stallings_7e", "pdf_page": 185, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:64", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:65", "stripped_fragmented_column_lines:64", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:65", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8"]}
+{"source_id": "stallings_7e", "pdf_page": 186, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:65", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:33"]}
+{"source_id": "stallings_7e", "pdf_page": 187, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:18"]}
+{"source_id": "stallings_7e", "pdf_page": 188, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:33", "stripped_fragmented_column_lines:17"]}
+{"source_id": "stallings_7e", "pdf_page": 189, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:17"]}
+{"source_id": "stallings_7e", "pdf_page": 190, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:50"]}
+{"source_id": "stallings_7e", "pdf_page": 191, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16"]}
+{"source_id": "stallings_7e", "pdf_page": 192, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:26", "excluded_low_alpha_ratio:0.416"]}
+{"source_id": "stallings_7e", "pdf_page": 193, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:10"]}
+{"source_id": "stallings_7e", "pdf_page": 196, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.260"]}
+{"source_id": "stallings_7e", "pdf_page": 199, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16"]}
+{"source_id": "stallings_7e", "pdf_page": 201, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16"]}
+{"source_id": "stallings_7e", "pdf_page": 202, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16"]}
+{"source_id": "stallings_7e", "pdf_page": 206, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:17"]}
+{"source_id": "stallings_7e", "pdf_page": 207, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16"]}
+{"source_id": "stallings_7e", "pdf_page": 210, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:7"]}
+{"source_id": "stallings_7e", "pdf_page": 213, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
+{"source_id": "stallings_7e", "pdf_page": 220, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15"]}
+{"source_id": "stallings_7e", "pdf_page": 222, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
+{"source_id": "stallings_7e", "pdf_page": 229, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_7e", "pdf_page": 231, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
+{"source_id": "stallings_7e", "pdf_page": 233, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … 16"]}
+{"source_id": "stallings_7e", "pdf_page": 249, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
+{"source_id": "stallings_7e", "pdf_page": 271, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
+{"source_id": "stallings_7e", "pdf_page": 299, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
+{"source_id": "stallings_7e", "pdf_page": 301, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:30"]}
+{"source_id": "stallings_7e", "pdf_page": 310, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:12"]}
+{"source_id": "stallings_7e", "pdf_page": 313, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_7e", "pdf_page": 320, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … k … q"]}
+{"source_id": "stallings_7e", "pdf_page": 325, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:26"]}
+{"source_id": "stallings_7e", "pdf_page": 328, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32"]}
+{"source_id": "stallings_7e", "pdf_page": 331, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "stallings_7e", "pdf_page": 346, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
+{"source_id": "stallings_7e", "pdf_page": 347, "rule": "math_hyphen_at_bit", "count": 1, "samples": ["n@bit"]}
+{"source_id": "stallings_7e", "pdf_page": 347, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … n"]}
+{"source_id": "stallings_7e", "pdf_page": 349, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_7e", "pdf_page": 355, "rule": "math_hyphen_at_bit", "count": 1, "samples": ["n@bit"]}
+{"source_id": "stallings_7e", "pdf_page": 355, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … L"]}
+{"source_id": "stallings_7e", "pdf_page": 355, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_7e", "pdf_page": 358, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
+{"source_id": "stallings_7e", "pdf_page": 359, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:13"]}
+{"source_id": "stallings_7e", "pdf_page": 361, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:7"]}
+{"source_id": "stallings_7e", "pdf_page": 362, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
+{"source_id": "stallings_7e", "pdf_page": 364, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.414"]}
+{"source_id": "stallings_7e", "pdf_page": 368, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:9"]}
+{"source_id": "stallings_7e", "pdf_page": 369, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_7e", "pdf_page": 375, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_7e", "pdf_page": 380, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:32"]}
+{"source_id": "stallings_7e", "pdf_page": 390, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
+{"source_id": "stallings_7e", "pdf_page": 392, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_7e", "pdf_page": 398, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
+{"source_id": "stallings_7e", "pdf_page": 400, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_7e", "pdf_page": 407, "rule": "math_hyphen_at_bit", "count": 1, "samples": ["128@bit"]}
+{"source_id": "stallings_7e", "pdf_page": 407, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
+{"source_id": "stallings_7e", "pdf_page": 408, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_7e", "pdf_page": 410, "rule": "bounded_range_ellipsis_to_le", "count": 3, "samples": ["1 … i … n", "0 … i … n", "1 … i … n"]}
+{"source_id": "stallings_7e", "pdf_page": 412, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.303"]}
+{"source_id": "stallings_7e", "pdf_page": 418, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_7e", "pdf_page": 418, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
+{"source_id": "stallings_7e", "pdf_page": 425, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["0 … m … q"]}
+{"source_id": "stallings_7e", "pdf_page": 430, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:7"]}
+{"source_id": "stallings_7e", "pdf_page": 435, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_7e", "pdf_page": 436, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_7e", "pdf_page": 444, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_7e", "pdf_page": 465, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
+{"source_id": "stallings_7e", "pdf_page": 519, "rule": "page_warnings", "excluded": true, "warnings": ["blank_page_boilerplate", "empty_page"]}
+{"source_id": "stallings_7e", "pdf_page": 571, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "stallings_7e", "pdf_page": 593, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13"]}
+{"source_id": "stallings_7e", "pdf_page": 674, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
+{"source_id": "stallings_7e", "pdf_page": 715, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.399"]}
+{"source_id": "cseg3040_syllabus", "pdf_page": 2, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:11"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 21, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 34, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 39, "rule": "page_warnings", "excluded": true, "warnings": ["low_word_count:23"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 44, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:7"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 45, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 53, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 57, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:36"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 60, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.384"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 73, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 75, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:11"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 77, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:12"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 78, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:21", "stripped_fragmented_column_lines:11"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 79, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "excluded_low_alpha_ratio:0.360"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 80, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "excluded_low_alpha_ratio:0.318"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 82, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 83, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:39"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 85, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:12"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 86, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:42"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 95, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 114, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 115, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:96"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 116, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:18"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 118, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:45", "stripped_fragmented_column_lines:85"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 120, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:10"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 122, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:25", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:16"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 124, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:25", "stripped_fragmented_column_lines:13", "stripped_fragmented_column_lines:23", "stripped_fragmented_column_lines:16"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 125, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:32"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 127, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:65", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 129, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:53", "stripped_fragmented_column_lines:77"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 139, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 145, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 146, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 152, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 156, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 173, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 217, "rule": "page_warnings", "excluded": true, "warnings": ["low_word_count:12"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 225, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 228, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 231, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:10"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 306, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 308, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 318, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 322, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 323, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13"]}
+{"source_id": "paar_understanding_crypto", "pdf_page": 359, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 7, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 14, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 15, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:7"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 16, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:6"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 17, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:15", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:20", "stripped_fragmented_column_lines:12"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 18, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15", "stripped_fragmented_column_lines:18"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 19, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 20, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:7"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 21, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:91", "stripped_fragmented_column_lines:15", "stripped_fragmented_column_lines:8"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 23, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:10"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 24, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:6"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 27, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 32, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 44, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.006,alpha=0.555"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 46, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 48, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.011,alpha=0.574"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 49, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 50, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 54, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.019,alpha=0.565"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 57, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 63, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 64, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 66, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 68, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 69, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 70, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 71, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:36", "excluded_high_ocr_noise:weird=0.008,alpha=0.504"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 72, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:30", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:48", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:33"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 82, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 84, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.018,alpha=0.666"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 85, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.004,alpha=0.480"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 86, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.007,alpha=0.520"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 87, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 88, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 89, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 92, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 93, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 97, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 98, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 100, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.003,alpha=0.555"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 102, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 108, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 110, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.010,alpha=0.526"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 121, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.008,alpha=0.580"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 122, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 126, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 141, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 145, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.008,alpha=0.568"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 152, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 162, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 172, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 184, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.008,alpha=0.575"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 187, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 192, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 197, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 199, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.004,alpha=0.551"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 200, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.011,alpha=0.571"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 202, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.015,alpha=0.613"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 203, "rule": "page_warnings", "excluded": true, "warnings": ["empty_page"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 208, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 220, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.016,alpha=0.531"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 226, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.005,alpha=0.559"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 232, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.008,alpha=0.569"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 237, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 238, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 244, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.526"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 245, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.004,alpha=0.453"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 246, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.005,alpha=0.386"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 247, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.481"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 248, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.532"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 249, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.002,alpha=0.459"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 250, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.003,alpha=0.375"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 251, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.006,alpha=0.498"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 252, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:11", "excluded_high_ocr_noise:weird=0.005,alpha=0.485"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 253, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.003,alpha=0.473"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 254, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:8", "excluded_high_ocr_noise:weird=0.003,alpha=0.538"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 256, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 257, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.015,alpha=0.617"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 258, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:7", "excluded_high_ocr_noise:weird=0.003,alpha=0.509"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 259, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 260, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "excluded_high_ocr_noise:weird=0.002,alpha=0.380"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 261, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.429"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 262, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.006,alpha=0.461"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 263, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.007,alpha=0.532"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 264, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.001,alpha=0.443"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 265, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.005,alpha=0.374"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 266, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.003,alpha=0.448"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 267, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.004,alpha=0.485"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 268, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.010,alpha=0.494"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 269, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.006,alpha=0.354"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 270, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:6", "excluded_high_ocr_noise:weird=0.004,alpha=0.556"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 272, "rule": "page_warnings", "excluded": true, "warnings": ["empty_page"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 273, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:7"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 274, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 275, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 276, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:20", "stripped_fragmented_column_lines:52"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 278, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "excluded_high_ocr_noise:weird=0.016,alpha=0.570"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 279, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:20", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:11", "excluded_high_ocr_noise:weird=0.006,alpha=0.561"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 280, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:7", "excluded_high_ocr_noise:weird=0.008,alpha=0.410"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 281, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.513"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 283, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.568"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 286, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.008,alpha=0.560"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 287, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:27", "stripped_fragmented_column_lines:7", "excluded_high_ocr_noise:weird=0.004,alpha=0.491"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 288, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:27", "excluded_high_ocr_noise:weird=0.006,alpha=0.522"]}
+{"source_id": "trappe_washington_2e", "pdf_page": 289, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.004,alpha=0.573"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 33, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:19"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 55, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:10"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 59, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:14", "low_word_count:20"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 68, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 76, "rule": "math_hyphen_at_bit", "count": 1, "samples": ["256@bit"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 78, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:8"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 84, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 87, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … n"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 91, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:13"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 115, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:32"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 116, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 117, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 117, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:12"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 119, "rule": "page_warnings", "excluded": true, "warnings": ["blank_page_boilerplate", "empty_page"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 144, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 212, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 234, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 315, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 370, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 405, "rule": "bounded_range_ellipsis_to_le", "count": 2, "samples": ["1 … i … k", "1 … j … D"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 433, "rule": "page_warnings", "excluded": true, "warnings": ["low_word_count:22"]}
+{"source_id": "stallings_nse_6e", "pdf_page": 436, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}

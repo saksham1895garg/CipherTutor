@@ -1,0 +1,15 @@
+{
+  "model_type": "bpe",
+  "vocab_size": 6000,
+  "character_coverage": 0.9995,
+  "byte_fallback": true,
+  "pad_id": 0,
+  "unk_id": 1,
+  "bos_id": 2,
+  "eos_id": 3,
+  "user_defined_symbols": [
+    "<|context|>",
+    "<|user|>",
+    "<|assistant|>"
+  ]
+}

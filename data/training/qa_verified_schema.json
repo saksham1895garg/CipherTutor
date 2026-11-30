@@ -1,0 +1,20 @@
+{
+  "description": "Verified Q&A schema for CipherTutor SFT. Only status=='verified' records are loaded.",
+  "required_fields": [
+    "question",
+    "answer",
+    "source_id",
+    "source_title",
+    "chapter",
+    "section",
+    "pdf_page",
+    "book_page",
+    "evidence_text",
+    "status"
+  ],
+  "allowed_status": [
+    "needs_review",
+    "blocked",
+    "verified"
+  ]
+}

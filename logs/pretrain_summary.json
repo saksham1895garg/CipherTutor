@@ -1,0 +1,21 @@
+{
+  "model_params": 5616384,
+  "train_windows": 1779,
+  "val_windows": 230,
+  "max_steps": 200,
+  "micro_batch_size": 2,
+  "gradient_accumulation_steps": 4,
+  "effective_batch_size": 8,
+  "tokens_processed": 819200,
+  "initial_val_loss": 8.74075,
+  "final_train_loss": 6.70375,
+  "final_val_loss": 6.74551,
+  "best_val_loss": 6.74551,
+  "total_time_seconds": 63.71,
+  "gpu_memory": {
+    "current_mib": 104.39,
+    "peak_mib": 677.21
+  },
+  "best_checkpoint": "checkpoints/pretrain/best/model.weights.h5",
+  "latest_checkpoint": "checkpoints/pretrain/latest/model.weights.h5"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "pdf_page": 21,
+    "pypdf_chars": 2609,
+    "pymupdf_chars": 2615,
+    "pypdf_lines": 39,
+    "pymupdf_lines": 55,
+    "pypdf_sample": "20  CHAPTER 1 / COMPUTER AND NETWORK SECURITY CONCEPTS \nThis book focuses on two broad areas: cryptographic algorithms and protocols, which \nhave a broad range of applications; and network and Internet security, which rely \nheavily on cryptographic techniques.\nCryptographic algorithms and protocols can be grouped into four main areas:\n ■ Symmetric encryption: Used to conceal the contents of blocks or streams of \ndata of any size, including messages, files, encryption keys, and passwords.\n ■ Asymmetric encryption: Used to conceal small blocks of data, such as encryp-\ntion keys and hash function values, which are used in digital signatures.\n ■ Data integrity algorithms: Used to protect blocks ",
+    "pymupdf_sample": "20  CHAPTER 1 / COMPUTER AND NETWORK SECURITY CONCEPTS \nThis book focuses on two broad areas: cryptographic algorithms and protocols, which \nhave a broad range of applications; and network and Internet security, which rely \nheavily on cryptographic techniques.\nCryptographic algorithms and protocols can be grouped into four main areas:\n \n■Symmetric encryption: Used to conceal the contents of blocks or streams of \ndata of any size, including messages, files, encryption keys, and passwords.\n \n■Asymmetric encryption: Used to conceal small blocks of data, such as encryp-\ntion keys and hash function values, which are used in digital signatures.\n \n■Data integrity algorithms: Used to protect blocks "
+  },
+  {
+    "pdf_page": 355,
+    "pypdf_chars": 2714,
+    "pymupdf_chars": 2707,
+    "pypdf_lines": 42,
+    "pymupdf_lines": 42,
+    "pypdf_sample": "354  CHAPTER 11 / CRYPTOGRAPHIC HASH FUNCTIONS\nThe hash algorithm involves repeated use of a compression function, f, that \ntakes two inputs (an n-bit input from the previous step, called the chaining  variable, \nand a b-bit block) and produces an n-bit output. At the start of hashing, the chaining \nvariable has an initial value that is specified as part of the algorithm. The final value \nof the chaining variable is the hash value. Often, b 7 n; hence the term  compression. \nThe hash function can be summarized as\n CV0 = IV = initial n@bit value\n CVi = f(CVi- 1, Yi - 1) 1 … i … L\n H(M) = CVL\nwhere the input to the hash function is a message M consisting of the blocks \nY0, Y1, c , YL - 1.\nThe ",
+    "pymupdf_sample": "354  CHAPTER 11 / CRYPTOGRAPHIC HASH FUNCTIONS\nThe hash algorithm involves repeated use of a compression function, f, that \ntakes two inputs (an n-bit input from the previous step, called the chaining  variable, \nand a b-bit block) and produces an n-bit output. At the start of hashing, the chaining \nvariable has an initial value that is specified as part of the algorithm. The final value \nof the chaining variable is the hash value. Often, b 7 n; hence the term  compression. \nThe hash function can be summarized as\n CV0 = IV = initial n@bit value\n CVi = f(CVi-1, Yi-1) 1 … i … L\n H(M) = CVL\nwhere the input to the hash function is a message M consisting of the blocks \nY0, Y1, c , YL-1.\nThe motiv"
+  },
+  {
+    "pdf_page": 408,
+    "pypdf_chars": 1025,
+    "pymupdf_chars": 1012,
+    "pypdf_lines": 34,
+    "pymupdf_lines": 40,
+    "pypdf_sample": "12.7 / AUTHENTICATED ENCRYPTION: CCM AND GCM 407\nWe can now define the overall authenticated encryption function \n(Figure 12.11). The input consists of a secret key K, an initialization vector IV, a \nplaintext P, and additional authenticated data A. The notation [x]s means the s-bit \nbinary representation of the nonnegative integer x. The steps are as follows.\n1. Let H = E(K, 0128).\n2. Define a block, J0, as\nIf len(IV) = 96, then let J0 = IV } 031 } 1.\nIf len (IV) ≠ 96, then let s = 128 <len(IV)/128= - len(IV), and let \nJ0 = GHASHH(IV } 0s + 64 } [len(IV)]64).\n3. Let C = GCTRK(inc32(J0), P).\n4. Let u = 128 <len(C)/128= - len(C) and let v = 128 <len(A)/128= - len(A).\n5. Define a block, S, as\n",
+    "pymupdf_sample": "12.7 / AUTHENTICATED ENCRYPTION: CCM AND GCM 407\nWe can now define the overall authenticated encryption function \n(Figure 12.11). The input consists of a secret key K, an initialization vector IV, a \nplaintext P, and additional authenticated data A. The notation [x]s means the s-bit \nbinary representation of the nonnegative integer x. The steps are as follows.\n1. Let H = E(K, 0128).\n2. Define a block, J0, as\nIf len(IV) = 96, then let J0 = IV }031 }1.\nIf len (IV) ≠96, then let s = 128<len(IV)/128= - len(IV), and let \nJ0 = GHASHH(IV }0s+64 }[len(IV)]64).\n3. Let C = GCTRK(inc32(J0), P).\n4. Let u = 128<len(C)/128= - len(C) and let v = 128<len(A)/128= - len(A).\n5. Define a block, S, as\nS = GHASHH"
+  },
+  {
+    "pdf_page": 179,
+    "pypdf_chars": 1242,
+    "pymupdf_chars": 1245,
+    "pypdf_lines": 59,
+    "pymupdf_lines": 63,
+    "pypdf_sample": "178  CHAPTER 6 / ADVANCED ENCRYPTION STANDARD\nFigure 6.3 AES Encryption and Decryption\nAdd round key\nw[4, 7]\nPlaintext\n(16 bytes)\nPlaintext\n(16 bytes)\nSubstitute bytes\nExpand key\nShift rows\nMix columns\nRound 1Round 9Round 10\nAdd round key\n,\n,\n,\nSubstitute bytes\nShift rows\nMix columns\nAdd round key\nSubstitute bytes\nShift rows\nAdd round key\nCiphertext\n(16 bytes)\n(a) Encryption\nKey\n(16 bytes)\nAdd round key\nInverse sub bytes\nInverse shift rows\nInverse mix cols\nRound 10Round 9Round 1\nAdd round key\n.\n.\n.\nInverse sub bytes\nInverse shift rows\nInverse mix cols\nAdd round key\nInverse sub bytes\nInverse shift rows\nAdd round key\nCiphertext\n(16 bytes)\n(b) Decryption\nw[36, 39]\nw[40, 43]\nw[0, 3]\nblock (the o",
+    "pymupdf_sample": "178  CHAPTER 6 / ADVANCED ENCRYPTION STANDARD\nFigure 6.3 AES Encryption and Decryption\nAdd round key\nw[4, 7]\nPlaintext\n(16 bytes)\nPlaintext\n(16 bytes)\nSubstitute bytes\nExpand key\nShift rows\nMix columns\nRound 1\nRound 9\nRound 10\nAdd round key\n,\n,\n,\nSubstitute bytes\nShift rows\nMix columns\nAdd round key\nSubstitute bytes\nShift rows\nAdd round key\nCiphertext\n(16 bytes)\n(a) Encryption\nKey\n(16 bytes)\nAdd round key\nInverse sub bytes\nInverse shift rows\nInverse mix cols\nRound 10\nRound 9\nRound 1\nAdd round key\n.\n.\n.\nInverse sub bytes\nInverse shift rows\nInverse mix cols\nAdd round key\nInverse sub bytes\nInverse shift rows\nAdd round key\nCiphertext\n(16 bytes)\n(b) Decryption\nw[36, 39]\nw[40, 43]\nw[0, 3]\nblock (t"
+  },
+  {
+    "pdf_page": 183,
+    "pypdf_chars": 1417,
+    "pymupdf_chars": 1530,
+    "pypdf_lines": 345,
+    "pymupdf_lines": 486,
+    "pypdf_sample": "182  CHAPTER 6 / ADVANCED ENCRYPTION STANDARD\nHere is an example of the SubBytes transformation:\nEA 04 65 85 87 F2 4D 97\n83 45 5D 96 EC 6E 4C 90\n5C 33 98 B0 S 4A C3 46 E7\nF0 2D AD C5 8C D8 95 A6\nThe S-box is constructed in the following fashion (Figure 6.6a).\nFigure 6.6 Constuction of S-Box and IS-Box\nb0\nb1\nb2\nb3\nb4\nb5\nb6\nb7\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n=\n10001111\n11000111\n11100011\n11110001\n11111000\n01111100\n00111110\n00011111\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nb0\nb1\nb2\nb3\nb4\nb5\nb6\nb7\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n+\n1\n1\n0\n0\n0\n1\n1\n0\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nInverse\nin GF(28)\nByte to bit",
+    "pymupdf_sample": "182  CHAPTER 6 / ADVANCED ENCRYPTION STANDARD\nHere is an example of the SubBytes transformation:\nEA\n04\n65\n85\n87\nF2\n4D\n97\n83\n45\n5D\n96\nEC\n6E\n4C\n90\n5C\n33\n98\nB0\nS\n4A\nC3\n46\nE7\nF0\n2D\nAD\nC5\n8C\nD8\n95\nA6\nThe S-box is constructed in the following fashion (Figure 6.6a).\nFigure 6.6 Constuction of S-Box and IS-Box\nb0\nb1\nb2\nb3\nb4\nb5\nb6\nb7\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n=\n1\n0\n0\n0\n1\n1\n1\n1\n1\n1\n0\n0\n0\n1\n1\n1\n1\n1\n1\n0\n0\n0\n1\n1\n1\n1\n1\n1\n0\n0\n0\n1\n1\n1\n1\n1\n1\n0\n0\n0\n0\n1\n1\n1\n1\n1\n0\n0\n0\n0\n1\n1\n1\n1\n1\n0\n0\n0\n0\n1\n1\n1\n1\n1\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nb0\nb1\nb2\nb3\nb4\nb5\nb6\nb7\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n+\n1\n1\n0\n0\n0\n1\n1\n0\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n "
+  }
+]

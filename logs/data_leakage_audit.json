@@ -1,0 +1,342 @@
+{
+  "seed": 42,
+  "split_reproducible": true,
+  "train_pages": 1552,
+  "val_pages": 204,
+  "cross_split_chapters": [],
+  "cross_split_sections": [
+    [
+      "paar_understanding_crypto",
+      "Discussion and Further Reading"
+    ],
+    [
+      "paar_understanding_crypto",
+      "Implementation in Software and Hardware"
+    ],
+    [
+      "paar_understanding_crypto",
+      "Lessons Learned"
+    ],
+    [
+      "paar_understanding_crypto",
+      "Problems"
+    ]
+  ],
+  "sources_without_toc_chapters_split_by_page": {
+    "cseg3040_syllabus": {
+      "train": 3,
+      "val": 1
+    },
+    "notes_basic_concepts": {
+      "train": 1,
+      "val": 0
+    },
+    "notes_classical_crypto": {
+      "train": 1,
+      "val": 1
+    },
+    "notes_historical_crypto": {
+      "train": 1,
+      "val": 1
+    },
+    "notes_traffic_conf": {
+      "train": 1,
+      "val": 1
+    },
+    "trappe_washington_2e": {
+      "train": 203,
+      "val": 28
+    }
+  },
+  "exact_duplicate_pages_crossing_splits": 0,
+  "near_duplicate_threshold": 0.65,
+  "near_duplicate_count": 26,
+  "near_duplicates": [
+    {
+      "cosine_sim": 0.8967,
+      "val_source": "stallings_nse_6e",
+      "val_page": 48,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 88,
+      "train_chapter": "Chapter 3 Classical Encryption Techniques",
+      "val_excerpt": "Figure 2.1 Simplified Model of Symmetric Encryption Plaintext input Y = E[K, X] X = D[K, Y] X K K Transmitted ciphertext Plaintext output Secret key shared by sender and recipient ",
+      "train_excerpt": "\u25a0Ciphertext: This is the scrambled message produced as output. It depends on the plaintext and the secret key. For a given message, two different keys will produce two different ci"
+    },
+    {
+      "cosine_sim": 0.8913,
+      "val_source": "stallings_7e",
+      "val_page": 697,
+      "val_chapter": "Appendix A Projects for Teaching Cryptography and Network Security",
+      "train_source": "stallings_nse_6e",
+      "train_page": 438,
+      "train_chapter": "Appendix B Projects for Teaching Network Security",
+      "val_excerpt": "APPENDIX A PROJECTS FOR TEACHING CRYPTOGRAPHY #0&|0'6914-\u00025'%74+6; A.1 Sage Computer Algebra Projects A.2 Hacking Project A.3 Block Cipher Projects A.4 Laboratory Exercises A.5 Res",
+      "train_excerpt": "Appendix B Projects for Teaching Network Security B.1 Research Projects B.2 Hacking Project B.3 Programming Projects B.4 Laboratory Exercises B.5 Practical Security Assessments B.6"
+    },
+    {
+      "cosine_sim": 0.8591,
+      "val_source": "stallings_nse_6e",
+      "val_page": 73,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 224,
+      "train_chapter": "Chapter 7 Block Cipher Operation",
+      "val_excerpt": "[LIPM00] lists the following advantages of CTR mode. \u25a0 \u25a0Hardware efficiency: Unlike the chaining modes, encryption (or decryption) in CTR mode can be done in parallel on multiple b",
+      "train_excerpt": "One way to ensure the uniqueness of counter values is to continue to increment the counter value by 1 across messages. That is, the first counter value of the each message is one m"
+    },
+    {
+      "cosine_sim": 0.8259,
+      "val_source": "stallings_nse_6e",
+      "val_page": 50,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 91,
+      "train_chapter": "Chapter 3 Classical Encryption Techniques",
+      "val_excerpt": "Type of Attack Known to Cryptanalyst Ciphertext only \u25a0 Encryption algorithm \u25a0 Ciphertext to be decoded Known plaintext \u25a0 Encryption algorithm \u25a0 Ciphertext to be decoded \u25a0 One or mo",
+      "train_excerpt": "approach, the opponent must have some general idea of the type of plaintext that is concealed, such as English or French text, an EXE file, a Java source listing, an accounting fil"
+    },
+    {
+      "cosine_sim": 0.8237,
+      "val_source": "stallings_nse_6e",
+      "val_page": 72,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 220,
+      "train_chapter": "Chapter 7 Block Cipher Operation",
+      "val_excerpt": "Figure 2.11 depicts the CTR mode. A counter equal to the plaintext block size is used. The only requirement stated in NIST Special Publication 800-38A is that the counter value mus",
+      "train_excerpt": "We can define CFB mode as follows. CFB I1 = IV Ij = LSBb-s(Ij-1) } Cj-1 j = 2, c, N Oj = E(K, Ij) j = 1, c, N Cj = Pj \u2295MSBs(Oj) j = 1, c, N I1 = IV Ij = LSBb-s(Ij-1) }Cj-1 j = 2, c"
+    },
+    {
+      "cosine_sim": 0.8185,
+      "val_source": "stallings_nse_6e",
+      "val_page": 52,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 127,
+      "train_chapter": "Chapter 4 Block Ciphers and the Data Encryption Standard",
+      "val_excerpt": "Figure 2.2 Feistel Encryption and Decryption (16 rounds) Output (ciphertext) K1 LD0 = RE16 RD0 = LE16 LD2 = RE14 RD2 = LE14 LD14 = RE2 RD14 = LE2 LD16 = RE0 LD17 = RE0 RD16 = LE0 R",
+      "train_excerpt": "The exact realization of a Feistel network depends on the choice of the following parameters and design features: \u25a0Block size: Larger block sizes mean greater security (all other t"
+    },
+    {
+      "cosine_sim": 0.8032,
+      "val_source": "stallings_nse_6e",
+      "val_page": 70,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 218,
+      "train_chapter": "Chapter 7 Block Cipher Operation",
+      "val_excerpt": "where E[K, X] is the encryption of plaintext X using key K, and \u2295 is the exclusive- OR operation. Then D(K, Cj) = D(K, E(K, [Cj-1 \u2295Pj])) D(K, Cj) = Cj-1 \u2295Pj Cj-1 \u2295D(K, Cj) = Cj-1 \u2295",
+      "train_excerpt": "For decryption, each cipher block is passed through the decryption algorithm. The result is XORed with the preceding ciphertext block to produce the plaintext block. To see that th"
+    },
+    {
+      "cosine_sim": 0.7994,
+      "val_source": "stallings_nse_6e",
+      "val_page": 437,
+      "val_chapter": "Appendix A Some Aspects of Number Theory",
+      "train_source": "stallings_7e",
+      "train_page": 55,
+      "train_chapter": "Chapter 2 Introduction to Number Theory",
+      "val_excerpt": "436 Appendix A / Some Aspects of Number Theory 3. a K b mod n implies b K a mod n. 4. a K b mod n and b K c mod n imply a K c mod n. To demonstrate the first point, if n (a - b), t",
+      "train_excerpt": "Modular Arithmetic Operations Note that, by definition (Figure 2.1), the (mod n) operator maps all integers into the set of integers {0, 1, c , (n - 1)}. This suggests the question"
+    },
+    {
+      "cosine_sim": 0.7994,
+      "val_source": "stallings_nse_6e",
+      "val_page": 66,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 270,
+      "train_chapter": "Chapter 8 Random Bit Generation and Stream Ciphers",
+      "val_excerpt": "One advantage of a block cipher is that you can reuse keys. In contrast, if two plaintexts are encrypted with the same key using a stream cipher, then cryptanalysis is often quite ",
+      "train_excerpt": "8.5 RC4 RC4 is a stream cipher designed in 1987 by Ron Rivest for RSA Security. It is a variable key size stream cipher with byte-oriented operations. The algorithm is based on the"
+    },
+    {
+      "cosine_sim": 0.7821,
+      "val_source": "stallings_nse_6e",
+      "val_page": 78,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 249,
+      "train_chapter": "Chapter 7 Block Cipher Operation",
+      "val_excerpt": "Figure 2.12 Block Cipher Modes for Plaintext not a Multiple of Block Size PN\u20132 CN\u20132 CN\u20133 Encrypt Encrypt Encrypt Encrypt Encrypt Encrypt (a) Ciphertext stealing mode (b) Alternativ",
+      "train_excerpt": "character string into an integer, and vice-versa, in the specified radix. (Hint: Consider the next-lower and next-higher power of two for each integer.) a. How many bits are exactl"
+    },
+    {
+      "cosine_sim": 0.7782,
+      "val_source": "stallings_7e",
+      "val_page": 396,
+      "val_chapter": "Chapter 12 Message Authentication Codes",
+      "train_source": "stallings_nse_6e",
+      "train_page": 93,
+      "train_chapter": "Chapter 3 Public-Key Cryptography and Message Authentication",
+      "val_excerpt": "HMAC Design Objectives RFC 2104 lists the following design objectives for HMAC. \u25a0To use, without modifications, available hash functions. In particular, to use hash functions that ",
+      "train_excerpt": "In this way, the bulk of the HMAC code is prepackaged and ready to use without modification. Second, if it is ever desired to replace a given hash function in an HMAC implementatio"
+    },
+    {
+      "cosine_sim": 0.7774,
+      "val_source": "stallings_nse_6e",
+      "val_page": 71,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 219,
+      "train_chapter": "Chapter 7 Block Cipher Operation",
+      "val_excerpt": "Now use the notation that X[j] denotes the jth bit of the b-bit quantity X. Then P1[i] = IV[i] \u2295D(K, C1)[i] Then, using the properties of XOR, we can state P1[i]\u2032 = IV[i]\u2032 \u2295D(K, C1",
+      "train_excerpt": "execution of the encryption operation. For example, the nonce may be a counter, a timestamp, or a message number. The second method is to generate a random data block using a rando"
+    },
+    {
+      "cosine_sim": 0.7636,
+      "val_source": "stallings_7e",
+      "val_page": 701,
+      "val_chapter": "Appendix A Projects for Teaching Cryptography and Network Security",
+      "train_source": "stallings_nse_6e",
+      "train_page": 441,
+      "train_chapter": "Appendix B Projects for Teaching Network Security",
+      "val_excerpt": "700 APPENDIX A / PROJECTS FOR TEACHING CRYPTOGRAPHY \u25a0A format for the proposal \u25a0A format for the final report \u25a0A schedule with intermediate and final deadlines \u25a0A list of possible ",
+      "train_excerpt": "440 Appendix B / Projects for Teaching Network Security There is also flexibility in the size of projects. Larger projects give students more sense of achievement, but students wit"
+    },
+    {
+      "cosine_sim": 0.7633,
+      "val_source": "stallings_7e",
+      "val_page": 698,
+      "val_chapter": "Appendix A Projects for Teaching Cryptography and Network Security",
+      "train_source": "stallings_nse_6e",
+      "train_page": 439,
+      "train_chapter": "Appendix B Projects for Teaching Network Security",
+      "val_excerpt": "Analysis and observation, theory and experience must never disdain or exclude each other; on the contrary, they support each other. \u2014On War, Carl Von Clausewitz Many instructors be",
+      "train_excerpt": "438 Appendix B / Projects for Teaching Network Security Many instructors believe that research or implementation projects are crucial to the clear understanding of network security"
+    },
+    {
+      "cosine_sim": 0.7589,
+      "val_source": "stallings_nse_6e",
+      "val_page": 61,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 254,
+      "train_chapter": "Chapter 8 Random Bit Generation and Stream Ciphers",
+      "val_excerpt": "\u25a0 \u25a0Generation of a symmetric key for use as a temporary session key. This function is used in a number of networking applications, such as Transport Layer Security (Chapter 5), Wi-",
+      "train_excerpt": "Although there are well-defined tests for determining that a sequence of bits matches a particular distribution, such as the uniform distribution, there is no such test to \u201cprove\u201d "
+    },
+    {
+      "cosine_sim": 0.7581,
+      "val_source": "stallings_nse_6e",
+      "val_page": 65,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 269,
+      "train_chapter": "Chapter 8 Random Bit Generation and Stream Ciphers",
+      "val_excerpt": "stream of 8-bit numbers that are apparently random. The pseudorandom stream is unpredictable without knowledge of the input key and has an apparently random character. The output o",
+      "train_excerpt": "The stream cipher is similar to the one-time pad discussed in Chapter 3. The difference is that a one-time pad uses a genuine random number stream, whereas a stream cipher uses a p"
+    },
+    {
+      "cosine_sim": 0.7515,
+      "val_source": "stallings_nse_6e",
+      "val_page": 67,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 271,
+      "train_chapter": "Chapter 8 Random Bit Generation and Stream Ciphers",
+      "val_excerpt": "Next we use T to produce the initial permutation of S. This involves starting with S[0] and going through to S[255] and, for each S[i], swapping S[i] with another byte in S accordi",
+      "train_excerpt": "Stream Generation Once the S vector is initialized, the input key is no longer used. Stream generation involves cycling through all the elements of S[i], and for each S[i], swappin"
+    },
+    {
+      "cosine_sim": 0.7399,
+      "val_source": "stallings_7e",
+      "val_page": 702,
+      "val_chapter": "Appendix A Projects for Teaching Cryptography and Network Security",
+      "train_source": "stallings_nse_6e",
+      "train_page": 442,
+      "train_chapter": "Appendix B Projects for Teaching Network Security",
+      "val_excerpt": "infrastructure and practices. As a result, they can then recommend suitable changes, which can improve the organization\u2019s IT security. These activities help students develop an app",
+      "train_excerpt": "The IRC includes a .jar file that is fully portable and a series of exercises. The tool and exercises were developed at U.S. Air Force Academy. B.7 Case Studies Teaching with case "
+    },
+    {
+      "cosine_sim": 0.7034,
+      "val_source": "stallings_7e",
+      "val_page": 703,
+      "val_chapter": "Appendix A Projects for Teaching Cryptography and Network Security",
+      "train_source": "stallings_nse_6e",
+      "train_page": 442,
+      "train_chapter": "Appendix B Projects for Teaching Network Security",
+      "val_excerpt": "702 APPENDIX A / PROJECTS FOR TEACHING CRYPTOGRAPHY addition, writing assignments help to overcome the tendency of students to pursue a subject with a minimum of personal engagemen",
+      "train_excerpt": "The IRC includes a .jar file that is fully portable and a series of exercises. The tool and exercises were developed at U.S. Air Force Academy. B.7 Case Studies Teaching with case "
+    },
+    {
+      "cosine_sim": 0.7006,
+      "val_source": "stallings_nse_6e",
+      "val_page": 49,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 90,
+      "train_chapter": "Chapter 3 Classical Encryption Techniques",
+      "val_excerpt": "Cryptography Cryptographic systems are generically classified along three independent dimensions: 1. The type of operations used for transforming plaintext to ciphertext. All \u00adencr",
+      "train_excerpt": "Cryptography Cryptographic systems are characterized along three independent dimensions: 1. The type of operations used for transforming plaintext to ciphertext. All encryption alg"
+    },
+    {
+      "cosine_sim": 0.6977,
+      "val_source": "stallings_nse_6e",
+      "val_page": 54,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 135,
+      "train_chapter": "Chapter 4 Block Ciphers and the Data Encryption Standard",
+      "val_excerpt": "Description of the Algorithm The plaintext is 64 bits in length and the key is 56 bits in length; longer plaintext amounts are processed in 64-bit blocks. The DES structure is a mi",
+      "train_excerpt": "4.4 THE STRENGTH OF DES Since its adoption as a federal standard, there have been lingering concerns about the level of security provided by DES. These concerns, by and large, fall"
+    },
+    {
+      "cosine_sim": 0.6888,
+      "val_source": "stallings_7e",
+      "val_page": 404,
+      "val_chapter": "Chapter 12 Message Authentication Codes",
+      "train_source": "stallings_nse_6e",
+      "train_page": 96,
+      "train_chapter": "Chapter 3 Public-Key Cryptography and Message Authentication",
+      "val_excerpt": "algorithm (Section 12.6). A single key K is used for both encryption and MAC algorithms. The input to the CCM encryption process consists of three elements. 1. Data that will be bo",
+      "train_excerpt": "0s as necessary so that the final block is also of length b. The CMAC operation then proceeds as before, except that a different n-bit key K2 is used instead of K1. To generate the"
+    },
+    {
+      "cosine_sim": 0.6854,
+      "val_source": "stallings_7e",
+      "val_page": 699,
+      "val_chapter": "Appendix A Projects for Teaching Cryptography and Network Security",
+      "train_source": "stallings_nse_6e",
+      "train_page": 440,
+      "train_chapter": "Appendix B Projects for Teaching Network Security",
+      "val_excerpt": "698 APPENDIX A / PROJECTS FOR TEACHING CRYPTOGRAPHY Unlike competing systems such as Mathematica, Maple, and MATLAB, there are no licensing agreements or fees involved with Sage. T",
+      "train_excerpt": "B.2 Hacking Project The aim of this project is to hack into a corporation\u2019s network through a series of steps. The Corporation is named Extreme In Security Corporation. As the name"
+    },
+    {
+      "cosine_sim": 0.68,
+      "val_source": "stallings_nse_6e",
+      "val_page": 77,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 248,
+      "train_chapter": "Chapter 7 Block Cipher Operation",
+      "val_excerpt": "2.9 Is it appropriate to reuse keys in RC4? Why or why not? 2.10 RC4 has a secret internal state which is a permutation of all the possible values of the vector S and the two indic",
+      "train_excerpt": "7.3 The Merkle\u2013Hellman attack on 3DES begins by assuming a value of A = 0 (Figure 7.1b). Then, for each of the 256 possible values of K1, the plaintext P that produces A = 0 is det"
+    },
+    {
+      "cosine_sim": 0.6641,
+      "val_source": "stallings_nse_6e",
+      "val_page": 62,
+      "val_chapter": "Chapter 2 Symmetric Encryption and Message Confidentiality",
+      "train_source": "stallings_7e",
+      "train_page": 255,
+      "train_chapter": "Chapter 8 Random Bit Generation and Stream Ciphers",
+      "val_excerpt": "numbers in the sequence and therefore unpredictable. However, as is discussed shortly, true random numbers are not always used; rather, sequences of numbers that appear to be rando",
+      "train_excerpt": "use of pseudorandom numbers is widely accepted. The same principle applies in statistical applications, in which a statistician takes a sample of a population and assumes that the "
+    },
+    {
+      "cosine_sim": 0.6611,
+      "val_source": "stallings_nse_6e",
+      "val_page": 435,
+      "val_chapter": "Appendix A Some Aspects of Number Theory",
+      "train_source": "stallings_7e",
+      "train_page": 51,
+      "train_chapter": "Chapter 2 Introduction to Number Theory",
+      "val_excerpt": "434 Appendix A / Some Aspects of Number Theory The value of any given positive integer can be specified by simply listing all the nonzero exponents in the foregoing formulation. Th",
+      "train_excerpt": "More formally, the positive integer c is said to be the greatest common divisor of a and b if 1. c is a divisor of a and of b. 2. any divisor of a and b is a divisor of c. An equiv"
+    }
+  ]
+}

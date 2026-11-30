@@ -1,0 +1,13 @@
+# CipherTutor AI core runtime dependencies (verified on /home/saksham/tf-gpu, Python 3.14.4)
+# Full environment snapshot is recorded in logs/pip_freeze_after.txt
+tensorflow==2.22.0rc0
+keras-nightly==3.16.0.dev2026110903
+numpy==2.5.4
+sentencepiece==0.2.3
+pymupdf==2.2
+pypdf==7.1.0
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+matplotlib==3.11.2
+pytest==9.2.0

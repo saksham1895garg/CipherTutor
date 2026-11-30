@@ -1,0 +1,936 @@
+{
+  "benchmark_7": {
+    "total_questions": 7,
+    "hits_at_1": 6,
+    "hit_at_1_rate": 0.8571,
+    "hits_at_3": 7,
+    "hit_at_3_rate": 1.0,
+    "results": [
+      {
+        "unit": "Core",
+        "question": "What are the four transformations in each round of AES?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "aes"
+        ],
+        "matched_top3": [
+          "aes",
+          "subbytes",
+          "shiftrows",
+          "mixcolumns"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 6 Advanced Encryption Standard | 6.2 AES Structure | Book p. 175 (PDF p. 176)",
+            "cosine_similarity": 0.1582,
+            "section_weight": 1.0,
+            "weighted_score": 0.1978,
+            "excerpt": "Figure 6.1 AES Encryption Process Initial transformation Key expansion Plaintext—16 bytes (128 bits) Key—M bytes Key (M bytes) Round 0 key (16 bytes) Round 1 key (16 bytes) Round N – 1 key (16 bytes) Round N key (16 bytes) Cipehertext—16 by"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 6 Advanced Encryption Standard | 6.3 AES Transformation Functions | Book p. 179 (PDF p. 180)",
+            "cosine_similarity": 0.1448,
+            "section_weight": 1.0,
+            "weighted_score": 0.1811,
+            "excerpt": "Figure 6.4 AES Encryption Round S SubBytes State State State State State ShiftRows MixColumns AddRoundKey r10 r11 r12 r13 r14 r15 identical to the encryption algorithm. This is a consequence of the particular structure of AES. 9. Once it is"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 6 Advanced Encryption Standard | 6.3 AES Transformation Functions | Book p. 189 (PDF p. 190)",
+            "cosine_similarity": 0.1346,
+            "section_weight": 1.0,
+            "weighted_score": 0.1683,
+            "excerpt": "second matrix is the round key. The inverse add round key transformation is identical to the forward add round key transformation, because the XOR operation is its own inverse. RATIONALE The add round key transformation is as simple as poss"
+          }
+        ]
+      },
+      {
+        "unit": "Core",
+        "question": "Explain how HMAC uses a cryptographic hash function and secret key.",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "hmac",
+          "hash",
+          "key"
+        ],
+        "matched_top3": [
+          "hmac",
+          "hash",
+          "key"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 12 Message Authentication Codes | 12.5 MACs Based on Hash Functions: HMAC | Book p. 394 (PDF p. 395)",
+            "cosine_similarity": 0.2475,
+            "section_weight": 1.0,
+            "weighted_score": 0.3094,
+            "excerpt": "HMAC Later in this chapter, we look at examples of a MAC based on the use of a symmetric block cipher. This has traditionally been the most common approach to constructing a MAC. In recent years, there has been increased interest in develop"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 11 Cryptographic Hash Functions | Book p. 340 (PDF p. 341)",
+            "cosine_similarity": 0.2195,
+            "section_weight": 1.0,
+            "weighted_score": 0.2744,
+            "excerpt": "to implement a cryptographic hash function. The remainder of the chapter is devoted to the most important and widely used family of cryptographic hash functions, the Secure Hash Algorithm (SHA) family. Appendix N describes MD5, a well-known"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 11 Cryptographic Hash Functions | 11.1 Applications of Cryptographic Hash Functions | Book p. 344 (PDF p. 345)",
+            "cosine_similarity": 0.2151,
+            "section_weight": 1.0,
+            "weighted_score": 0.2688,
+            "excerpt": "message M and a secret key K, and it produces a fixed-size output that is secure against an opponent who does not know the secret key. In practice, specific MAC algorithms are designed that are generally more efficient than an encryption al"
+          }
+        ]
+      },
+      {
+        "unit": "Core",
+        "question": "How does the RSA encryption and decryption algorithm work?",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "matched_top1": [],
+        "matched_top3": [
+          "rsa",
+          "public"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 6 Advanced Encryption Standard | 6.6 AES Implementation | Book p. 197 (PDF p. 198)",
+            "cosine_similarity": 0.1702,
+            "section_weight": 1.0,
+            "weighted_score": 0.2127,
+            "excerpt": "encryption, although the form of the key schedules for encryption and decryption is the same. This has the disadvantage that two separate software or firmware modules are needed for applications that require both encryption and decryption. "
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 6 Advanced Encryption Standard | 6.2 AES Structure | Book p. 178 (PDF p. 179)",
+            "cosine_similarity": 0.1648,
+            "section_weight": 1.0,
+            "weighted_score": 0.206,
+            "excerpt": "is easily reversible. For the Substitute Byte, ShiftRows, and MixColumns stages, an inverse function is used in the decryption algorithm. For the AddRoundKey stage, the inverse is achieved by XORing the same round key to the block, using th"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 9 Public-Key Cryptography and RSA | 9.1 Principles of Public-Key Cryptosystems | Book p. 286 (PDF p. 287)",
+            "cosine_similarity": 0.1356,
+            "section_weight": 1.0,
+            "weighted_score": 0.1695,
+            "excerpt": "to the satisfaction of all parties, that a digital message had been sent by a particular person? This is a somewhat broader requirement than that of authentication, and its characteristics and ramifications are explored in Chapter 13. Diffi"
+          }
+        ]
+      },
+      {
+        "unit": "Core",
+        "question": "What is the purpose of Diffie-Hellman key exchange?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "diffie",
+          "hellman",
+          "key"
+        ],
+        "matched_top3": [
+          "diffie",
+          "hellman",
+          "key"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 10 Other Public-Key Cryptosystems | 10.1 Diffie-Hellman Key Exchange | Book p. 314 (PDF p. 315)",
+            "cosine_similarity": 0.3734,
+            "section_weight": 1.0,
+            "weighted_score": 0.4668,
+            "excerpt": "[WILL76] and claims to have discovered it several years prior to that; see [ELLI99] for a discussion. LEARNING OBJECTIVES After studying this chapter, you should be able to: ◆ Define Diffie–Hellman key exchange. ◆ Understand the man-in-the-"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 10 Other Public-Key Cryptosystems | 10.1 Diffie-Hellman Key Exchange | Book p. 314 (PDF p. 315)",
+            "cosine_similarity": 0.344,
+            "section_weight": 1.0,
+            "weighted_score": 0.43,
+            "excerpt": "This chapter begins with a description of one of the earliest and simplest PKCS: Diffie–Hellman key exchange. The chapter then looks at another important scheme, the Elgamal PKCS. Next, we look at the increasingly important PKCS known as el"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 10 Other Public-Key Cryptosystems | 10.1 Diffie-Hellman Key Exchange | Book p. 317 (PDF p. 318)",
+            "cosine_similarity": 0.2968,
+            "section_weight": 1.0,
+            "weighted_score": 0.371,
+            "excerpt": "compromised in the following way. 1. Alice sends an encrypted message M: E(K2, M). 2. Darth intercepts the encrypted message and decrypts it to recover M. 3. Darth sends Bob E(K1, M) or E(K1, M=), where M= is any message. In the first case,"
+          }
+        ]
+      },
+      {
+        "unit": "Core",
+        "question": "What fields are contained in an X.509 digital certificate?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "x.509",
+          "certificate"
+        ],
+        "matched_top3": [
+          "x.509",
+          "certificate"
+        ],
+        "top_results": [
+          {
+            "source_id": "notes_auth_access",
+            "citation": "Teacher Notes: Authentication and Access Control | 6.2 Brute-Force and Dictionary Attacks | PDF p. 4",
+            "cosine_similarity": 0.1665,
+            "section_weight": 1.0,
+            "weighted_score": 0.1915,
+            "excerpt": "when properly configured. Encryption in transit does not, however, protect a token already stolen from an endpoint. 5. Certificate-Based Authentication 5.1 X.509 Digital Certificates Certificate-based authentication uses a digital certifica"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 14 Key Management and Distribution | 14.4 X.509 Certificates | Book p. 460 (PDF p. 461)",
+            "cosine_similarity": 0.1276,
+            "section_weight": 1.0,
+            "weighted_score": 0.1595,
+            "excerpt": "unique identifier or subject unique identifier are present, the value must be version 2. If one or more extensions are present, the version must be version 3. Although the X.509 specification is currently at version 7, no changes have been "
+          },
+          {
+            "source_id": "notes_secure_comm",
+            "citation": "Teacher Notes: Secure Communication Principles | 14. Quick Revision: Key Terms | PDF p. 8",
+            "cosine_similarity": 0.1359,
+            "section_weight": 1.0,
+            "weighted_score": 0.1562,
+            "excerpt": "Elliptic-Curve Cryptography TLS / SSL Transport Layer Security / Secure Sockets Layer HTTPS HyperText Transfer Protocol Secure VPN Virtual Private Network SHA-256 Secure Hash Algorithm with a 256-bit digest MAC Message Authentication Code I"
+          }
+        ]
+      },
+      {
+        "unit": "Core",
+        "question": "How does Kerberos authenticate clients using a Ticket Granting Ticket?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "kerberos",
+          "ticket"
+        ],
+        "matched_top3": [
+          "kerberos",
+          "ticket"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 15 User Authentication | 15.3 Kerberos | Book p. 498 (PDF p. 499)",
+            "cosine_similarity": 0.3425,
+            "section_weight": 1.0,
+            "weighted_score": 0.4281,
+            "excerpt": "TGS that a new ticket-granting ticket with a different network address may be issued based on this ticket-granting ticket. FORWARDED Indicates that this ticket has either been forwarded or was issued based on authentication involving a forw"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 15 User Authentication | 15.3 Kerberos | Book p. 487 (PDF p. 488)",
+            "cosine_similarity": 0.2561,
+            "section_weight": 1.0,
+            "weighted_score": 0.3202,
+            "excerpt": "new service request. Finally, note that the ticket-granting ticket is encrypted with a secret key known only to the AS and the TGS. This prevents alteration of the ticket. The ticket is reencrypted with a key based on the user’s password. T"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 15 User Authentication | 15.3 Kerberos | Book p. 499 (PDF p. 500)",
+            "cosine_similarity": 0.2428,
+            "section_weight": 1.0,
+            "weighted_score": 0.3036,
+            "excerpt": "in time when a new ticket is required, the client can get the appropriate ticket validated. With this approach, the client does not have to repeatedly use its ticketgranting ticket to obtain a service-granting ticket. In version 5, it is po"
+          }
+        ]
+      },
+      {
+        "unit": "Core",
+        "question": "What is a Feistel cipher structure in DES?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "feistel",
+          "des"
+        ],
+        "matched_top3": [
+          "feistel",
+          "des"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 4 Block Ciphers and the Data Encryption Standard | Book p. 118 (PDF p. 119)",
+            "cosine_similarity": 0.2626,
+            "section_weight": 1.0,
+            "weighted_score": 0.3283,
+            "excerpt": "4.1 Traditional Block Cipher Structure Stream Ciphers and Block Ciphers Motivation for the Feistel Cipher Structure The Feistel Cipher 4.2 The Data Encryption Standard DES Encryption DES Decryption 4.3 A DES Example Results The Avalanche Ef"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 4 Block Ciphers and the Data Encryption Standard | 4.1 Traditional Block Cipher Structure | Book p. 119 (PDF p. 120)",
+            "cosine_similarity": 0.2455,
+            "section_weight": 1.0,
+            "weighted_score": 0.3069,
+            "excerpt": "block cipher design. Compared to public-key ciphers, such as RSA, the structure of DES and most symmetric ciphers is very complex and cannot be explained as easily as RSA and similar algorithms. Accordingly, the reader may wish to begin wit"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 4 Block Ciphers and the Data Encryption Standard | 4.1 Traditional Block Cipher Structure | Book p. 124 (PDF p. 125)",
+            "cosine_similarity": 0.239,
+            "section_weight": 1.0,
+            "weighted_score": 0.2988,
+            "excerpt": "In fact, Feistel’s is a practical application of a proposal by Claude Shannon to develop a product cipher that alternates confusion and diffusion functions [SHAN49].3 We look next at these concepts of diffusion and confusion and then presen"
+          }
+        ]
+      }
+    ]
+  },
+  "benchmark_15_5units": {
+    "total_questions": 15,
+    "hits_at_1": 15,
+    "hit_at_1_rate": 1.0,
+    "hits_at_3": 15,
+    "hit_at_3_rate": 1.0,
+    "results": [
+      {
+        "unit": "Unit 1",
+        "question": "What is the difference between active and passive security attacks?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "active",
+          "passive",
+          "attack"
+        ],
+        "matched_top3": [
+          "active",
+          "passive",
+          "attack"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 1 Computer and Network Security Concepts | 1.3 Security Attacks | Book p. 27 (PDF p. 28)",
+            "cosine_similarity": 0.2046,
+            "section_weight": 1.0,
+            "weighted_score": 0.2558,
+            "excerpt": "1.3 SECURITY ATTACKS A useful means of classifying security attacks, used both in X.800 and RFC 4949, is in terms of passive attacks and active attacks (Figure 1.2). A passive attack attempts to learn or make use of information from the sys"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 1 Computer and Network Security Concepts | 1.3 Security Attacks | Book p. 28 (PDF p. 29)",
+            "cosine_similarity": 0.1628,
+            "section_weight": 1.0,
+            "weighted_score": 0.2035,
+            "excerpt": "A masquerade takes place when one entity pretends to be a different entity (path 2 of Figure 1.2b is active). A masquerade attack usually includes one of the other forms of active attack. For example, authentication sequences can be capture"
+          },
+          {
+            "source_id": "stallings_nse_6e",
+            "citation": "Network Security Essentials: Applications and Standards (6th Edition) - William Stallings | Chapter 1 Introduction | 1.3 Security Attacks | Book p. 25 (PDF p. 26)",
+            "cosine_similarity": 0.2028,
+            "section_weight": 1.0,
+            "weighted_score": 0.1825,
+            "excerpt": "and they make use of one or more security mechanisms to provide the service. In the literature, the terms threat and attack are commonly used to mean more or less the same thing. Table 1.1 provides definitions taken from RFC 4949, Internet "
+          }
+        ]
+      },
+      {
+        "unit": "Unit 1",
+        "question": "Explain the Caesar cipher and its cryptanalysis limitations.",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "caesar",
+          "cipher"
+        ],
+        "matched_top3": [
+          "caesar",
+          "shift",
+          "cipher"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 3 Classical Encryption Techniques | 3.2 Substitution Techniques | Book p. 93 (PDF p. 94)",
+            "cosine_similarity": 0.1422,
+            "section_weight": 1.0,
+            "weighted_score": 0.1778,
+            "excerpt": "where k takes on a value in the range 1 to 25. The decryption algorithm is simply p = D(k, C) = (C - k) mod 26 (3.2) If it is known that a given ciphertext is a Caesar cipher, then a brute-force cryptanalysis is easily performed: simply try"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 3 Classical Encryption Techniques | Book p. 85 (PDF p. 86)",
+            "cosine_similarity": 0.1301,
+            "section_weight": 1.0,
+            "weighted_score": 0.1626,
+            "excerpt": "PART TWO: SYMMETRIC CIPHERS CHAPTER Classical Encryption Techniques 3.1 Symmetric Cipher Model Cryptography Cryptanalysis and Brute-Force Attack 3.2 Substitution Techniques Caesar Cipher Monoalphabetic Ciphers Playfair Cipher Hill Cipher Po"
+          },
+          {
+            "source_id": "notes_classical_crypto",
+            "citation": "Teacher Notes: Classical Cryptography and its Limitations | PDF p. 1",
+            "cosine_similarity": 0.1389,
+            "section_weight": 1.0,
+            "weighted_score": 0.1597,
+            "excerpt": "Classical cryptography refers to encryption techniques used prior to the computer age. They generally operate on a character-by-character (or letter-by-letter) basis and can be split into two primary families: Substitution and Transposition"
+          }
+        ]
+      },
+      {
+        "unit": "Unit 1",
+        "question": "What is steganography and how does it differ from cryptography?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "steganography",
+          "hide",
+          "hidden",
+          "cover"
+        ],
+        "matched_top3": [
+          "steganography",
+          "hide",
+          "hidden",
+          "cover"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 3 Classical Encryption Techniques | 3.5 Steganography | Book p. 111 (PDF p. 112)",
+            "cosine_similarity": 0.1884,
+            "section_weight": 1.0,
+            "weighted_score": 0.2355,
+            "excerpt": "effective. Also, once the system is discovered, it becomes virtually worthless. This problem, too, can be overcome if the insertion method depends on some sort of key (e.g., see Problem 3.22). Alternatively, a message can be first encrypted"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 3 Classical Encryption Techniques | 3.5 Steganography | Book p. 110 (PDF p. 111)",
+            "cosine_similarity": 0.1691,
+            "section_weight": 1.0,
+            "weighted_score": 0.2114,
+            "excerpt": "prominent. DES is introduced in Chapter 4. 3.5 STEGANOGRAPHY We conclude with a discussion of a technique that (strictly speaking), is not encryption, namely, steganography. A plaintext message may be hidden in one of two ways. The methods "
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 3 Classical Encryption Techniques | 3.5 Steganography | Book p. 110 (PDF p. 111)",
+            "cosine_similarity": 0.1621,
+            "section_weight": 1.0,
+            "weighted_score": 0.2027,
+            "excerpt": "repeats. The addition of fourth and fifth rotors results in periods of 456,976 and 11,881,376 letters, respectively. Thus, a given setting of a 5-rotor machine is equivalent to a Vigenère cipher with a key length of 11,881,376. Such a schem"
+          }
+        ]
+      },
+      {
+        "unit": "Unit 2",
+        "question": "Why is DES not considered secure?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "des",
+          "key"
+        ],
+        "matched_top3": [
+          "des",
+          "key",
+          "exhaustive",
+          "brute"
+        ],
+        "top_results": [
+          {
+            "source_id": "paar_understanding_crypto",
+            "citation": "Understanding Cryptography - Christof Paar and Jan Pelzl | The Data Encryption Standard (DES) and Alternatives | Book p. 55 (PDF p. 70)",
+            "cosine_similarity": 0.1085,
+            "section_weight": 1.0,
+            "weighted_score": 0.0977,
+            "excerpt": "Chapter 3 The Data Encryption Standard (DES) and Alternatives The Data Encryption Standard (DES) has been by far the most popular block cipher for most of the last 30 years. Even though it is nowadays not considered secure against a determi"
+          },
+          {
+            "source_id": "paar_understanding_crypto",
+            "citation": "Understanding Cryptography - Christof Paar and Jan Pelzl | The Data Encryption Standard (DES) and Alternatives | Security of DES | Book p. 72 (PDF p. 87)",
+            "cosine_similarity": 0.1083,
+            "section_weight": 1.0,
+            "weighted_score": 0.0975,
+            "excerpt": "be attacked in several ways. With respect to cryptographic attacks, we distinguish between exhaustive key search or bruteforce attacks, and analytical attacks. The latter was demonstrated with the LFSR attack in Sect. 2.3.2, where we could "
+          },
+          {
+            "source_id": "trappe_washington_2e",
+            "citation": "Introduction to Cryptography with Coding Theory (2nd Edition) - Trappe and Washington | PDF p. 79",
+            "cosine_similarity": 0.1069,
+            "section_weight": 1.0,
+            "weighted_score": 0.0909,
+            "excerpt": "days on average. The DES Cracker was by no means an optimum model for cracking DES. In particular, each of the chips that it used ran at 40 MHz, which is slow by modern standards. Newer models could certainly be produced in the future that "
+          }
+        ]
+      },
+      {
+        "unit": "Unit 2",
+        "question": "What are the advantages of Counter (CTR) block cipher mode?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "ctr",
+          "counter"
+        ],
+        "matched_top3": [
+          "ctr",
+          "counter",
+          "parallel"
+        ],
+        "top_results": [
+          {
+            "source_id": "paar_understanding_crypto",
+            "citation": "Understanding Cryptography - Christof Paar and Jan Pelzl | More About Block Ciphers | Counter Mode (CTR) | Book p. 132 (PDF p. 146)",
+            "cosine_similarity": 0.3096,
+            "section_weight": 1.0,
+            "weighted_score": 0.2786,
+            "excerpt": "which uses a block cipher as a stream cipher is the Counter (CTR) mode. As in the OFB and CFB modes, the key stream is computed in a blockwise fashion. The input to the block cipher is a counter which assumes a different value every time th"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 7 Block Cipher Operation | 7.6 Counter Mode | Book p. 223 (PDF p. 224)",
+            "cosine_similarity": 0.1864,
+            "section_weight": 1.0,
+            "weighted_score": 0.233,
+            "excerpt": "One way to ensure the uniqueness of counter values is to continue to increment the counter value by 1 across messages. That is, the first counter value of the each message is one more than the last counter value of the preceding message. [L"
+          },
+          {
+            "source_id": "paar_understanding_crypto",
+            "citation": "Understanding Cryptography - Christof Paar and Jan Pelzl | More About Block Ciphers | Counter Mode (CTR) | Book p. 133 (PDF p. 147)",
+            "cosine_similarity": 0.2434,
+            "section_weight": 1.0,
+            "weighted_score": 0.219,
+            "excerpt": "sent to Bob together with the ﬁrst ciphertext block. The counter CTR can either be a regular integer counter or a slightly more complex function such as a maximum-length LFSR. One might wonder why so many modes are needed. One attractive fe"
+          }
+        ]
+      },
+      {
+        "unit": "Unit 2",
+        "question": "Explain Shannon's concepts of confusion and diffusion.",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "confusion",
+          "diffusion",
+          "shannon"
+        ],
+        "matched_top3": [
+          "confusion",
+          "diffusion",
+          "shannon"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 4 Block Ciphers and the Data Encryption Standard | 4.1 Traditional Block Cipher Structure | Book p. 124 (PDF p. 125)",
+            "cosine_similarity": 0.2355,
+            "section_weight": 1.0,
+            "weighted_score": 0.2943,
+            "excerpt": "In fact, Feistel’s is a practical application of a proposal by Claude Shannon to develop a product cipher that alternates confusion and diffusion functions [SHAN49].3 We look next at these concepts of diffusion and confusion and then presen"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 4 Block Ciphers and the Data Encryption Standard | 4.1 Traditional Block Cipher Structure | Book p. 124 (PDF p. 125)",
+            "cosine_similarity": 0.2076,
+            "section_weight": 1.0,
+            "weighted_score": 0.2595,
+            "excerpt": "cryptanalyst may be able to deduce the encryption key, part of the key, or at least a set of keys likely to contain the exact key. In what Shannon refers to as a strongly ideal cipher, all statistics of the ciphertext are independent of the"
+          },
+          {
+            "source_id": "paar_understanding_crypto",
+            "citation": "Understanding Cryptography - Christof Paar and Jan Pelzl | The Data Encryption Standard (DES) and Alternatives | Confusion and Diffusion | Book p. 57 (PDF p. 72)",
+            "cosine_similarity": 0.2673,
+            "section_weight": 1.0,
+            "weighted_score": 0.2405,
+            "excerpt": "is the bit permutation, which is used frequently within DES. AES uses the more advanced Mixcolumn operation. Ciphers which only perform confusion, such as the Shift Cipher (cf. Sect. 1.4.3) or the World War II encryption machine Enigma, are"
+          }
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "question": "State Fermat's Little Theorem and Euler's totient function.",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "fermat",
+          "euler"
+        ],
+        "matched_top3": [
+          "fermat",
+          "euler",
+          "totient",
+          "prime"
+        ],
+        "top_results": [
+          {
+            "source_id": "paar_understanding_crypto",
+            "citation": "Understanding Cryptography - Christof Paar and Jan Pelzl | Introduction to Public-Key Cryptography | Fermat's Little Theorem and Euler's Theorem | Book p. 167 (PDF p. 181)",
+            "cosine_similarity": 0.4583,
+            "section_weight": 1.0,
+            "weighted_score": 0.4125,
+            "excerpt": "Since it works modulo m, it is applicable to integer rings Zm. We show now an example for Euler’s theorem with small values. Example 6.12. Let m = 12 and a = 5. First, we compute Euler’s phi function of m:"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 2 Introduction to Number Theory | 2.1 Divisibility and the Division Algorithm | Book p. 47 (PDF p. 48)",
+            "cosine_similarity": 0.3213,
+            "section_weight": 1.0,
+            "weighted_score": 0.4016,
+            "excerpt": "operation of the extended Euclidean algorithm. ◆ Discuss key concepts relating to prime numbers. ◆ Understand Fermat’s theorem. ◆ Understand Euler’s theorem. ◆ Define Euler’s totient function. ◆ Make a presentation on the topic of testing f"
+          },
+          {
+            "source_id": "paar_understanding_crypto",
+            "citation": "Understanding Cryptography - Christof Paar and Jan Pelzl | Introduction to Public-Key Cryptography | Fermat's Little Theorem and Euler's Theorem | Book p. 166 (PDF p. 180)",
+            "cosine_similarity": 0.4125,
+            "section_weight": 1.0,
+            "weighted_score": 0.3712,
+            "excerpt": "describe next two theorems which are quite useful in public-key crpytography. We start with Fermat’s Little Theorem.1 The theorem is helpful for primality testing and in many other aspects of public-key cryptography. The theorem gives a see"
+          }
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "question": "What is the difference between RSA and AES?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "rsa",
+          "symmetric",
+          "public-key",
+          "asymmetric"
+        ],
+        "matched_top3": [
+          "rsa",
+          "aes",
+          "symmetric",
+          "public-key",
+          "asymmetric"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 9 Public-Key Cryptography and RSA | Book p. 283 (PDF p. 284)",
+            "cosine_similarity": 0.1176,
+            "section_weight": 1.0,
+            "weighted_score": 0.147,
+            "excerpt": "Public-Key Cryptography and RSA 9.1 Principles of Public-Key Cryptosystems Public-Key Cryptosystems Applications for Public-Key Cryptosystems Requirements for Public-Key Cryptography Public-Key Cryptanalysis 9.2 The RSA Algorithm Descriptio"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 19 Electronic Mail Security | 19.4 S/MIME | Book p. 633 (PDF p. 634)",
+            "cosine_similarity": 0.1117,
+            "section_weight": 1.0,
+            "weighted_score": 0.1396,
+            "excerpt": "a message digest to be used in forming a digital signature. MUST support SHA-256 SHOULD support SHA-1 Receiver SHOULD support MD5 for backward compatibility Use message digest to form a digital signature. MUST support RSA with SHA-256 SHOUL"
+          },
+          {
+            "source_id": "notes_secure_comm",
+            "citation": "Teacher Notes: Secure Communication Principles | 4. Integrity | 4.2 Hash functions: SHA-256 | PDF p. 2",
+            "cosine_similarity": 0.1209,
+            "section_weight": 1.0,
+            "weighted_score": 0.139,
+            "excerpt": "3.2 Encryption: AES, RSA, and ECC Encryption transforms readable data (plaintext) into protected data (ciphertext) using cryptographic keys. An authorized recipient with the appropriate key can recover the information. The standard encrypti"
+          }
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "question": "Why is a digital signature not encryption?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "signature",
+          "authentic",
+          "sign"
+        ],
+        "matched_top3": [
+          "signature",
+          "authentic",
+          "sign"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 13 Digital Signatures | Book p. 419 (PDF p. 420)",
+            "cosine_similarity": 0.1692,
+            "section_weight": 1.0,
+            "weighted_score": 0.2115,
+            "excerpt": "13.1 Digital Signatures Properties Attacks and Forgeries Digital Signature Requirements Direct Digital Signature 13.2 Elgamal Digital Signature Scheme 13.3 Schnorr Digital Signature Scheme 13.4 NIST Digital Signature Algorithm The DSA Appro"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 13 Digital Signatures | Book p. 420 (PDF p. 421)",
+            "cosine_similarity": 0.1465,
+            "section_weight": 1.0,
+            "weighted_score": 0.1831,
+            "excerpt": "Elgamal and Schnorr digital signature schemes, understanding of which makes it easier to understand the NIST Digital Signature Algorithm (DSA). The chapter then covers the two other important standardized digital signature schemes: the Elli"
+          },
+          {
+            "source_id": "paar_understanding_crypto",
+            "citation": "Understanding Cryptography - Christof Paar and Jan Pelzl | Digital Signatures | Schoolbook RSA Digital Signature | Book p. 265 (PDF p. 277)",
+            "cosine_similarity": 0.1938,
+            "section_weight": 1.0,
+            "weighted_score": 0.1745,
+            "excerpt": "services which are often needed in practice. Proof. We now prove that the scheme is correct, i.e., that the veriﬁcation process yields a “true” statement if the message and signature have not been altered during transmission. We start from "
+          }
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "question": "How does HMAC work?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "hmac",
+          "hash",
+          "key"
+        ],
+        "matched_top3": [
+          "hmac",
+          "hash",
+          "key"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 12 Message Authentication Codes | 12.5 MACs Based on Hash Functions: HMAC | Book p. 394 (PDF p. 395)",
+            "cosine_similarity": 0.1938,
+            "section_weight": 1.0,
+            "weighted_score": 0.2422,
+            "excerpt": "does not rely on a secret key. There have been a number of proposals for the incorporation of a secret key into an existing hash algorithm. The approach that has received the most support is HMAC [BELL96a, BELL96b]. HMAC has been issued as "
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 12 Message Authentication Codes | 12.5 MACs Based on Hash Functions: HMAC | Book p. 395 (PDF p. 396)",
+            "cosine_similarity": 0.1654,
+            "section_weight": 1.0,
+            "weighted_score": 0.2068,
+            "excerpt": "be used as a module in implementing HMAC. In this way, the bulk of the HMAC code is prepackaged and ready to use without modification. Second, if it is ever desired to replace a given hash function in an HMAC implementation, all that is req"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 12 Message Authentication Codes | 12.5 MACs Based on Hash Functions: HMAC | Book p. 398 (PDF p. 399)",
+            "cosine_similarity": 0.1635,
+            "section_weight": 1.0,
+            "weighted_score": 0.2044,
+            "excerpt": "by the hash function. This more efficient implementation is especially worthwhile if most of the messages for which a MAC is computed are short. Security of HMAC The security of any MAC function based on an embedded hash function depends in"
+          }
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "question": "What are preimage resistance and collision resistance in hash functions?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "collision",
+          "preimage",
+          "hash"
+        ],
+        "matched_top3": [
+          "collision",
+          "preimage",
+          "hash"
+        ],
+        "top_results": [
+          {
+            "source_id": "paar_understanding_crypto",
+            "citation": "Understanding Cryptography - Christof Paar and Jan Pelzl | Hash Functions | Second Preimage Resistance or Weak Collision Resistance | Book p. 298 (PDF p. 310)",
+            "cosine_similarity": 0.3904,
+            "section_weight": 1.0,
+            "weighted_score": 0.3514,
+            "excerpt": "attack. However, Oscar can always randomly pick x2 values, compute their hash values and check whether they are equal to h(x1). This is similar to an exhaustive key search for a symmetric cipher. In order to prevent this attack given today’"
+          },
+          {
+            "source_id": "paar_understanding_crypto",
+            "citation": "Understanding Cryptography - Christof Paar and Jan Pelzl | Hash Functions | Second Preimage Resistance or Weak Collision Resistance | Book p. 297 (PDF p. 309)",
+            "cosine_similarity": 0.379,
+            "section_weight": 1.0,
+            "weighted_score": 0.3411,
+            "excerpt": "the signature is computed as: s = sigkpr,B(z) ≡zd mod n The attacker Oscar can use Bob’s public key to compute se ≡z mod n. If the hash function is not one-way, Oscar can now compute the message x from h−1(z) = x. Thus, the symmetric encryp"
+          },
+          {
+            "source_id": "paar_understanding_crypto",
+            "citation": "Understanding Cryptography - Christof Paar and Jan Pelzl | Hash Functions | Second Preimage Resistance or Weak Collision Resistance | Book p. 297 (PDF p. 309)",
+            "cosine_similarity": 0.3654,
+            "section_weight": 1.0,
+            "weighted_score": 0.3289,
+            "excerpt": "11.2 Security Requirements of Hash Functions \u0001 \u0002\u0001 \u0002\u0002\u0001\u0002\u0001\u0003 \u0001\u0004\u0002\u0001\u0005\u0001\u0002\u0001\u0001\u0004\u0002\u0002\u0005 \u0006\u0007\b \u0001 \u0007\u000e\u000f\u0010\u0011\u0007 \u0007\u0006\u000e\u0006\u0012\u0010 \b\u0007 \u0001 \u0002 \u0001\u0004\u0002\u0005 \u0007\u000e\u000f\u0010\u0011\u0007\u0001 \u0007\u0006\u000e\u0006\u0012\u0010 \b\u0007 \u0001 \u0002\u0002\u0001\u0002\u0001\u0003 \u0001\u0004\u0002\u0001\u0005\u0001\u0002\u0001\u0001\u0004\u0002\u0002\u0005 \b \u0013\u0013\u000e\u0006\u000e \u0001 \u0007\u0006\u000e\u0006\u0012\u0010 \b\u0007 \u0002\u0001\u0001\u0002\u0001\u0003 Fig. 11.4 The three security properties of hash functions 11.2.1 Prei"
+          }
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "question": "Explain the role of the Ticket Granting Server in Kerberos.",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "kerberos",
+          "ticket",
+          "tgs"
+        ],
+        "matched_top3": [
+          "kerberos",
+          "ticket",
+          "tgs"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 15 User Authentication | 15.3 Kerberos | Book p. 498 (PDF p. 499)",
+            "cosine_similarity": 0.2509,
+            "section_weight": 1.0,
+            "weighted_score": 0.3137,
+            "excerpt": "TGS that a new ticket-granting ticket with a different network address may be issued based on this ticket-granting ticket. FORWARDED Indicates that this ticket has either been forwarded or was issued based on authentication involving a forw"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 15 User Authentication | 15.3 Kerberos | Book p. 499 (PDF p. 500)",
+            "cosine_similarity": 0.2068,
+            "section_weight": 1.0,
+            "weighted_score": 0.2585,
+            "excerpt": "in time when a new ticket is required, the client can get the appropriate ticket validated. With this approach, the client does not have to repeatedly use its ticketgranting ticket to obtain a service-granting ticket. In version 5, it is po"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 15 User Authentication | 15.3 Kerberos | Book p. 489 (PDF p. 490)",
+            "cosine_similarity": 0.1899,
+            "section_weight": 1.0,
+            "weighted_score": 0.2374,
+            "excerpt": "then send ticket and authenticator that contains user’s name, network address, and time to TGS. ticket + session key request servicegranting ticket ticket + session key once per type of service 4. TGS decrypts ticket and authenticator, veri"
+          }
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "question": "How does the TLS handshake protocol establish a secure session?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "tls",
+          "handshake"
+        ],
+        "matched_top3": [
+          "tls",
+          "handshake",
+          "session",
+          "cipher"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 17 Transport-Level Security | 17.2 Transport Layer Security | Book p. 556 (PDF p. 557)",
+            "cosine_similarity": 0.1745,
+            "section_weight": 1.0,
+            "weighted_score": 0.2181,
+            "excerpt": "Handshake Protocol The most complex part of TLS is the Handshake Protocol. This protocol allows the server and client to authenticate each other and to negotiate an encryption and MAC algorithm and cryptographic keys to be used to protect d"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 17 Transport-Level Security | 17.2 Transport Layer Security | Book p. 550 (PDF p. 551)",
+            "cosine_similarity": 0.1563,
+            "section_weight": 1.0,
+            "weighted_score": 0.1954,
+            "excerpt": "The TLS Record Protocol provides basic security services to various higherlayer protocols. In particular, the Hypertext Transfer Protocol (HTTP), which provides the transfer service for Web client/server interaction, can operate on top of T"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 17 Transport-Level Security | 17.2 Transport Layer Security | Book p. 551 (PDF p. 552)",
+            "cosine_similarity": 0.1479,
+            "section_weight": 1.0,
+            "weighted_score": 0.1849,
+            "excerpt": "encrypted by the server and decrypted by the client. ■Client write key: The symmetric encryption key for data encrypted by the client and decrypted by the server. ■Initialization vectors: When a block cipher in CBC mode is used, an initiali"
+          }
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "question": "How does an IPsec Virtual Private Network protect IP packets?",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "vpn"
+        ],
+        "matched_top3": [
+          "ipsec",
+          "vpn",
+          "tunnel",
+          "esp"
+        ],
+        "top_results": [
+          {
+            "source_id": "notes_attacks_vpn",
+            "citation": "Teacher Notes: Network Attacks and Virtual Private Network | 5. Introduction to Virtual Private Networks | 5.3 VPN as a Security Countermeasure | PDF p. 3",
+            "cosine_similarity": 0.1705,
+            "section_weight": 1.0,
+            "weighted_score": 0.1961,
+            "excerpt": "2. The victim sends traffic intended for the gateway, but the attacker receives the traffic first. 3. The attacker can inspect or modify intercepted traffic. 4. The attacker forwards the traffic to the gateway, keeping communication flowing"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 20 IP Security | 20.1 IP Security Overview | Book p. 664 (PDF p. 665)",
+            "cosine_similarity": 0.1517,
+            "section_weight": 1.0,
+            "weighted_score": 0.1896,
+            "excerpt": "transmission is also possible with individual users who dial into the WAN. Such user workstations must implement the IPsec protocols to provide security. Benefits of IPsec Some of the benefits of IPsec: ■When IPsec is implemented in a firew"
+          },
+          {
+            "source_id": "stallings_7e",
+            "citation": "Cryptography and Network Security: Principles and Practice (7th Edition) - William Stallings | Chapter 20 IP Security | 20.1 IP Security Overview | Book p. 663 (PDF p. 664)",
+            "cosine_similarity": 0.1178,
+            "section_weight": 1.0,
+            "weighted_score": 0.1472,
+            "excerpt": "unauthorized monitoring and control of network traffic and the need to secure enduser-to-end-user traffic using authentication and encryption mechanisms. To provide security, the IAB included authentication and encryption as necessary secur"
+          }
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "question": "Compare packet-filtering firewalls and stateful inspection firewalls.",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "matched_top1": [
+          "firewall",
+          "packet",
+          "stateful",
+          "filter"
+        ],
+        "matched_top3": [
+          "firewall",
+          "packet",
+          "stateful",
+          "filter"
+        ],
+        "top_results": [
+          {
+            "source_id": "stallings_nse_6e",
+            "citation": "Network Security Essentials: Applications and Standards (6th Edition) - William Stallings | Chapter 12 Firewalls | Book p. 410 (PDF p. 411)",
+            "cosine_similarity": 0.2952,
+            "section_weight": 1.0,
+            "weighted_score": 0.2657,
+            "excerpt": "12.1 The Need for Firewalls 12.2 Firewall Characteristics and Access Policy 12.3 Types of Firewalls Packet Filtering Firewall Stateful Inspection Firewalls Application-Level Gateway Circuit-Level Gateway 12.4 Firewall Basing Bastion Host Ho"
+          },
+          {
+            "source_id": "stallings_nse_6e",
+            "citation": "Network Security Essentials: Applications and Standards (6th Edition) - William Stallings | Chapter 12 Firewalls | 12.2 Firewall Characteristics and Access Policy | Book p. 412 (PDF p. 413)",
+            "cosine_similarity": 0.2794,
+            "section_weight": 1.0,
+            "weighted_score": 0.2514,
+            "excerpt": "­destination addresses and port numbers, direction of flow being inbound or outbound, and other network and transport layer characteristics. This type of filtering is used by packet filter and stateful inspection firewalls. It is typically "
+          },
+          {
+            "source_id": "stallings_nse_6e",
+            "citation": "Network Security Essentials: Applications and Standards (6th Edition) - William Stallings | Chapter 12 Firewalls | 12.3 Types of Firewalls | Book p. 418 (PDF p. 419)",
+            "cosine_similarity": 0.2548,
+            "section_weight": 1.0,
+            "weighted_score": 0.2293,
+            "excerpt": "than 1024 and the TCP port number for the local (client) application is a number between 1024 and 65535. The numbers less than 1024 are the “well-known” port numbers and are assigned permanently to particular applications (e.g., 25 for serv"
+          }
+        ]
+      }
+    ]
+  }
+}
