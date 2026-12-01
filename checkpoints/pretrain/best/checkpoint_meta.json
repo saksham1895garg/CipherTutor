@@ -1,6 +1,8 @@
 {
-  "step": 200,
-  "train_loss": 6.7037513256073,
-  "val_loss": 6.745513677597046,
-  "tokens_processed": 819200
+  "project_name": "OOAD Tutor AI",
+  "corpus": "blaha_rumbaugh_ooad_2e",
+  "step": 400,
+  "train_loss": 5.49199116230011,
+  "val_loss": 6.233071994781494,
+  "tokens_processed": 1638400
 }

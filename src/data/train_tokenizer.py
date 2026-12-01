@@ -1,4 +1,4 @@
-"""Train and validate a custom SentencePiece BPE tokenizer on the cleaned training corpus."""
+"""Train and validate a custom SentencePiece BPE tokenizer on the cleaned OOAD training corpus."""
 
 import json
 from pathlib import Path
@@ -9,8 +9,8 @@ from src.utils import load_config
 TOKENIZER_DIR = Path("tokenizer")
 
 
-class CipherTokenizer:
-    """Thin wrapper around SentencePieceProcessor for CipherTutor AI."""
+class OOADTokenizer:
+    """Thin wrapper around SentencePieceProcessor for OOAD Tutor AI."""
 
     def __init__(self, model_path: str | Path = TOKENIZER_DIR / "tokenizer.model"):
         self.model_path = Path(model_path)
@@ -45,13 +45,13 @@ def train_sentencepiece_tokenizer(
     output_dir: Path = TOKENIZER_DIR,
     config_path: Path = Path("configs/project_config.json"),
 ) -> dict:
-    """Train SentencePiece BPE strictly on train.txt and run verification tests."""
+    """Train SentencePiece BPE strictly on OOAD train.txt and run domain verification tests."""
     cfg = load_config(config_path)
     tcfg = cfg["tokenizer"]
     output_dir.mkdir(parents=True, exist_ok=True)
     model_prefix = str(output_dir / "tokenizer")
 
-    # Note: train ONLY on train_text_path; never touch val_text_path during training.
+    # Train ONLY on train_text_path; never touch val_text_path during tokenizer training.
     spm.SentencePieceTrainer.train(
         input=str(train_text_path),
         model_prefix=model_prefix,
@@ -64,6 +64,7 @@ def train_sentencepiece_tokenizer(
         bos_id=tcfg["bos_id"],
         eos_id=tcfg["eos_id"],
         user_defined_symbols=tcfg["user_defined_symbols"],
+        max_sentence_length=16384,
         input_sentence_size=200000,
         shuffle_input_sentence=True,
         seed_sentencepiece_size=1000000,
@@ -73,20 +74,21 @@ def train_sentencepiece_tokenizer(
     with open(output_dir / "tokenizer_config.json", "w", encoding="utf-8") as f:
         json.dump(tcfg, f, indent=2)
 
-    tok = CipherTokenizer(output_dir / "tokenizer.model")
+    tok = OOADTokenizer(output_dir / "tokenizer.model")
 
     test_phrases = [
-        "AES",
-        "SubBytes",
-        "GF(2^8)",
-        "Diffie-Hellman",
-        "SHA-256",
-        "HMAC",
-        "X.509",
-        "RSA",
-        "elliptic curve cryptography",
-        "E(K, X) = Y and A ⊕ B = C; 1 <= i <= L; p ≠ q; a ≤ b",
-        "<|context|> Evidence <|user|> What is HMAC? <|assistant|> HMAC is...",
+        "Object-oriented modeling",
+        "Encapsulation",
+        "Inheritance",
+        "Polymorphism",
+        "Class diagrams",
+        "State diagrams",
+        "Sequence diagrams",
+        "Aggregation",
+        "Use cases",
+        "Domain analysis",
+        "multiplicity 0..* and generalization",
+        "<|context|> Evidence <|user|> What is polymorphism? <|assistant|> Polymorphism means...",
     ]
 
     phrase_results = []
@@ -114,13 +116,14 @@ def train_sentencepiece_tokenizer(
             }
         )
 
-    # Count actual tokens in train.txt and val.txt
     train_text = train_text_path.read_text(encoding="utf-8")
     val_text = val_text_path.read_text(encoding="utf-8")
     train_tokens = len(tok.encode(train_text))
     val_tokens = len(tok.encode(val_text))
 
     report = {
+        "project_name": "OOAD Tutor AI",
+        "corpus": "Object-Oriented Modeling and Design with UML (2nd Edition) - Blaha & Rumbaugh",
         "vocab_size": tok.vocab_size,
         "special_ids": {
             "pad_id": tok.pad_id,
@@ -140,7 +143,6 @@ def train_sentencepiece_tokenizer(
     with open(output_dir / "tokenizer_test_report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2, ensure_ascii=False)
 
-    # Update dataset_summary.json with exact token counts
     summary_path = Path("data/processed/dataset_summary.json")
     if summary_path.exists():
         summary = json.loads(summary_path.read_text(encoding="utf-8"))
@@ -154,7 +156,7 @@ def train_sentencepiece_tokenizer(
 if __name__ == "__main__":
     rep = train_sentencepiece_tokenizer()
     print(
-        f"Tokenizer trained: vocab_size={rep['vocab_size']} | "
+        f"OOAD Tokenizer trained: vocab_size={rep['vocab_size']} | "
         f"train_tokens={rep['train_tokens']:,} | val_tokens={rep['val_tokens']:,} | "
         f"unk_phrases={rep['unk_phrase_count']} | roundtrip_failures={rep['roundtrip_failures']}"
     )

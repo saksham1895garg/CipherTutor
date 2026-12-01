@@ -1,4 +1,7 @@
-# CipherTutor AI — GO 1: Project Audit and Technical Preflight Handoff
+> [!IMPORTANT]
+> **Legacy Migration Notice (2026-12-01):** This GO 1 report is preserved as an accurate historical record of the initial (misconfigured) `CipherTutor AI` Cryptography & Network Security audit. The project has since been corrected and rebuilt from scratch for **OOAD Tutor AI** (*Object-Oriented Modeling and Design with UML, 2nd Edition* — Michael Blaha & James Rumbaugh), with legacy cryptography artifacts archived in `backups/legacy_crypto_2026-12-01/`.
+
+# CipherTutor AI — GO 1: Project Audit and Technical Preflight Handoff (Legacy Cryptography Phase)
 
 > **Status tags used in this report:**
 > - **VERIFIED**: Directly observed, executed, or measured in this session.

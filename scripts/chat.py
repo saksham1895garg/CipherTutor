@@ -1,4 +1,4 @@
-"""Interactive command-line interface for CipherTutor AI."""
+"""Interactive command-line interface for OOAD Tutor AI."""
 
 import argparse
 import sys
@@ -8,7 +8,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from src.data.train_tokenizer import CipherTokenizer
+from src.data.train_tokenizer import OOADTokenizer
 from src.inference.generate import generate_answer, load_trained_model
 from src.retrieval.tfidf_retriever import (
     TfidfCourseRetriever,
@@ -20,7 +20,7 @@ from src.retrieval.tfidf_retriever import (
 def answer_question(
     question: str,
     model,
-    tokenizer: CipherTokenizer,
+    tokenizer: OOADTokenizer,
     retriever: TfidfCourseRetriever,
     context_length: int,
     max_new_tokens: int,
@@ -28,7 +28,7 @@ def answer_question(
     top_k: int,
     retrieval_top_k: int,
 ) -> None:
-    """Retrieve passages, generate a grounded response, and print citations clearly."""
+    """Retrieve textbook passages, generate a grounded response, and print citations."""
     passages = retriever.search(question, top_k=retrieval_top_k)
     prompt, used_passages = build_grounded_prompt(
         question=question,
@@ -47,15 +47,15 @@ def answer_question(
         top_k=top_k,
     )
 
-    print("\n--- Retrieved Passages ---")
+    print("\n--- Retrieved Textbook Passages ---")
     if not passages:
-        print("No matching passages found in the local cryptography corpus.")
+        print("No matching passages found in the OOAD textbook corpus.")
     else:
         for i, p in enumerate(passages, 1):
             print(f"[{i}] (score={p['cosine_similarity']:.3f}) {format_citation(p)}")
             print(f"    {p['text'][:260]}...")
 
-    print("\n--- CipherTutor Model Response ---")
+    print("\n--- OOAD Tutor AI Model Response ---")
     print(response if response else "[Empty generation]")
 
     print("\n--- Source References ---")
@@ -65,13 +65,13 @@ def answer_question(
     else:
         print("  (None included in prompt)")
     print(
-        "\n[Note: CipherTutor is a 5.62M-parameter educational model trained from scratch. "
-        "Verify critical formulas and facts against the cited textbook pages above.]\n"
+        "\n[Note: OOAD Tutor AI uses an experimental 5.62M-parameter pretrained-only model "
+        "(no SFT yet). Always verify answers against the cited textbook pages above.]\n"
     )
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="CipherTutor AI CLI (Cryptography & Network Security)")
+    parser = argparse.ArgumentParser(description="OOAD Tutor AI CLI (Object-Oriented Analysis and Design)")
     parser.add_argument(
         "--checkpoint",
         default="checkpoints/pretrain/best/model.weights.h5",
@@ -94,7 +94,7 @@ def main() -> int:
     if not tok_path.exists():
         print(f"ERROR: Tokenizer not found at {tok_path}", file=sys.stderr)
         return 1
-    tokenizer = CipherTokenizer(tok_path)
+    tokenizer = OOADTokenizer(tok_path)
 
     retriever = TfidfCourseRetriever()
     retriever.load_or_build()
@@ -114,7 +114,7 @@ def main() -> int:
         )
         return 0
 
-    print("CipherTutor AI CLI ready. Type a Cryptography & Network Security question, or 'exit' to quit.")
+    print("OOAD Tutor AI CLI ready. Ask an Object-Oriented Analysis and Design question, or 'exit' to quit.")
     while True:
         try:
             q = input("Question> ").strip()

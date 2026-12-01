@@ -5,12 +5,12 @@ from pathlib import Path
 import numpy as np
 import tensorflow as tf
 
-from src.data.train_tokenizer import CipherTokenizer
+from src.data.train_tokenizer import OOADTokenizer
 
 
 def encode_text_to_windows(
     text_path: str | Path,
-    tokenizer: CipherTokenizer,
+    tokenizer: OOADTokenizer,
     seq_len: int = 512,
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
     """Encode a plain text corpus into fixed-length (input, target, mask) windows."""
@@ -53,7 +53,7 @@ def make_tf_dataset(
 def format_sft_example(
     question: str,
     answer: str,
-    tokenizer: CipherTokenizer,
+    tokenizer: OOADTokenizer,
     context_text: str = "",
     seq_len: int = 512,
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
@@ -107,7 +107,7 @@ def format_sft_example(
 
 def load_verified_sft_dataset(
     jsonl_path: str | Path,
-    tokenizer: CipherTokenizer,
+    tokenizer: OOADTokenizer,
     seq_len: int = 512,
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray, int]:
     """Load ONLY examples with status == 'verified' from jsonl_path."""

@@ -1,21 +1,19 @@
-# CipherTutor AI — Technical Decisions Log
+# OOAD Tutor AI — Technical Decisions Log
 
-1. **Pre-LayerNorm 5-Layer Architecture (`5,616,384` params)**:
-   - Chosen over 4 layers at `V=8000` (`5.34M`) because shrinking the vocabulary from `8,000` to `6,000` frees ~512K parameters from embeddings and allocates them to a 5th Transformer decoder block (`3.95M` in Transformer blocks vs. `1.54M` in token embeddings).
-   - Weight tying is mandatory; untied output weights would add `1,536,000`+ parameters and exceed the 5–6M target.
+1. **Complete Domain Migration to OOAD (`2026-12-01`)**:
+   - The workspace `/home/saksham/CipherTutor` originally used Cryptography & Network Security textbooks by mistake. All legacy crypto checkpoints, tokenizer, corpus, and retrieval index were archived to `backups/legacy_crypto_2026-12-01/` and rebuilt cleanly from *Object-Oriented Modeling and Design with UML (2nd Edition)* by Michael Blaha and James Rumbaugh.
 
-2. **Explicit `q_proj/k_proj/v_proj/out_proj` Layers in `CausalSelfAttention`**:
-   - Implemented directly with `tf.keras.layers.Dense` rather than wrapping `tf.keras.layers.MultiHeadAttention`, making scaled dot-product attention, head splitting, and causal masking transparent for a student learner while yielding exact `263,168` parameters per attention block.
+2. **Printed Table-of-Contents Parser (`src/data/clean_corpus.py`)**:
+   - Because `Object-Oriented Modeling and Design with UML.pdf` has no embedded PDF outline (`get_toc() == []`), `parse_ooad_printed_toc()` parses `PDF pp. 6–12` using `printed_page_offset = 19` (Book p. 1 = PDF p. 20), assigning every body page its verified `chapter` and `section` so chapter-level train/val splitting never falls back to page-level splitting.
 
-3. **PyMuPDF (`pymupdf`) as Primary PDF Extractor**:
-   - Compared against `pypdf 7.1.0` on Stallings pages `21`, `355`, `408`, `179`, `183`. Both produce the same font `ToUnicode` CMap artifacts (`b 7 n`, `n@bit`, `IV }031 }1`), while `PyMuPDF` runs ~10× faster and provides cleaner equation line spacing and TOC outline mapping.
+3. **Typographic Ligature & Hyphenation Normalization**:
+   - PyMuPDF extracted `1,179` `ﬁ` and `153` `ﬂ` ligatures in the OOAD textbook. Normalizing ligatures to ASCII (`fi`, `fl`) improves both BPE tokenization and TF-IDF retrieval matching without altering mathematical/UML meaning.
 
-4. **Context-Aware Cleaning Only (No Blind Global Character Replacements)**:
-   - Global replacements like `7 -> >` or `@ -> -` would corrupt numbers and emails/identifiers. Only unambiguous rules (`@bit -> -bit`, bounded `1 … i … L -> 1 <= i <= L`, lowercase line-wrap hyphenation) are applied and logged to `cleaning_audit.jsonl`.
-   - High-OCR-noise pages in Trappe & Washington (65/296 pages), image-only `cryptonotes.pdf`, image-only `.pptx` slide decks, and the unrelated `Object-Oriented Modeling and Design with UML.pdf` are strictly excluded.
+4. **Pre-LayerNorm 5-Layer Architecture (`OOADTutorGPT`, `5,616,384` params)**:
+   - Retained the verified `5`-block, `4`-head, `d_model=256`, `d_ff=1024`, `context_length=512`, `vocab_size=6000` weight-tied GPT architecture implemented with explicit `q_proj`/`k_proj`/`v_proj`/`out_proj` layers in `tf.keras`.
 
-5. **TF-IDF + Cosine Similarity (Zero Pretrained Embeddings)**:
-   - Implemented with `scikit-learn` `TfidfVectorizer` (1–2 ngrams) weighted by source priority (`primary_textbook=1.25`, `course_*=1.15`, `supplementary_book=0.85–0.90`). Explicitly labeled TF-IDF rather than BM25.
+5. **TF-IDF + Cosine Similarity Retrieval (No BGE / ChromaDB)**:
+   - Uses `scikit-learn` `TfidfVectorizer` (negation-preserving stop-word filter retaining `not`, `no`, `nor`, `without`, `except`, 2× chapter/section heading weighting, and `0.45×` exercise/selected-answer downweighting) over `1,241` OOAD chunks. No pretrained embeddings or ChromaDB are used in this repository.
 
 6. **Strict SFT Verification Gate**:
-   - Auto-generated draft answers from Unit 4 and Unit 5 practice questions are saved with `status="needs_review"` (or `"blocked"`). The SFT training loader strictly refuses to train unless `status == "verified"`.
+   - Legacy crypto practice questions were removed. `src/training/sft.py` refuses to train unless `qa_verified.jsonl` contains human-verified OOAD examples (`status == "verified"`).

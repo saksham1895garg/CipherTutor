@@ -1,4 +1,4 @@
-"""FastAPI server exposing CipherTutor AI for local n8n integration."""
+"""FastAPI server exposing OOAD Tutor AI for local n8n integration."""
 
 from contextlib import asynccontextmanager
 import os
@@ -8,7 +8,7 @@ import threading
 from fastapi import FastAPI, Header, HTTPException, Request, status
 from pydantic import BaseModel, Field, field_validator
 
-from src.data.train_tokenizer import CipherTokenizer
+from src.data.train_tokenizer import OOADTokenizer
 from src.inference.generate import generate_answer, load_trained_model
 from src.retrieval.tfidf_retriever import (
     TfidfCourseRetriever,
@@ -25,7 +25,12 @@ DEFAULT_INDEX_DIR = "data/processed/retrieval_index"
 
 
 class ChatRequest(BaseModel):
-    question: str = Field(..., min_length=1, max_length=2000)
+    question: str = Field(
+        ...,
+        min_length=1,
+        max_length=2000,
+        examples=["What is the difference between aggregation and composition?"],
+    )
     max_new_tokens: int = Field(default=96, ge=1, le=256)
     retrieval_top_k: int = Field(default=3, ge=0, le=10)
     temperature: float = Field(default=0.8, ge=0.0, le=2.0)
@@ -61,12 +66,12 @@ class ChatResponse(BaseModel):
 
 
 def _load_runtime_resources(app: FastAPI) -> None:
-    """Load model, tokenizer, and retrieval index once at startup; never fall back to random weights."""
-    ckpt_path = Path(os.environ.get("CIPHERTUTOR_CHECKPOINT_PATH", DEFAULT_CHECKPOINT))
-    cfg_path = Path(os.environ.get("CIPHERTUTOR_CONFIG_PATH", DEFAULT_CONFIG))
-    tok_path = Path(os.environ.get("CIPHERTUTOR_TOKENIZER_PATH", DEFAULT_TOKENIZER))
-    chunks_path = Path(os.environ.get("CIPHERTUTOR_CHUNKS_PATH", DEFAULT_CHUNKS))
-    index_dir = Path(os.environ.get("CIPHERTUTOR_INDEX_DIR", DEFAULT_INDEX_DIR))
+    """Load OOAD model, tokenizer, and retrieval index once at startup; never use random weights."""
+    ckpt_path = Path(os.environ.get("OOAD_TUTOR_CHECKPOINT_PATH", DEFAULT_CHECKPOINT))
+    cfg_path = Path(os.environ.get("OOAD_TUTOR_CONFIG_PATH", DEFAULT_CONFIG))
+    tok_path = Path(os.environ.get("OOAD_TUTOR_TOKENIZER_PATH", DEFAULT_TOKENIZER))
+    chunks_path = Path(os.environ.get("OOAD_TUTOR_CHUNKS_PATH", DEFAULT_CHUNKS))
+    index_dir = Path(os.environ.get("OOAD_TUTOR_INDEX_DIR", DEFAULT_INDEX_DIR))
 
     if not tok_path.exists():
         raise FileNotFoundError(f"Tokenizer model not found at '{tok_path}'.")
@@ -74,7 +79,7 @@ def _load_runtime_resources(app: FastAPI) -> None:
         raise FileNotFoundError(f"Retrieval chunks not found at '{chunks_path}'.")
 
     model, cfg = load_trained_model(checkpoint_path=ckpt_path, config_path=cfg_path)
-    tokenizer = CipherTokenizer(tok_path)
+    tokenizer = OOADTokenizer(tok_path)
     retriever = TfidfCourseRetriever(chunks_path=chunks_path, index_dir=index_dir)
     retriever.load_or_build()
 
@@ -94,13 +99,16 @@ async def lifespan(app: FastAPI):
 
 def create_app() -> FastAPI:
     app = FastAPI(
-        title="CipherTutor AI Local API",
-        version="0.1.0",
-        description="Local Cryptography & Network Security assistant API for n8n integration.",
+        title="OOAD Tutor AI Local API",
+        version="0.2.0",
+        description=(
+            "An AI Learning Assistant for Object-Oriented Analysis and Design, grounded in "
+            "Object-Oriented Modeling and Design with UML (2nd Edition) by Michael Blaha and James Rumbaugh."
+        ),
         lifespan=lifespan,
     )
 
-    @app.get("/health")
+    @app.get("/health", summary="Check OOAD Tutor AI service and resource status")
     def health(request: Request) -> dict:
         state = request.app.state
         model_loaded = getattr(state, "model", None) is not None
@@ -113,6 +121,7 @@ def create_app() -> FastAPI:
         )
         return {
             "status": "ok" if (model_loaded and tokenizer_loaded and retrieval_loaded) else "degraded",
+            "project_name": "OOAD Tutor AI",
             "api_running": True,
             "model_loaded": model_loaded,
             "tokenizer_loaded": tokenizer_loaded,
@@ -121,13 +130,17 @@ def create_app() -> FastAPI:
             "model_status": "pretrained_only_no_sft",
         }
 
-    @app.post("/chat", response_model=ChatResponse)
+    @app.post(
+        "/chat",
+        response_model=ChatResponse,
+        summary="Answer an Object-Oriented Analysis and Design question with textbook citations",
+    )
     def chat(
         payload: ChatRequest,
         request: Request,
         x_api_key: str | None = Header(default=None, alias="X-API-Key"),
     ) -> ChatResponse:
-        expected_key = os.environ.get("CIPHERTUTOR_API_KEY", "")
+        expected_key = os.environ.get("OOAD_TUTOR_API_KEY", "")
         if not expected_key or not x_api_key or not secrets.compare_digest(x_api_key, expected_key):
             raise HTTPException(
                 status_code=status.HTTP_401_UNAUTHORIZED,
@@ -189,7 +202,10 @@ def create_app() -> FastAPI:
             answer=answer,
             sources=sources,
             model_status="pretrained_only_no_sft",
-            warning="Experimental model. Verify generated answers against the cited sources.",
+            warning=(
+                "Experimental pretrained-only OOAD Tutor AI model (no SFT completed). "
+                "Generated text may be incoherent; verify answers against the cited textbook sources."
+            ),
         )
 
     return app

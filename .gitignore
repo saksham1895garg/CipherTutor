@@ -13,9 +13,11 @@ data/raw/*.pdf
 data/raw/*.docx
 
 # Generated large artifacts (keep configs & small reports)
+backups/
 checkpoints/**/weights*
 checkpoints/**/*.weights.h5
 checkpoints/**/*.keras
+checkpoints/**/ckpt-*
 logs/*.log
 
 # Secrets / local API env

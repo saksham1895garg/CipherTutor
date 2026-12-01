@@ -5,8 +5,8 @@ from pathlib import Path
 import numpy as np
 import tensorflow as tf
 
-from src.data.train_tokenizer import CipherTokenizer
-from src.model.language_model import build_ciphertutor_model
+from src.data.train_tokenizer import OOADTokenizer
+from src.model.language_model import build_ooad_tutor_model
 from src.training.dataset import load_verified_sft_dataset, make_tf_dataset
 from src.training.losses import masked_sparse_cross_entropy
 from src.training.pretrain import evaluate_model, save_checkpoint
@@ -20,13 +20,13 @@ def run_sft(
     config_path: str | Path = "configs/project_config.json",
     epochs_override: int | None = None,
 ) -> dict:
-    """Fine-tune CipherTutorGPT strictly on human-verified Q&A examples with assistant-only loss."""
+    """Fine-tune OOADTutorGPT strictly on human-verified Q&A examples with assistant-only loss."""
     configure_gpu()
     cfg = load_config(config_path)
     set_global_seed(cfg["seed"])
     scfg = cfg["sft"]
 
-    tokenizer = CipherTokenizer("tokenizer/tokenizer.model")
+    tokenizer = OOADTokenizer("tokenizer/tokenizer.model")
     xs, ys, ms, skipped = load_verified_sft_dataset(
         verified_jsonl_path, tokenizer, seq_len=scfg["sequence_length"]
     )
@@ -45,7 +45,7 @@ def run_sft(
     train_ds = make_tf_dataset(tr_x, tr_y, tr_m, batch_size=micro_b, shuffle=True, seed=cfg["seed"])
     val_ds = make_tf_dataset(va_x, va_y, va_m, batch_size=min(micro_b, len(va_x)), shuffle=False)
 
-    model = build_ciphertutor_model(cfg)
+    model = build_ooad_tutor_model(cfg)
     if init_checkpoint_path and Path(init_checkpoint_path).exists():
         model.load_weights(str(init_checkpoint_path))
 

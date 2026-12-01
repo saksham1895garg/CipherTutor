@@ -1,12 +1,14 @@
-# CipherTutor AI — Project State
+# OOAD Tutor AI — Project State
 
-- **Current Phase**: GO 2 Complete (Awaiting Developer Review)
-- **Root Path**: `/home/saksham/CipherTutor`
-- **Python Environment**: `/home/saksham/tf-gpu/bin/python` (`Python 3.14.4`, `TensorFlow 2.22.0-rc0`, `Keras 3.16.0.dev2026110903`, `sentencepiece 0.2.3`, `pymupdf 2.2`)
-- **Model Architecture**: `CipherTutorGPT` — 5 blocks, 4 heads, `d_model=256`, `d_ff=1024`, `context_length=512`, `vocab_size=6000`, weight-tied embeddings, **`5,616,384` parameters**
-- **Tokenizer**: `tokenizer/tokenizer.model` (SentencePiece BPE, `6,000` vocab, trained solely on `data/processed/train.txt`)
-- **Corpus**: `1,761` usable pages (`912,790` train tokens / `118,120` val tokens), `5,511` retrieval chunks
-- **Pretraining Checkpoint**: `checkpoints/pretrain/best/model.weights.h5` (`val_loss = 6.7455` at step `200`, `819,200` tokens processed, `677.21 MiB` peak VRAM)
-- **SFT Dataset Status**: `110` draft prompts extracted (`78` `needs_review`, `32` `blocked`, `0` `verified`); SFT pipeline validated on synthetic data only; `qa_verified.jsonl` awaits human review
-- **Retrieval & CLI**: `TfidfCourseRetriever` (`7/7` hit@3 on benchmark questions) + `scripts/chat.py` CLI operational
-- **Local n8n HTTP API**: `src/api/app.py` (`GET /health`, `POST /chat` with `X-API-Key` auth) verified on `0.0.0.0:8000` from `n8n-ciphertut-n8n-1` via `http://host.docker.internal:8000` (`29/29` pytest tests passing)
+- **Project Name**: **OOAD Tutor AI** — *An AI Learning Assistant for Object-Oriented Analysis and Design*
+- **Current Status**: Domain Migration Complete (`pretrained_only_no_sft`, experimental)
+- **Root Path**: `/home/saksham/CipherTutor` (preserved workspace; legacy crypto artifacts archived in `backups/legacy_crypto_2026-12-01/`)
+- **Primary Reference**: *Object-Oriented Modeling and Design with UML, Second Edition* — Michael Blaha and James Rumbaugh (`Object-Oriented Modeling and Design with UML.pdf`)
+- **Python Environment**: `/home/saksham/tf-gpu/bin/python` (`Python 3.14.4`, `TensorFlow 2.22.0-rc0`, `Keras 3.16.0.dev2026110903`, `sentencepiece 0.2.3`, `pymupdf 2.2`, `fastapi 0.162.7`, `uvicorn 0.54.0`)
+- **Model Architecture**: `OOADTutorGPT` — `5` blocks, `4` heads, `d_model=256`, `d_ff=1024`, `context_length=512`, `vocab_size=6000`, weight-tied embeddings, **`5,616,384` parameters**
+- **Tokenizer**: `tokenizer/tokenizer.model` (`OOADTokenizer` SentencePiece BPE, `6,000` vocab, trained solely on OOAD `data/processed/train.txt`)
+- **Corpus (`blaha_rumbaugh_ooad_2e`)**: `464 / 501` usable pages (`37` excluded), `1,241` section-bounded chunks, `203,232` train tokens (`416` pp.) / `26,085` val tokens (`48` pp., `3` held-out chapters)
+- **Pretraining Checkpoint**: `checkpoints/pretrain/best/model.weights.h5` (`val_loss = 6.2331` at step `400`, `1,638,400` tokens processed, `401.55 MiB` peak VRAM) + resumable TF checkpoint in `checkpoints/pretrain/resumable/`
+- **SFT Dataset Status**: Disabled (`0` verified OOAD Q&A examples in `data/training/qa_verified.jsonl`; legacy crypto drafts removed)
+- **Retrieval & CLI**: `TfidfCourseRetriever` (`12/12` Hit@1 & Hit@3 on OOAD benchmark) + `scripts/chat.py` CLI operational
+- **Local n8n HTTP API**: `src/api/app.py` (`GET /health`, `POST /chat` with `X-API-Key` verified against `OOAD_TUTOR_API_KEY`) on `0.0.0.0:8000` (`http://host.docker.internal:8000`)

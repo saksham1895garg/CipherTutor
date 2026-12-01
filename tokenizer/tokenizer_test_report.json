@@ -1,4 +1,6 @@
 {
+  "project_name": "OOAD Tutor AI",
+  "corpus": "Object-Oriented Modeling and Design with UML (2nd Edition) - Blaha & Rumbaugh",
   "vocab_size": 6000,
   "special_ids": {
     "pad_id": 0,
@@ -9,273 +11,224 @@
     "user_id": 5,
     "assistant_id": 6
   },
-  "train_tokens": 912790,
-  "val_tokens": 118120,
+  "train_tokens": 203232,
+  "val_tokens": 26085,
   "unk_phrase_count": 0,
   "roundtrip_failures": 0,
   "tests": [
     {
-      "input": "AES",
-      "token_count": 1,
-      "pieces": [
-        "▁AES"
-      ],
-      "ids": [
-        1086
-      ],
-      "decoded": "AES",
-      "roundtrip_exact": true,
-      "contains_unk": false
-    },
-    {
-      "input": "SubBytes",
+      "input": "Object-oriented modeling",
       "token_count": 4,
       "pieces": [
-        "▁Sub",
-        "B",
-        "y",
-        "tes"
-      ],
-      "ids": [
-        2110,
-        5944,
-        5912,
-        1642
-      ],
-      "decoded": "SubBytes",
-      "roundtrip_exact": true,
-      "contains_unk": false
-    },
-    {
-      "input": "GF(2^8)",
-      "token_count": 5,
-      "pieces": [
-        "▁GF",
-        "(2",
-        "^",
-        "8",
-        ")"
-      ],
-      "ids": [
-        1399,
-        1591,
-        5997,
-        5948,
-        5925
-      ],
-      "decoded": "GF(2^8)",
-      "roundtrip_exact": true,
-      "contains_unk": false
-    },
-    {
-      "input": "Diffie-Hellman",
-      "token_count": 3,
-      "pieces": [
-        "▁Diffie",
+        "▁Object",
         "-",
-        "Hellman"
+        "oriented",
+        "▁modeling"
       ],
       "ids": [
-        1278,
-        5933,
-        1313
+        1064,
+        5954,
+        2564,
+        1022
       ],
-      "decoded": "Diffie-Hellman",
+      "decoded": "Object-oriented modeling",
       "roundtrip_exact": true,
       "contains_unk": false
     },
     {
-      "input": "SHA-256",
+      "input": "Encapsulation",
       "token_count": 2,
       "pieces": [
-        "▁SHA",
-        "-256"
+        "▁Encaps",
+        "ulation"
       ],
       "ids": [
-        1283,
-        3283
+        5441,
+        1582
       ],
-      "decoded": "SHA-256",
+      "decoded": "Encapsulation",
       "roundtrip_exact": true,
       "contains_unk": false
     },
     {
-      "input": "HMAC",
+      "input": "Inheritance",
       "token_count": 1,
       "pieces": [
-        "▁HMAC"
+        "▁Inheritance"
       ],
       "ids": [
-        1856
+        2835
       ],
-      "decoded": "HMAC",
+      "decoded": "Inheritance",
       "roundtrip_exact": true,
       "contains_unk": false
     },
     {
-      "input": "X.509",
+      "input": "Polymorphism",
       "token_count": 2,
       "pieces": [
-        "▁X",
-        ".509"
+        "▁Poly",
+        "morphism"
       ],
       "ids": [
-        564,
-        2130
+        5366,
+        2456
       ],
-      "decoded": "X.509",
+      "decoded": "Polymorphism",
       "roundtrip_exact": true,
       "contains_unk": false
     },
     {
-      "input": "RSA",
-      "token_count": 1,
+      "input": "Class diagrams",
+      "token_count": 2,
       "pieces": [
-        "▁RSA"
+        "▁Class",
+        "▁diagrams"
       ],
       "ids": [
-        928
+        966,
+        760
       ],
-      "decoded": "RSA",
+      "decoded": "Class diagrams",
       "roundtrip_exact": true,
       "contains_unk": false
     },
     {
-      "input": "elliptic curve cryptography",
-      "token_count": 3,
+      "input": "State diagrams",
+      "token_count": 2,
       "pieces": [
-        "▁elliptic",
-        "▁curve",
-        "▁cryptography"
+        "▁State",
+        "▁diagrams"
       ],
       "ids": [
         1344,
-        1350,
-        1416
+        760
       ],
-      "decoded": "elliptic curve cryptography",
+      "decoded": "State diagrams",
       "roundtrip_exact": true,
       "contains_unk": false
     },
     {
-      "input": "E(K, X) = Y and A ⊕ B = C; 1 <= i <= L; p ≠ q; a ≤ b",
-      "token_count": 34,
+      "input": "Sequence diagrams",
+      "token_count": 2,
       "pieces": [
-        "▁E",
-        "(",
-        "K",
-        ",",
-        "▁X",
-        ")",
-        "▁=",
-        "▁Y",
-        "▁and",
-        "▁A",
-        "▁⊕",
-        "▁B",
-        "▁=",
-        "▁C",
-        ";",
-        "▁1",
-        "▁<=",
-        "▁i",
-        "▁<=",
-        "▁L",
-        ";",
-        "▁p",
-        "▁",
-        "<0xE2>",
-        "<0x89>",
-        "<0xA0>",
-        "▁q",
-        ";",
-        "▁a",
-        "▁",
-        "<0xE2>",
-        "<0x89>",
-        "<0xA4>",
-        "▁b"
+        "▁Sequence",
+        "▁diagrams"
       ],
       "ids": [
-        359,
-        5926,
-        5950,
-        5916,
-        564,
-        5925,
-        325,
-        885,
-        301,
-        315,
-        1453,
-        402,
-        325,
-        344,
-        5964,
-        310,
-        3931,
-        808,
-        3931,
-        460,
-        5964,
-        279,
-        5895,
-        233,
-        144,
-        167,
-        694,
-        5964,
-        264,
-        5895,
-        233,
-        144,
-        171,
-        283
+        2358,
+        760
       ],
-      "decoded": "E(K, X) = Y and A ⊕ B = C; 1 <= i <= L; p ≠ q; a ≤ b",
+      "decoded": "Sequence diagrams",
       "roundtrip_exact": true,
       "contains_unk": false
     },
     {
-      "input": "<|context|> Evidence <|user|> What is HMAC? <|assistant|> HMAC is...",
-      "token_count": 16,
+      "input": "Aggregation",
+      "token_count": 1,
+      "pieces": [
+        "▁Aggregation"
+      ],
+      "ids": [
+        2640
+      ],
+      "decoded": "Aggregation",
+      "roundtrip_exact": true,
+      "contains_unk": false
+    },
+    {
+      "input": "Use cases",
+      "token_count": 2,
+      "pieces": [
+        "▁Use",
+        "▁cases"
+      ],
+      "ids": [
+        1071,
+        837
+      ],
+      "decoded": "Use cases",
+      "roundtrip_exact": true,
+      "contains_unk": false
+    },
+    {
+      "input": "Domain analysis",
+      "token_count": 2,
+      "pieces": [
+        "▁Domain",
+        "▁analysis"
+      ],
+      "ids": [
+        3399,
+        801
+      ],
+      "decoded": "Domain analysis",
+      "roundtrip_exact": true,
+      "contains_unk": false
+    },
+    {
+      "input": "multiplicity 0..* and generalization",
+      "token_count": 5,
+      "pieces": [
+        "▁multiplicity",
+        "▁0.",
+        ".*",
+        "▁and",
+        "▁generalization"
+      ],
+      "ids": [
+        1243,
+        1004,
+        5651,
+        297,
+        912
+      ],
+      "decoded": "multiplicity 0..* and generalization",
+      "roundtrip_exact": true,
+      "contains_unk": false
+    },
+    {
+      "input": "<|context|> Evidence <|user|> What is polymorphism? <|assistant|> Polymorphism means...",
+      "token_count": 17,
       "pieces": [
         "▁",
         "<|context|>",
         "▁E",
-        "vid",
-        "ence",
+        "v",
+        "idence",
         "▁",
         "<|user|>",
         "▁What",
         "▁is",
-        "▁HMAC",
+        "▁polymorphism",
         "?",
         "▁",
         "<|assistant|>",
-        "▁HMAC",
-        "▁is",
+        "▁Poly",
+        "morphism",
+        "▁means",
         "..."
       ],
       "ids": [
-        5895,
+        5918,
         4,
-        359,
-        574,
-        617,
-        5895,
+        413,
+        5939,
+        4706,
+        5918,
         5,
-        1107,
-        296,
-        1856,
-        5973,
-        5895,
+        2278,
+        310,
+        2838,
+        5996,
+        5918,
         6,
-        1856,
-        296,
-        2861
+        5366,
+        2456,
+        2048,
+        1749
       ],
-      "decoded": "<|context|> Evidence <|user|> What is HMAC? <|assistant|> HMAC is...",
+      "decoded": "<|context|> Evidence <|user|> What is polymorphism? <|assistant|> Polymorphism means...",
       "roundtrip_exact": true,
       "contains_unk": false
     }

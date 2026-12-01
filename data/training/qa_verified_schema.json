@@ -1,5 +1,6 @@
 {
-  "description": "Verified Q&A schema for CipherTutor SFT. Only status=='verified' records are loaded.",
+  "project_name": "OOAD Tutor AI",
+  "description": "Verified OOAD Q&A schema for SFT. Only status=='verified' records are loaded.",
   "required_fields": [
     "question",
     "answer",

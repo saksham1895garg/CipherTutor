@@ -1,19 +1,19 @@
-"""Autoregressive text generation for CipherTutorGPT with temperature and top-k sampling."""
+"""Autoregressive text generation for OOADTutorGPT with temperature and top-k sampling."""
 
 from pathlib import Path
 import numpy as np
 import tensorflow as tf
 
-from src.data.train_tokenizer import CipherTokenizer
-from src.model.language_model import CipherTutorGPT, build_ciphertutor_model
+from src.data.train_tokenizer import OOADTokenizer
+from src.model.language_model import OOADTutorGPT, build_ooad_tutor_model
 from src.utils import configure_gpu, load_config
 
 
 def load_trained_model(
     checkpoint_path: str | Path = "checkpoints/pretrain/best/model.weights.h5",
     config_path: str | Path = "configs/project_config.json",
-) -> tuple[CipherTutorGPT, dict]:
-    """Load CipherTutorGPT from a trained checkpoint, failing clearly if missing."""
+) -> tuple[OOADTutorGPT, dict]:
+    """Load OOADTutorGPT from a trained checkpoint, failing clearly if missing."""
     ckpt = Path(checkpoint_path)
     if not ckpt.exists():
         raise FileNotFoundError(
@@ -22,7 +22,7 @@ def load_trained_model(
         )
     configure_gpu(verbose=False)
     cfg = load_config(config_path)
-    model = build_ciphertutor_model(cfg)
+    model = build_ooad_tutor_model(cfg)
     model.load_weights(str(ckpt))
     return model, cfg
 
@@ -52,8 +52,8 @@ def sample_next_token(
 
 
 def generate_answer(
-    model: CipherTutorGPT,
-    tokenizer: CipherTokenizer,
+    model: OOADTutorGPT,
+    tokenizer: OOADTokenizer,
     prompt: str,
     max_new_tokens: int = 160,
     temperature: float = 0.7,
@@ -64,7 +64,6 @@ def generate_answer(
     rng = np.random.default_rng(seed)
     input_ids = tokenizer.encode(prompt, add_bos=True)
 
-    # Keep prompt within context_length - 1 so at least 1 token can be generated
     if len(input_ids) >= model.context_length:
         input_ids = input_ids[-(model.context_length - 1) :]
 

@@ -1,4 +1,4 @@
-"""Token and learned positional embedding layer for CipherTutorGPT."""
+"""Token and learned positional embedding layer for OOADTutorGPT."""
 
 import tensorflow as tf
 

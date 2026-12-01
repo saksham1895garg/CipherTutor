@@ -1,10 +1,10 @@
-"""Tests for TF-IDF retrieval improvements, negation preservation, and SFT gating."""
+"""Tests for OOAD TF-IDF retrieval, negation preservation, and SFT gating."""
 
 import json
 import numpy as np
 import pytest
 
-from src.data.train_tokenizer import CipherTokenizer
+from src.data.train_tokenizer import OOADTokenizer
 from src.retrieval.tfidf_retriever import (
     TfidfCourseRetriever,
     build_grounded_prompt,
@@ -18,7 +18,7 @@ from src.utils import configure_gpu
 
 @pytest.fixture(scope="module")
 def tokenizer():
-    return CipherTokenizer("tokenizer/tokenizer.model")
+    return OOADTokenizer("tokenizer/tokenizer.model")
 
 
 @pytest.fixture(scope="module")
@@ -29,54 +29,54 @@ def retriever():
 
 
 def test_tfidf_preserves_negation_words():
-    toks = tokenize_for_tfidf("Why is a digital signature not encryption without a key nor except no hash?")
+    toks = tokenize_for_tfidf("Why is an abstract class not instantiated without subclasses nor except no interface?")
     for neg in ("not", "without", "nor", "except", "no"):
         assert neg in toks
     assert "why" not in toks
-    assert "digital" in toks
-    assert "signature" in toks
+    assert "abstract" in toks
+    assert "class" in toks
 
 
-def test_retrieval_hmac_surfaces_explanatory_section(retriever):
-    hits = retriever.search("How does HMAC work?", top_k=3)
+def test_retrieval_aggregation_vs_composition(retriever):
+    hits = retriever.search("What is the difference between aggregation and composition?", top_k=3)
     assert len(hits) >= 1
-    top = hits[0]
-    assert "hmac" in top.get("section", "").lower() or "hmac" in top["text"].lower()
-    assert "review questions" not in top.get("section", "").lower()
+    assert hits[0]["source_id"] == "blaha_rumbaugh_ooad_2e"
+    combined = " ".join((h.get("section", "") + " " + h["text"]).lower() for h in hits)
+    assert "aggregation" in combined
+    assert "composition" in combined
 
 
-def test_retrieval_des_not_secure(retriever):
-    hits = retriever.search("Why is DES not considered secure?", top_k=3)
+def test_retrieval_inheritance(retriever):
+    hits = retriever.search("Explain inheritance with an example.", top_k=3)
     assert len(hits) >= 1
     combined = " ".join((h.get("chapter", "") + " " + h.get("section", "") + " " + h["text"]).lower() for h in hits)
-    assert "des" in combined
-    assert "review questions" not in hits[0].get("section", "").lower()
+    assert "inheritance" in combined
 
 
-def test_retrieval_rsa_vs_aes(retriever):
-    hits = retriever.search("What is the difference between RSA and AES?", top_k=3)
+def test_retrieval_sequence_diagram(retriever):
+    hits = retriever.search("How does a sequence diagram work?", top_k=3)
     assert len(hits) >= 1
-    combined = " ".join((h.get("chapter", "") + " " + h["text"]).lower() for h in hits)
-    assert "rsa" in combined
+    combined = " ".join((h.get("chapter", "") + " " + h.get("section", "") + " " + h["text"]).lower() for h in hits)
+    assert "sequence" in combined
 
 
-def test_retrieval_digital_signature_not_encryption(retriever):
-    hits = retriever.search("Why is a digital signature not encryption?", top_k=3)
+def test_retrieval_domain_analysis(retriever):
+    hits = retriever.search("What is domain analysis?", top_k=3)
     assert len(hits) >= 1
-    assert "digital signature" in (hits[0].get("chapter", "") + " " + hits[0]["text"]).lower()
+    assert "domain analysis" in (hits[0].get("chapter", "") + " " + hits[0]["text"]).lower()
 
 
 def test_tfidf_retrieval_returns_citations(retriever):
-    hits = retriever.search("How does AES SubBytes work?", top_k=3)
+    hits = retriever.search("What is multiplicity in class modeling?", top_k=3)
     assert len(hits) >= 1
     top = hits[0]
     assert "source_title" in top
     assert "pdf_page" in top
-    assert "PDF p." in format_citation(top)
+    assert "Book p" in format_citation(top)
 
 
 def test_prompt_preserves_question_within_512_tokens(tokenizer, retriever):
-    q = "What is the difference between ECB and CBC block cipher modes of operation?"
+    q = "What is the difference between aggregation and composition in UML class modeling?"
     passages = retriever.search(q, top_k=3)
     prompt, used = build_grounded_prompt(
         q, passages, tokenizer, context_length=512, reserve_new_tokens=160
@@ -89,10 +89,10 @@ def test_prompt_preserves_question_within_512_tokens(tokenizer, retriever):
 
 def test_sft_assistant_only_loss_mask(tokenizer):
     x, y, mask = format_sft_example(
-        question="What is HMAC?",
-        answer="HMAC is a keyed hash MAC.",
+        question="What is polymorphism?",
+        answer="Polymorphism means the same operation may behave differently for different classes.",
         tokenizer=tokenizer,
-        context_text="HMAC combines a secret key with a hash function.",
+        context_text="Polymorphism means that the same operation may behave differently for different classes.",
         seq_len=128,
     )
     assert x.shape == (128,)
@@ -121,15 +121,15 @@ def test_sft_synthetic_pipeline_end_to_end(tmp_path):
     synth_file = tmp_path / "synth_verified.jsonl"
     examples = [
         {
-            "question": "Define AES block size.",
-            "answer": "AES operates on 128-bit blocks.",
-            "evidence_text": "The Advanced Encryption Standard uses a 128-bit block size.",
+            "question": "What is a class in OO modeling?",
+            "answer": "A class describes a group of objects with the same attributes, operations, relationships, and semantics.",
+            "evidence_text": "A class describes a group of objects with the same properties, behavior, and relationships.",
             "status": "verified",
         },
         {
-            "question": "What does HMAC provide?",
-            "answer": "HMAC provides message authentication using a cryptographic hash and secret key.",
-            "evidence_text": "HMAC uses a secret key and a hash function for authentication.",
+            "question": "What does multiplicity specify?",
+            "answer": "Multiplicity specifies the number of instances of one class that may relate to a single instance of an associated class.",
+            "evidence_text": "Multiplicity specifies the number of instances of one class that may relate to a single instance of an associated class.",
             "status": "verified",
         },
         {

@@ -1,297 +1,785 @@
-{"source_id": "stallings_7e", "pdf_page": 34, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:19"]}
-{"source_id": "stallings_7e", "pdf_page": 50, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_7e", "pdf_page": 52, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_7e", "pdf_page": 53, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.362"]}
-{"source_id": "stallings_7e", "pdf_page": 56, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:81", "stripped_fragmented_column_lines:81", "stripped_fragmented_column_lines:24"]}
-{"source_id": "stallings_7e", "pdf_page": 58, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8"]}
-{"source_id": "stallings_7e", "pdf_page": 59, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_7e", "pdf_page": 60, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "stallings_7e", "pdf_page": 61, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12"]}
-{"source_id": "stallings_7e", "pdf_page": 62, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:11"]}
-{"source_id": "stallings_7e", "pdf_page": 63, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.012"]}
-{"source_id": "stallings_7e", "pdf_page": 67, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:21", "stripped_fragmented_column_lines:21", "stripped_fragmented_column_lines:20"]}
-{"source_id": "stallings_7e", "pdf_page": 69, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … j … k"]}
-{"source_id": "stallings_7e", "pdf_page": 72, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … k"]}
-{"source_id": "stallings_7e", "pdf_page": 73, "rule": "bounded_range_ellipsis_to_le", "count": 3, "samples": ["1 … i … k", "1 … i … k", "1 … i … k"]}
-{"source_id": "stallings_7e", "pdf_page": 76, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:324"]}
-{"source_id": "stallings_7e", "pdf_page": 77, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_7e", "pdf_page": 79, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:18"]}
-{"source_id": "stallings_7e", "pdf_page": 80, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … k … 8"]}
-{"source_id": "stallings_7e", "pdf_page": 93, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:52"]}
-{"source_id": "stallings_7e", "pdf_page": 96, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:13", "stripped_fragmented_column_lines:12"]}
-{"source_id": "stallings_7e", "pdf_page": 98, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13", "stripped_fragmented_column_lines:11"]}
-{"source_id": "stallings_7e", "pdf_page": 99, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "stallings_7e", "pdf_page": 102, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … j … m"]}
-{"source_id": "stallings_7e", "pdf_page": 102, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:20", "stripped_fragmented_column_lines:10"]}
-{"source_id": "stallings_7e", "pdf_page": 104, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:13", "stripped_fragmented_column_lines:13", "stripped_fragmented_column_lines:13"]}
-{"source_id": "stallings_7e", "pdf_page": 110, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:208", "stripped_fragmented_column_lines:208"]}
-{"source_id": "stallings_7e", "pdf_page": 116, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:24"]}
-{"source_id": "stallings_7e", "pdf_page": 117, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:10"]}
-{"source_id": "stallings_7e", "pdf_page": 122, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16"]}
-{"source_id": "stallings_7e", "pdf_page": 123, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32"]}
-{"source_id": "stallings_7e", "pdf_page": 130, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
-{"source_id": "stallings_7e", "pdf_page": 131, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "stallings_7e", "pdf_page": 134, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.352"]}
-{"source_id": "stallings_7e", "pdf_page": 139, "rule": "math_hyphen_at_bit", "count": 1, "samples": ["128@bit"]}
-{"source_id": "stallings_7e", "pdf_page": 139, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … t"]}
-{"source_id": "stallings_7e", "pdf_page": 149, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_7e", "pdf_page": 151, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:81", "stripped_fragmented_column_lines:81", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:64", "stripped_fragmented_column_lines:64", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_7e", "pdf_page": 153, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_7e", "pdf_page": 154, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:13"]}
-{"source_id": "stallings_7e", "pdf_page": 156, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:24"]}
-{"source_id": "stallings_7e", "pdf_page": 157, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_7e", "pdf_page": 159, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:7"]}
-{"source_id": "stallings_7e", "pdf_page": 160, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:24"]}
-{"source_id": "stallings_7e", "pdf_page": 163, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "excluded_low_alpha_ratio:0.214"]}
-{"source_id": "stallings_7e", "pdf_page": 164, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12"]}
-{"source_id": "stallings_7e", "pdf_page": 169, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "excluded_low_alpha_ratio:0.234"]}
-{"source_id": "stallings_7e", "pdf_page": 170, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:50"]}
-{"source_id": "stallings_7e", "pdf_page": 177, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:6", "excluded_low_alpha_ratio:0.419"]}
-{"source_id": "stallings_7e", "pdf_page": 180, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:29"]}
-{"source_id": "stallings_7e", "pdf_page": 181, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:24"]}
-{"source_id": "stallings_7e", "pdf_page": 182, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:290", "stripped_fragmented_column_lines:290", "low_word_count:9"]}
-{"source_id": "stallings_7e", "pdf_page": 183, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:33", "stripped_fragmented_column_lines:90", "stripped_fragmented_column_lines:92", "stripped_fragmented_column_lines:12"]}
-{"source_id": "stallings_7e", "pdf_page": 184, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:64", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:65", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9"]}
-{"source_id": "stallings_7e", "pdf_page": 185, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:64", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:65", "stripped_fragmented_column_lines:64", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:65", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8"]}
-{"source_id": "stallings_7e", "pdf_page": 186, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:65", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:33"]}
-{"source_id": "stallings_7e", "pdf_page": 187, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:18"]}
-{"source_id": "stallings_7e", "pdf_page": 188, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:33", "stripped_fragmented_column_lines:17"]}
-{"source_id": "stallings_7e", "pdf_page": 189, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:17"]}
-{"source_id": "stallings_7e", "pdf_page": 190, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:50"]}
-{"source_id": "stallings_7e", "pdf_page": 191, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16"]}
-{"source_id": "stallings_7e", "pdf_page": 192, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:26", "excluded_low_alpha_ratio:0.416"]}
-{"source_id": "stallings_7e", "pdf_page": 193, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:10"]}
-{"source_id": "stallings_7e", "pdf_page": 196, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.260"]}
-{"source_id": "stallings_7e", "pdf_page": 199, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16"]}
-{"source_id": "stallings_7e", "pdf_page": 201, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16"]}
-{"source_id": "stallings_7e", "pdf_page": 202, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16"]}
-{"source_id": "stallings_7e", "pdf_page": 206, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:17"]}
-{"source_id": "stallings_7e", "pdf_page": 207, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16"]}
-{"source_id": "stallings_7e", "pdf_page": 210, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:7"]}
-{"source_id": "stallings_7e", "pdf_page": 213, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
-{"source_id": "stallings_7e", "pdf_page": 220, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15"]}
-{"source_id": "stallings_7e", "pdf_page": 222, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
-{"source_id": "stallings_7e", "pdf_page": 229, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_7e", "pdf_page": 231, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
-{"source_id": "stallings_7e", "pdf_page": 233, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … 16"]}
-{"source_id": "stallings_7e", "pdf_page": 249, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
-{"source_id": "stallings_7e", "pdf_page": 271, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
-{"source_id": "stallings_7e", "pdf_page": 299, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
-{"source_id": "stallings_7e", "pdf_page": 301, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:30"]}
-{"source_id": "stallings_7e", "pdf_page": 310, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:12"]}
-{"source_id": "stallings_7e", "pdf_page": 313, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_7e", "pdf_page": 320, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … k … q"]}
-{"source_id": "stallings_7e", "pdf_page": 325, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:26"]}
-{"source_id": "stallings_7e", "pdf_page": 328, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32"]}
-{"source_id": "stallings_7e", "pdf_page": 331, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "stallings_7e", "pdf_page": 346, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
-{"source_id": "stallings_7e", "pdf_page": 347, "rule": "math_hyphen_at_bit", "count": 1, "samples": ["n@bit"]}
-{"source_id": "stallings_7e", "pdf_page": 347, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … n"]}
-{"source_id": "stallings_7e", "pdf_page": 349, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_7e", "pdf_page": 355, "rule": "math_hyphen_at_bit", "count": 1, "samples": ["n@bit"]}
-{"source_id": "stallings_7e", "pdf_page": 355, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … L"]}
-{"source_id": "stallings_7e", "pdf_page": 355, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_7e", "pdf_page": 358, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
-{"source_id": "stallings_7e", "pdf_page": 359, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:13"]}
-{"source_id": "stallings_7e", "pdf_page": 361, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:7"]}
-{"source_id": "stallings_7e", "pdf_page": 362, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
-{"source_id": "stallings_7e", "pdf_page": 364, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.414"]}
-{"source_id": "stallings_7e", "pdf_page": 368, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:9"]}
-{"source_id": "stallings_7e", "pdf_page": 369, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_7e", "pdf_page": 375, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_7e", "pdf_page": 380, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:32"]}
-{"source_id": "stallings_7e", "pdf_page": 390, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
-{"source_id": "stallings_7e", "pdf_page": 392, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_7e", "pdf_page": 398, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
-{"source_id": "stallings_7e", "pdf_page": 400, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_7e", "pdf_page": 407, "rule": "math_hyphen_at_bit", "count": 1, "samples": ["128@bit"]}
-{"source_id": "stallings_7e", "pdf_page": 407, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
-{"source_id": "stallings_7e", "pdf_page": 408, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_7e", "pdf_page": 410, "rule": "bounded_range_ellipsis_to_le", "count": 3, "samples": ["1 … i … n", "0 … i … n", "1 … i … n"]}
-{"source_id": "stallings_7e", "pdf_page": 412, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.303"]}
-{"source_id": "stallings_7e", "pdf_page": 418, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_7e", "pdf_page": 418, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
-{"source_id": "stallings_7e", "pdf_page": 425, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["0 … m … q"]}
-{"source_id": "stallings_7e", "pdf_page": 430, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:7"]}
-{"source_id": "stallings_7e", "pdf_page": 435, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_7e", "pdf_page": 436, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_7e", "pdf_page": 444, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_7e", "pdf_page": 465, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
-{"source_id": "stallings_7e", "pdf_page": 519, "rule": "page_warnings", "excluded": true, "warnings": ["blank_page_boilerplate", "empty_page"]}
-{"source_id": "stallings_7e", "pdf_page": 571, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "stallings_7e", "pdf_page": 593, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13"]}
-{"source_id": "stallings_7e", "pdf_page": 674, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
-{"source_id": "stallings_7e", "pdf_page": 715, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.399"]}
-{"source_id": "cseg3040_syllabus", "pdf_page": 2, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:11"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 21, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 34, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 39, "rule": "page_warnings", "excluded": true, "warnings": ["low_word_count:23"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 44, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:7"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 45, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 53, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 57, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:36"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 60, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_low_alpha_ratio:0.384"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 73, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 75, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:11"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 77, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:12"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 78, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:21", "stripped_fragmented_column_lines:11"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 79, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "excluded_low_alpha_ratio:0.360"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 80, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "excluded_low_alpha_ratio:0.318"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 82, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 83, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:39"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 85, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:18", "stripped_fragmented_column_lines:12"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 86, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:42"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 95, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 114, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 115, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:96"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 116, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:18"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 118, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:45", "stripped_fragmented_column_lines:85"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 120, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:10"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 122, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:25", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:16"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 124, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:25", "stripped_fragmented_column_lines:13", "stripped_fragmented_column_lines:23", "stripped_fragmented_column_lines:16"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 125, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:32"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 127, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:65", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 129, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:53", "stripped_fragmented_column_lines:77"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 139, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 145, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 146, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 152, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 156, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 173, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 217, "rule": "page_warnings", "excluded": true, "warnings": ["low_word_count:12"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 225, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 228, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 231, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:10"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 306, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 308, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 318, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 322, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 323, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13"]}
-{"source_id": "paar_understanding_crypto", "pdf_page": 359, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 7, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 14, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 15, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:7"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 16, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:6"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 17, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:19", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:15", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:20", "stripped_fragmented_column_lines:12"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 18, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15", "stripped_fragmented_column_lines:18"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 19, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 20, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:7"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 21, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:91", "stripped_fragmented_column_lines:15", "stripped_fragmented_column_lines:8"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 23, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14", "stripped_fragmented_column_lines:10"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 24, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:6"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 27, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 32, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 44, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.006,alpha=0.555"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 46, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 48, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.011,alpha=0.574"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 49, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 50, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 54, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.019,alpha=0.565"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 57, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 63, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 64, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 66, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 68, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 69, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 70, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 71, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:7", "stripped_fragmented_column_lines:6", "stripped_fragmented_column_lines:36", "excluded_high_ocr_noise:weird=0.008,alpha=0.504"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 72, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:15", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:17", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:30", "stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:48", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:33"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 82, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:14"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 84, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.018,alpha=0.666"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 85, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.004,alpha=0.480"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 86, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.007,alpha=0.520"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 87, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 88, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 89, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 92, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 93, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 97, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 98, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 100, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.003,alpha=0.555"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 102, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 108, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 110, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.010,alpha=0.526"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 121, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.008,alpha=0.580"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 122, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 126, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 141, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 145, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.008,alpha=0.568"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 152, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 162, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 172, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 184, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.008,alpha=0.575"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 187, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 192, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 197, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 199, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.004,alpha=0.551"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 200, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.011,alpha=0.571"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 202, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.015,alpha=0.613"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 203, "rule": "page_warnings", "excluded": true, "warnings": ["empty_page"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 208, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 220, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.016,alpha=0.531"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 226, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.005,alpha=0.559"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 232, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.008,alpha=0.569"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 237, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 238, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 244, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.526"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 245, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.004,alpha=0.453"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 246, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.005,alpha=0.386"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 247, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.481"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 248, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.532"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 249, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.002,alpha=0.459"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 250, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.003,alpha=0.375"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 251, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.006,alpha=0.498"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 252, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:11", "excluded_high_ocr_noise:weird=0.005,alpha=0.485"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 253, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.003,alpha=0.473"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 254, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:8", "excluded_high_ocr_noise:weird=0.003,alpha=0.538"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 256, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 257, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.015,alpha=0.617"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 258, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:7", "excluded_high_ocr_noise:weird=0.003,alpha=0.509"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 259, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 260, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "excluded_high_ocr_noise:weird=0.002,alpha=0.380"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 261, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.429"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 262, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.006,alpha=0.461"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 263, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.007,alpha=0.532"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 264, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.001,alpha=0.443"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 265, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.005,alpha=0.374"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 266, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.003,alpha=0.448"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 267, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.004,alpha=0.485"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 268, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.010,alpha=0.494"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 269, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.006,alpha=0.354"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 270, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:6", "excluded_high_ocr_noise:weird=0.004,alpha=0.556"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 272, "rule": "page_warnings", "excluded": true, "warnings": ["empty_page"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 273, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:7"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 274, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 275, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 276, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:20", "stripped_fragmented_column_lines:52"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 278, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "excluded_high_ocr_noise:weird=0.016,alpha=0.570"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 279, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:20", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:11", "excluded_high_ocr_noise:weird=0.006,alpha=0.561"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 280, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:7", "excluded_high_ocr_noise:weird=0.008,alpha=0.410"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 281, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.513"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 283, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.009,alpha=0.568"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 286, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.008,alpha=0.560"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 287, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:27", "stripped_fragmented_column_lines:7", "excluded_high_ocr_noise:weird=0.004,alpha=0.491"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 288, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:9", "stripped_fragmented_column_lines:27", "excluded_high_ocr_noise:weird=0.006,alpha=0.522"]}
-{"source_id": "trappe_washington_2e", "pdf_page": 289, "rule": "page_warnings", "excluded": true, "warnings": ["excluded_high_ocr_noise:weird=0.004,alpha=0.573"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 33, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:19"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 55, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10", "stripped_fragmented_column_lines:10"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 59, "rule": "page_warnings", "excluded": true, "warnings": ["stripped_fragmented_column_lines:16", "stripped_fragmented_column_lines:14", "low_word_count:20"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 68, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 76, "rule": "math_hyphen_at_bit", "count": 1, "samples": ["256@bit"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 78, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:11", "stripped_fragmented_column_lines:8"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 84, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 87, "rule": "bounded_range_ellipsis_to_le", "count": 1, "samples": ["1 … i … n"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 91, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:8", "stripped_fragmented_column_lines:13"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 115, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:32", "stripped_fragmented_column_lines:32"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 116, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 117, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 117, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:12", "stripped_fragmented_column_lines:12"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 119, "rule": "page_warnings", "excluded": true, "warnings": ["blank_page_boilerplate", "empty_page"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 144, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:9"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 212, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:10"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 234, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:13"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 315, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:7"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 370, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_column_lines:6"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 405, "rule": "bounded_range_ellipsis_to_le", "count": 2, "samples": ["1 … i … k", "1 … j … D"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 433, "rule": "page_warnings", "excluded": true, "warnings": ["low_word_count:22"]}
-{"source_id": "stallings_nse_6e", "pdf_page": 436, "rule": "unrepaired_math_symbol_retained", "count": 1, "samples": ["possible > as 7 or || as } detected; kept unguessed"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 20, "rule": "normalize_typographic_ligatures", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 20, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 21, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 21, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 22, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 22, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 23, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 23, "rule": "rejoin_line_wrapped_hyphens", "count": 15}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 24, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 24, "rule": "rejoin_line_wrapped_hyphens", "count": 14}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 25, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 25, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 26, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 26, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 27, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 27, "rule": "rejoin_line_wrapped_hyphens", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 28, "rule": "normalize_typographic_ligatures", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 28, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 29, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 29, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 30, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 30, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 31, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 32, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 32, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 33, "rule": "page_warnings", "excluded": true, "warnings": ["blank_page_boilerplate", "empty_page"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 34, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 35, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 35, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 36, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 36, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 37, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 37, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 38, "rule": "normalize_typographic_ligatures", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 38, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 39, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 40, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 40, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 41, "rule": "normalize_typographic_ligatures", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 41, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 42, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 42, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 43, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 43, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 44, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 44, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 45, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 45, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 46, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 46, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 47, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 47, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 48, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 48, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 49, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 49, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 50, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 50, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 51, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 52, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 52, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 53, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 55, "rule": "normalize_typographic_ligatures", "count": 22}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 55, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 56, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 56, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 57, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 58, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 58, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 59, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 59, "rule": "rejoin_line_wrapped_hyphens", "count": 15}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 60, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 60, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 61, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 62, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 62, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 63, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 64, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 64, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 65, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 65, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 66, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 66, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 67, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 68, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 68, "rule": "rejoin_line_wrapped_hyphens", "count": 14}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 69, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 69, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 70, "rule": "normalize_typographic_ligatures", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 70, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 71, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 72, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 73, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 74, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 74, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 75, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 75, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:11"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 76, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 76, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:11"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 77, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 78, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 78, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:10"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 79, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 79, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 80, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 80, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 81, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 81, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 82, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 82, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 83, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 83, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 84, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 84, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 85, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 85, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 86, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 87, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 87, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6", "stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 88, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 88, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 89, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 89, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 90, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 90, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 91, "rule": "normalize_typographic_ligatures", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 91, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 92, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 93, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 94, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 94, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 94, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 95, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 95, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 96, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 96, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 97, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 97, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 98, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 98, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 98, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 99, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 99, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 100, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 101, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 101, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 102, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 102, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 103, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 103, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:52", "stripped_fragmented_diagram_lines:9"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 104, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 105, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 106, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 106, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 108, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:14"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 109, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 109, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 110, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 110, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 111, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 111, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 112, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 112, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 113, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 113, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 114, "rule": "normalize_typographic_ligatures", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 114, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 115, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 115, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 116, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 116, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 117, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 118, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 118, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 119, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 119, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 120, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 120, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 121, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 121, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 122, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 124, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 124, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 125, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 125, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 126, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 127, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 128, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 129, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 129, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 130, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 131, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 131, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 132, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 133, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 133, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 134, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 134, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 135, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 135, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 136, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 137, "rule": "normalize_typographic_ligatures", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 137, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 138, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 138, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 139, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 139, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 142, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 142, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 143, "rule": "normalize_typographic_ligatures", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 143, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 144, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 144, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 145, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 145, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 146, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 147, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 149, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 150, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 150, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 151, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 151, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 152, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 152, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 153, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 153, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 154, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 154, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 155, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 155, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 156, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 156, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 157, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 157, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 159, "rule": "normalize_typographic_ligatures", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 159, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 160, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 160, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 161, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 161, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 162, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 162, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 163, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 163, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 164, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 165, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 166, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 166, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 167, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 167, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 168, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 168, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 169, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 170, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 171, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 172, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 172, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 173, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 173, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 174, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 174, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 175, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 175, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 176, "rule": "normalize_typographic_ligatures", "count": 13}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 176, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 177, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 178, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 179, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 180, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 180, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 181, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 181, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 182, "rule": "normalize_typographic_ligatures", "count": 14}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 182, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 183, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 184, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 184, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 185, "rule": "page_warnings", "excluded": true, "warnings": ["blank_page_boilerplate", "empty_page"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 186, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 186, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 187, "rule": "normalize_typographic_ligatures", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 187, "rule": "rejoin_line_wrapped_hyphens", "count": 13}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 188, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 188, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 189, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 189, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 190, "rule": "normalize_typographic_ligatures", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 190, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 191, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 191, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 192, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 192, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 193, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 194, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 194, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 195, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 195, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 196, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 196, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 197, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 197, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 198, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 198, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 199, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 200, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 200, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 201, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 201, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 202, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 202, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 203, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 203, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 204, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 205, "rule": "rejoin_line_wrapped_hyphens", "count": 13}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 206, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 206, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 207, "rule": "rejoin_line_wrapped_hyphens", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 208, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 209, "rule": "rejoin_line_wrapped_hyphens", "count": 13}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 210, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 210, "rule": "rejoin_line_wrapped_hyphens", "count": 14}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 211, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 211, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 211, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6", "stripped_fragmented_diagram_lines:29"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 212, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 213, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 213, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 214, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 214, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6", "stripped_fragmented_diagram_lines:6", "stripped_fragmented_diagram_lines:12"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 215, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 215, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 216, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 216, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:9"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 217, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 217, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 218, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 218, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 219, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 219, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 220, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 220, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 221, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 221, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 222, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 222, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 223, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 223, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 224, "rule": "normalize_typographic_ligatures", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 224, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 225, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 225, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 226, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 226, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 227, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 228, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 229, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 230, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 230, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6", "stripped_fragmented_diagram_lines:14"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 231, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 231, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 232, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 233, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 235, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 235, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 236, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 236, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 238, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 238, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 239, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 239, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 240, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 241, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 241, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 242, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 242, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 243, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 243, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 244, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 244, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 245, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 245, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 245, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:10"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 246, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 246, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 247, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 247, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 248, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 248, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 249, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 249, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 251, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 252, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 252, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 253, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 253, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 254, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 254, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 254, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 255, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 255, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 257, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 258, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 259, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 259, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 260, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 260, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 261, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 261, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 262, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 262, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 263, "rule": "normalize_typographic_ligatures", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 263, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 264, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 264, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 265, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 265, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 266, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 266, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 267, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 267, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 268, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 268, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 269, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 269, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 270, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 270, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 271, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 271, "rule": "rejoin_line_wrapped_hyphens", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 272, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 272, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 273, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 273, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 274, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 274, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 275, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 275, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 276, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 276, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 277, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 277, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 278, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 278, "rule": "rejoin_line_wrapped_hyphens", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 279, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 279, "rule": "rejoin_line_wrapped_hyphens", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 280, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 281, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 281, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 282, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 282, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 283, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 283, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 284, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 285, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 286, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 287, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 287, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:10"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 288, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 289, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 289, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 290, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 290, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 291, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 291, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 292, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 292, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 293, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 293, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 294, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 295, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 295, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 296, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 296, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 297, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 298, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 298, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 299, "rule": "normalize_typographic_ligatures", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 299, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 300, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 300, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 301, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 301, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 302, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 302, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 303, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 303, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 304, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 304, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 305, "rule": "normalize_typographic_ligatures", "count": 17}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 305, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 306, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 306, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 307, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 307, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 308, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 308, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 309, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 309, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 310, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 310, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 310, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 311, "rule": "normalize_typographic_ligatures", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 311, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 312, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 312, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:8", "stripped_fragmented_diagram_lines:18"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 313, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 313, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 315, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 316, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 317, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 317, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 318, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 318, "rule": "rejoin_line_wrapped_hyphens", "count": 13}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 319, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 319, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 320, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 320, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 321, "rule": "page_warnings", "excluded": true, "warnings": ["blank_page_boilerplate", "empty_page"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 322, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 322, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 323, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 323, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 324, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 324, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 325, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 325, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 325, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 326, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 327, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 327, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 328, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 329, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 329, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 330, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 330, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 331, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 331, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 332, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 333, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 333, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 334, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 334, "rule": "rejoin_line_wrapped_hyphens", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 335, "rule": "normalize_typographic_ligatures", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 335, "rule": "rejoin_line_wrapped_hyphens", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 336, "rule": "normalize_typographic_ligatures", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 336, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 337, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 337, "rule": "rejoin_line_wrapped_hyphens", "count": 13}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 338, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 338, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 339, "rule": "normalize_typographic_ligatures", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 339, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 340, "rule": "normalize_typographic_ligatures", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 340, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 341, "rule": "normalize_typographic_ligatures", "count": 13}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 341, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 342, "rule": "normalize_typographic_ligatures", "count": 21}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 342, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 343, "rule": "normalize_typographic_ligatures", "count": 23}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 343, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 344, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 344, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 345, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 345, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 346, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 346, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 347, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 347, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 348, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 348, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 349, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 349, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 350, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 350, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 351, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 351, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 352, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 352, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 353, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 353, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 354, "rule": "normalize_typographic_ligatures", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 354, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 355, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 355, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 356, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 356, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 358, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 359, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 359, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 360, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 360, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 361, "rule": "normalize_typographic_ligatures", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 361, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 362, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 362, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 363, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 364, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 365, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 365, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:8"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 366, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:9"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 367, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 367, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 368, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 368, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 369, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 369, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 370, "rule": "normalize_typographic_ligatures", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 370, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 371, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 371, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 372, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 373, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 375, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 377, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 378, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 378, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 379, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 379, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 380, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 380, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 381, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 381, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 382, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 382, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 385, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 385, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 386, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 386, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 387, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 387, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 388, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 388, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 389, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 389, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 390, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 391, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 391, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 392, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 392, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 393, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 393, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:10"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 394, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 394, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:11", "stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 395, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 396, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 397, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:12"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 398, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 399, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 399, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 400, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 401, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 402, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 403, "rule": "rejoin_line_wrapped_hyphens", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 404, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 404, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 405, "rule": "rejoin_line_wrapped_hyphens", "count": 16}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 406, "rule": "rejoin_line_wrapped_hyphens", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 407, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 407, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 408, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 408, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 409, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 409, "rule": "rejoin_line_wrapped_hyphens", "count": 11}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 410, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 410, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 411, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 412, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 412, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 413, "rule": "page_warnings", "excluded": true, "warnings": ["blank_page_boilerplate", "empty_page"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 414, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 415, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 415, "rule": "rejoin_line_wrapped_hyphens", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 416, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 416, "rule": "rejoin_line_wrapped_hyphens", "count": 14}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 417, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 417, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 418, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 418, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 419, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 419, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 420, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 420, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 421, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 421, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 422, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 422, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 423, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 423, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 424, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 425, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 425, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 426, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 426, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 427, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 427, "rule": "rejoin_line_wrapped_hyphens", "count": 12}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 428, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 428, "rule": "rejoin_line_wrapped_hyphens", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 429, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 429, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 430, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 430, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 431, "rule": "normalize_typographic_ligatures", "count": 14}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 431, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 432, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 432, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 433, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 433, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 434, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 434, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 435, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 435, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 436, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 436, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 437, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 438, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 438, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 439, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 439, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 440, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 440, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 441, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 441, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 442, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 442, "rule": "rejoin_line_wrapped_hyphens", "count": 10}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 443, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 444, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 444, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 445, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 445, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 446, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 446, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 447, "rule": "normalize_typographic_ligatures", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 447, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 448, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 448, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 449, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 449, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 450, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 450, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 451, "rule": "normalize_typographic_ligatures", "count": 6}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 452, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 452, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 453, "rule": "normalize_typographic_ligatures", "count": 5}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 453, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 454, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 454, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 455, "rule": "normalize_typographic_ligatures", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 456, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 456, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 457, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 457, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 458, "rule": "normalize_typographic_ligatures", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 458, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 459, "rule": "normalize_typographic_ligatures", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 459, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 460, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 461, "rule": "rejoin_line_wrapped_hyphens", "count": 7}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 463, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 463, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:7", "stripped_fragmented_diagram_lines:6", "stripped_fragmented_diagram_lines:8"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 464, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 464, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:10"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 465, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 465, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:7"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 466, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 467, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 467, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:8"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 468, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 468, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:7", "stripped_fragmented_diagram_lines:7", "stripped_fragmented_diagram_lines:7"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 469, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 470, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 473, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 475, "rule": "normalize_typographic_ligatures", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 475, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 476, "rule": "rejoin_line_wrapped_hyphens", "count": 4}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 477, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 477, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 478, "rule": "rejoin_line_wrapped_hyphens", "count": 9}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 479, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 479, "rule": "page_warnings", "excluded": false, "warnings": ["stripped_fragmented_diagram_lines:6", "stripped_fragmented_diagram_lines:20"]}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 480, "rule": "rejoin_line_wrapped_hyphens", "count": 8}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 481, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 482, "rule": "rejoin_line_wrapped_hyphens", "count": 1}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 483, "rule": "rejoin_line_wrapped_hyphens", "count": 2}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 484, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 485, "rule": "rejoin_line_wrapped_hyphens", "count": 3}
+{"source_id": "blaha_rumbaugh_ooad_2e", "pdf_page": 487, "rule": "rejoin_line_wrapped_hyphens", "count": 2}

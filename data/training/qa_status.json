@@ -1,0 +1,8 @@
+{
+  "project_name": "OOAD Tutor AI",
+  "sft_enabled": false,
+  "verified_examples": 0,
+  "needs_review": 0,
+  "blocked": 0,
+  "note": "Legacy cryptography practice questions were removed during OOAD migration. Supervised fine-tuning remains disabled until human-verified OOAD Q&A pairs are added."
+}

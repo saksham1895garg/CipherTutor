@@ -1,1 +1,1 @@
-"""Local HTTP API package for CipherTutor AI."""
+"""Local HTTP API package for OOAD Tutor AI."""

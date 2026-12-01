@@ -1,5 +1,6 @@
 {
-  "project_name": "CipherTutor AI",
+  "project_name": "OOAD Tutor AI",
+  "subtitle": "An AI Learning Assistant for Object-Oriented Analysis and Design",
   "seed": 42,
   "model": {
     "num_layers": 5,
@@ -37,8 +38,8 @@
     "learning_rate": 0.0003,
     "min_learning_rate": 0.00003,
     "weight_decay": 0.05,
-    "warmup_steps": 20,
-    "max_steps": 200,
+    "warmup_steps": 40,
+    "max_steps": 400,
     "grad_clip_norm": 1.0,
     "eval_interval": 25,
     "eval_steps": 10
@@ -56,11 +57,7 @@
     "chunk_overlap_words": 40,
     "top_k": 3,
     "priority_weights": {
-      "primary_textbook": 1.25,
-      "course_syllabus": 1.15,
-      "course_plan": 1.15,
-      "course_notes": 1.15,
-      "supplementary_book": 0.90
+      "primary_textbook": 1.0
     }
   },
   "inference": {

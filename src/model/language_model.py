@@ -1,11 +1,11 @@
-"""CipherTutorGPT: Pre-LayerNorm decoder-only Transformer with weight-tied output head."""
+"""OOADTutorGPT: Pre-LayerNorm decoder-only Transformer with weight-tied output head."""
 
 import tensorflow as tf
 from src.model.embeddings import TokenAndPositionEmbedding
 from src.model.transformer_block import TransformerBlock
 
 
-class CipherTutorGPT(tf.keras.Model):
+class OOADTutorGPT(tf.keras.Model):
     """GPT-style decoder-only Transformer language model built from scratch in TensorFlow/Keras.
 
     Default verified architecture (5,616,384 trainable parameters):
@@ -71,7 +71,6 @@ class CipherTutorGPT(tf.keras.Model):
                 f"Sequence length ({static_seq_len}) exceeds context_length ({self.context_length})."
             )
 
-        # (B, T, d_model)
         x = self.embedding(input_ids, training=training)
 
         for block in self.blocks:
@@ -79,8 +78,6 @@ class CipherTutorGPT(tf.keras.Model):
 
         x = self.final_ln(x)
 
-        # Tied output projection: reuse token embedding matrix (vocab_size, d_model)
-        # logits[b, t, v] = sum_d x[b, t, d] * E[v, d] -> shape (B, T, vocab_size)
         emb_matrix = self.embedding.token_emb.embeddings
         logits = tf.matmul(x, emb_matrix, transpose_b=True)
         return logits
@@ -131,10 +128,10 @@ class CipherTutorGPT(tf.keras.Model):
         }
 
 
-def build_ciphertutor_model(config: dict | None = None) -> CipherTutorGPT:
-    """Instantiate and build CipherTutorGPT from config (default 5,616,384 params)."""
+def build_ooad_tutor_model(config: dict | None = None) -> OOADTutorGPT:
+    """Instantiate and build OOADTutorGPT from config (default 5,616,384 params)."""
     mcfg = (config or {}).get("model", {})
-    model = CipherTutorGPT(
+    model = OOADTutorGPT(
         vocab_size=mcfg.get("vocab_size", 6000),
         context_length=mcfg.get("context_length", 512),
         num_layers=mcfg.get("num_layers", 5),
@@ -143,6 +140,5 @@ def build_ciphertutor_model(config: dict | None = None) -> CipherTutorGPT:
         d_ff=mcfg.get("d_ff", 1024),
         dropout_rate=mcfg.get("dropout", 0.1),
     )
-    # Force variable creation
     model(tf.zeros((1, 4), dtype=tf.int32), training=False)
     return model

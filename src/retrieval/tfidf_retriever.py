@@ -1,4 +1,4 @@
-"""Lightweight TF-IDF + cosine similarity retriever over textbook & course chunks."""
+"""Lightweight TF-IDF + cosine similarity retriever over OOAD textbook chunks."""
 
 import json
 import re
@@ -8,12 +8,12 @@ import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-from src.data.train_tokenizer import CipherTokenizer
+from src.data.train_tokenizer import OOADTokenizer
 
 
 # Curated conversational / question-framing stop words.
 # Deliberately EXCLUDES negation terms (not, no, nor, without, except, never, neither, cannot)
-# and technical terms so security semantics are preserved.
+# and technical terms so OOAD semantics are preserved.
 QUERY_STOP_WORDS = frozenset(
     {
         "a", "an", "the", "is", "are", "was", "were", "be", "been", "being",
@@ -27,6 +27,7 @@ QUERY_STOP_WORDS = frozenset(
         "it", "its", "they", "their", "them", "we", "our", "you", "your",
         "he", "she", "his", "her", "and", "or", "if", "then", "than", "so",
         "such", "there", "here", "also", "very", "more", "most", "some", "any",
+        "example",
     }
 )
 
@@ -34,26 +35,34 @@ NEGATION_WORDS = frozenset({"not", "no", "nor", "without", "except", "never", "n
 
 
 def is_review_or_problem_chunk(chunk: dict) -> bool:
-    """Detect end-of-chapter review question / problem / exercise sections."""
+    """Detect end-of-chapter exercise / answers / review sections for mild downweighting."""
     meta = f"{chunk.get('chapter', '')} {chunk.get('section', '')}".lower()
-    if any(k in meta for k in ("review questions", "key terms, review", "problems", "exercises")):
+    if any(
+        k in meta
+        for k in (
+            "exercises",
+            "answers to selected exercises",
+            "bibliographic notes",
+            "references",
+            "review questions",
+            "problems",
+        )
+    ):
         return True
     txt_head = chunk.get("text", "")[:160].lower()
-    if re.search(r"\b\d+\.\d+\s+(?:what|why|how|explain|describe|show|prove|suppose|consider)\b", txt_head):
+    if re.search(r"\b\d+\.\d+\s+(?:what|why|how|explain|describe|show|draw|prepare)\b", txt_head):
         return True
     return False
 
 
 def tokenize_for_tfidf(text: str) -> list[str]:
-    """Tokenize preserving hyphenated crypto terms, alphanumeric tokens, and negations."""
-    # Keep tokens like sha-256, x.509, diffie-hellman, aes, not, without
+    """Tokenize preserving hyphenated OOAD terms, alphanumeric tokens, and negations."""
     raw_tokens = re.findall(r"[a-z0-9]+(?:[-.][a-z0-9]+)*", text.lower())
     tokens = []
     for tok in raw_tokens:
         if tok in QUERY_STOP_WORDS and tok not in NEGATION_WORDS:
             continue
         tokens.append(tok)
-        # Also emit sub-parts for hyphenated terms (e.g. diffie-hellman -> diffie, hellman)
         if "-" in tok:
             for part in tok.split("-"):
                 if part and part not in QUERY_STOP_WORDS:
@@ -88,7 +97,6 @@ class TfidfCourseRetriever:
         if not self.chunks:
             raise RuntimeError(f"No chunks found in {self.chunks_path}")
 
-        # Repeat chapter and section headings twice to emphasize topical section metadata
         texts = [
             f"{c.get('chapter', '')} {c.get('section', '')} "
             f"{c.get('chapter', '')} {c.get('section', '')} "
@@ -108,7 +116,7 @@ class TfidfCourseRetriever:
         self.priorities = np.array(
             [float(c.get("retrieval_priority", 1.0)) for c in self.chunks], dtype=np.float32
         )
-        # Downweight review-question/problem chunks (0.45x) without removing them entirely
+        # Downweight exercise/selected-answer sections (0.45x) without removing them entirely
         self.section_weights = np.array(
             [0.45 if is_review_or_problem_chunk(c) else 1.0 for c in self.chunks],
             dtype=np.float32,
@@ -122,7 +130,7 @@ class TfidfCourseRetriever:
             joblib.dump(self.section_weights, self.index_dir / "section_weights.joblib")
 
     def load_or_build(self) -> None:
-        """Load prebuilt TF-IDF artifacts if present and compatible, otherwise rebuild."""
+        """Load prebuilt TF-IDF artifacts if present, otherwise rebuild."""
         vec_p = self.index_dir / "tfidf_vectorizer.joblib"
         mat_p = self.index_dir / "tfidf_matrix.joblib"
         pri_p = self.index_dir / "priorities.joblib"
@@ -170,7 +178,15 @@ def format_citation(passage: dict) -> str:
     if passage.get("section") and passage["section"] != passage.get("chapter"):
         parts.append(passage["section"])
     if passage.get("printed_book_page") is not None:
-        parts.append(f"Book p. {passage['printed_book_page']} (PDF p. {passage['pdf_page']})")
+        if passage.get("printed_page_end") or (
+            passage.get("printed_book_page_end") and passage["printed_book_page_end"] != passage["printed_book_page"]
+        ):
+            parts.append(
+                f"Book pp. {passage['printed_book_page']}-{passage['printed_book_page_end']} "
+                f"(PDF pp. {passage['pdf_page']}-{passage['pdf_page_end']})"
+            )
+        else:
+            parts.append(f"Book p. {passage['printed_book_page']} (PDF p. {passage['pdf_page']})")
     else:
         parts.append(f"PDF p. {passage['pdf_page']}")
     return " | ".join(parts)
@@ -179,7 +195,7 @@ def format_citation(passage: dict) -> str:
 def build_grounded_prompt(
     question: str,
     passages: list[dict],
-    tokenizer: CipherTokenizer,
+    tokenizer: OOADTokenizer,
     context_length: int = 512,
     reserve_new_tokens: int = 160,
 ) -> tuple[str, list[dict]]:
@@ -223,10 +239,11 @@ if __name__ == "__main__":
     ret = TfidfCourseRetriever()
     ret.build_index(save=True)
     for q in [
-        "How does HMAC work?",
-        "Why is DES not considered secure?",
-        "What is the difference between RSA and AES?",
-        "Why is a digital signature not encryption?",
+        "Explain inheritance with an example.",
+        "What is the difference between aggregation and composition?",
+        "Explain class, state and interaction models.",
+        "How does a sequence diagram work?",
+        "What is domain analysis?",
     ]:
         hits = ret.search(q, top_k=3)
         print(f"\nQ: {q}")

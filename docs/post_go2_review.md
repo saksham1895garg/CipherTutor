@@ -1,4 +1,7 @@
-# CipherTutor AI — Post-GO 2 Review and Quality Patch Report
+> [!IMPORTANT]
+> **Legacy Migration Notice (2026-12-01):** This Post-GO 2 review is preserved as historical audit documentation for the legacy `CipherTutor AI` (Cryptography & Network Security) phase. On `2026-12-01`, the project was migrated to **OOAD Tutor AI** (*Object-Oriented Modeling and Design with UML, 2nd Edition* — Blaha & Rumbaugh), archiving all legacy crypto artifacts in `backups/legacy_crypto_2026-12-01/`.
+
+# CipherTutor AI — Post-GO 2 Review and Quality Patch Report (Legacy Cryptography Phase)
 
 This audit reviews the completed GO 2 implementation (`CipherTutorGPT`, `5,616,384` parameters, custom SentencePiece BPE `6,000`-token vocabulary, and `checkpoints/pretrain/best` / `latest`), fixes genuine retrieval and checkpoint-resumability issues without altering model weights/tokenizer or retraining, and documents verified findings.
 

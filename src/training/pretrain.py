@@ -10,8 +10,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import tensorflow as tf
 
-from src.data.train_tokenizer import CipherTokenizer
-from src.model.language_model import build_ciphertutor_model
+from src.data.train_tokenizer import OOADTokenizer
+from src.model.language_model import build_ooad_tutor_model
 from src.training.dataset import encode_text_to_windows, make_tf_dataset
 from src.training.losses import WarmupCosineSchedule, masked_sparse_cross_entropy
 from src.utils import configure_gpu, get_gpu_memory_info, load_config, set_global_seed
@@ -20,7 +20,7 @@ from src.utils import configure_gpu, get_gpu_memory_info, load_config, set_globa
 def run_synthetic_step_benchmark(cfg: dict) -> dict:
     """Measure one real forward+backward+AdamW step on synthetic (micro_batch, 512) batch."""
     set_global_seed(cfg["seed"])
-    model = build_ciphertutor_model(cfg)
+    model = build_ooad_tutor_model(cfg)
     pcfg = cfg["pretraining"]
     micro_b = pcfg["micro_batch_size"]
     seq_len = pcfg["sequence_length"]
@@ -161,14 +161,14 @@ def run_pretraining(
     accum_steps = pcfg["gradient_accumulation_steps"]
     seq_len = pcfg["sequence_length"]
 
-    tokenizer = CipherTokenizer("tokenizer/tokenizer.model")
+    tokenizer = OOADTokenizer("tokenizer/tokenizer.model")
     tr_x, tr_y, tr_m = encode_text_to_windows("data/processed/train.txt", tokenizer, seq_len=seq_len)
     va_x, va_y, va_m = encode_text_to_windows("data/processed/val.txt", tokenizer, seq_len=seq_len)
 
     train_ds = make_tf_dataset(tr_x, tr_y, tr_m, batch_size=micro_b, shuffle=True, seed=cfg["seed"]).repeat()
     val_ds = make_tf_dataset(va_x, va_y, va_m, batch_size=micro_b, shuffle=False)
 
-    model = build_ciphertutor_model(cfg)
+    model = build_ooad_tutor_model(cfg)
     assert model.count_params() == cfg["model"]["expected_params"]
 
     lr_schedule = WarmupCosineSchedule(
@@ -261,6 +261,8 @@ def run_pretraining(
                     optimizer,
                     Path("checkpoints/pretrain/best"),
                     {
+                        "project_name": "OOAD Tutor AI",
+                        "corpus": "blaha_rumbaugh_ooad_2e",
                         "step": step,
                         "train_loss": train_loss,
                         "val_loss": val_loss,
@@ -298,6 +300,8 @@ def run_pretraining(
             optimizer,
             Path("checkpoints/pretrain/latest"),
             {
+                "project_name": "OOAD Tutor AI",
+                "corpus": "blaha_rumbaugh_ooad_2e",
                 "step": max_steps,
                 "train_loss": history[-1]["train_loss"],
                 "val_loss": history[-1]["val_loss"],
@@ -306,10 +310,37 @@ def run_pretraining(
             },
         )
 
-    return {
+    Path("logs").mkdir(exist_ok=True)
+    Path("logs/pretrain_metrics.json").write_text(json.dumps(history, indent=2), encoding="utf-8")
+
+    steps_arr = [h["step"] for h in history]
+    tr_arr = [h["train_loss"] for h in history]
+    val_pts = [(h["step"], h["val_loss"]) for h in history if h["val_loss"] is not None]
+
+    plt.figure(figsize=(8, 4.5))
+    plt.plot(steps_arr, tr_arr, label="Train Loss", alpha=0.85)
+    if val_pts:
+        plt.plot([p[0] for p in val_pts], [p[1] for p in val_pts], "o-", label="Val Loss")
+    plt.xlabel("Optimizer Step")
+    plt.ylabel("Cross-Entropy Loss")
+    plt.title("OOADTutorGPT Pretraining (5.62M Params — OOAD Corpus)")
+    plt.legend()
+    plt.grid(True, alpha=0.3)
+    plt.tight_layout()
+    plt.savefig("logs/pretrain_loss.png", dpi=150)
+    plt.close()
+
+    summary = {
+        "project_name": "OOAD Tutor AI",
+        "corpus": "blaha_rumbaugh_ooad_2e",
         "model_params": int(model.count_params()),
+        "train_windows": int(len(tr_x)),
+        "val_windows": int(len(va_x)),
         "start_step": start_step,
         "end_step": max_steps,
+        "micro_batch_size": micro_b,
+        "gradient_accumulation_steps": accum_steps,
+        "effective_batch_size": micro_b * accum_steps,
         "tokens_processed": tokens_processed,
         "initial_val_loss": round(init_val_loss, 5),
         "final_train_loss": history[-1]["train_loss"] if history else None,
@@ -317,14 +348,18 @@ def run_pretraining(
         "best_val_loss": round(best_val_loss, 5),
         "total_time_seconds": round(total_time, 2),
         "gpu_memory": mem_info,
+        "best_checkpoint": "checkpoints/pretrain/best/model.weights.h5",
+        "latest_checkpoint": "checkpoints/pretrain/latest/model.weights.h5",
         "resumable_checkpoint_dir": str(resumable_out_dir),
     }
+    Path("logs/pretrain_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    return summary
 
 
 if __name__ == "__main__":
     import argparse
 
-    parser = argparse.ArgumentParser(description="CipherTutorGPT Pretraining")
+    parser = argparse.ArgumentParser(description="OOADTutorGPT Pretraining")
     parser.add_argument("--config", default="configs/project_config.json")
     parser.add_argument("--max-steps", type=int, default=None)
     parser.add_argument("--resume", default=None, help="Path to resumable TF checkpoint directory")

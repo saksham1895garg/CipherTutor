@@ -1,46 +1,41 @@
-# CipherTutor AI — Baseline Training Report
+# OOAD Tutor AI — Baseline Training Report
 
-## 1. Training Setup
+## 1. Training Setup & Schedule Rationale
 
-- **Model**: `CipherTutorGPT` (`5,616,384` parameters, random initialization, `float32`, weight-tied embeddings)
-- **Dataset**:
-  - `train.txt`: `1,779` windows of `512` tokens (`912,790` total BPE tokens)
-  - `val.txt`: `230` windows of `512` tokens (`118,120` total BPE tokens)
-- **Optimizer & Schedule**:
-  - `AdamW` (`weight_decay = 0.05`, `grad_clip_norm = 1.0`)
-  - Linear warmup (`20` steps) + Cosine decay (`3e-4 -> 3e-5` over `200` optimizer updates)
-  - Micro-batch size `2`, gradient accumulation `4` (effective batch size `8`, `4,096` tokens per optimizer update)
+- **Model**: `OOADTutorGPT` (`5,616,384` parameters, completely fresh random initialization, `float32`, weight-tied embeddings)
+- **Corpus**: *Object-Oriented Modeling and Design with UML (2nd Edition)* — Michael Blaha & James Rumbaugh (`blaha_rumbaugh_ooad_2e`)
+  - `train.txt`: `396` windows of `512` tokens (`203,232` total BPE tokens across `27` chapter/part/appendix groups)
+  - `val.txt`: `50` windows of `512` tokens (`26,085` total BPE tokens across `3` held-out chapters)
+- **Schedule Calculation**:
+  - At `effective_batch_size = 8` (`micro_batch_size = 2`, `gradient_accumulation_steps = 4`, `4,096` tokens/step), `1` full pass over `203,232` training tokens requires `~49.6` optimizer updates.
+  - Because this corpus is `4.49×` smaller than the archived legacy crypto corpus (`912,790` tokens), we scheduled `400` optimizer updates (`1,638,400` tokens ≈ `8.06` epochs) with `warmup_steps = 40` and cosine decay (`3e-4 -> 3e-5`), `AdamW` (`weight_decay = 0.05`, `grad_clip_norm = 1.0`), evaluating validation every `25` steps and saving `best` strictly when `val_loss` improves.
 
-## 2. Synthetic 1-Step GPU Benchmark (`logs/synthetic_step_benchmark.json`)
-
-- **Micro-batch**: `2 × 512` tokens (`float32`)
-- **Step time**: `5.459s` (includes first-step graph/PTX JIT overhead)
-- **Peak GPU memory (`tf.config.experimental.get_memory_info`)**: **`677.21 MiB`** (current `146.28 MiB`)
-
-## 3. Baseline 200-Step Pretraining Results (`logs/pretrain_summary.json`)
+## 2. Pretraining Results (`logs/pretrain_summary.json`)
 
 | Optimizer Step | Learning Rate | Train Loss | Validation Loss | Grad Norm | Tokens Processed |
 |---|---|---|---|---|---|
-| `0 (init)` | — | — | `8.7408` | — | `0` |
-| `1` | `1.50e-05` | `8.7485` | `8.7191` | `1.878` | `4,096` |
-| `25` | `3.00e-04` | `7.6879` | `7.6833` | `1.096` | `102,400` |
-| `50` | `2.83e-04` | `7.0222` | `7.1709` | `0.589` | `204,800` |
-| `75` | `2.44e-04` | `6.9694` | `7.1145` | `0.487` | `307,200` |
-| `100` | `1.91e-04` | `6.7752` | `7.0325` | `0.642` | `409,600` |
-| `125` | `1.32e-04` | `6.8257` | `6.9081` | `0.711` | `512,000` |
-| `150` | `8.00e-05` | `6.6763` | `6.8231` | `0.691` | `614,400` |
-| `175` | `4.37e-05` | `6.7345` | `6.7774` | `0.722` | `716,800` |
-| `200` | `3.00e-05` | `6.7038` | **`6.7455`** | `0.613` | **`819,200`** |
+| `0 (init)` | — | — | `8.7590` | — | `0` |
+| `1` | `7.50e-06` | `8.7696` | `8.7522` | `2.480` | `4,096` |
+| `25` | `1.88e-04` | `7.9649` | `8.1649` | `1.343` | `102,400` |
+| `50` | `3.00e-04` | `7.0493` | `7.4851` | `0.936` | `204,800` |
+| `100` | `2.82e-04` | `6.4652` | `7.1854` | `0.785` | `409,600` |
+| `150` | `2.43e-04` | `6.1823` | `6.7257` | `0.898` | `614,400` |
+| `200` | `1.90e-04` | `5.7659` | `6.5194` | `0.800` | `819,200` |
+| `250` | `1.31e-04` | `5.6168` | `6.3862` | `0.875` | `1,024,000` |
+| `300` | `7.91e-05` | `5.8662` | `6.2771` | `0.785` | `1,228,800` |
+| `350` | `4.32e-05` | `5.8037` | `6.2570` | `0.860` | `1,433,600` |
+| `400` | `3.00e-05` | `5.4920` | **`6.2331`** | `0.775` | **`1,638,400`** |
 
-- **Total training time**: `63.71 seconds`
-- **Actual peak GPU memory**: **`677.21 MiB`** (within `5,233 MB` TF-allocatable WSL2 GPU memory)
+- **Total training time**: `125.90 seconds` on `NVIDIA GeForce RTX 5060 Laptop GPU`
+- **Actual peak GPU memory**: **`401.55 MiB`** (`current = 78.63 MiB`)
 - **Saved artifacts**:
   - Best weights: `checkpoints/pretrain/best/model.weights.h5`
   - Latest weights: `checkpoints/pretrain/latest/model.weights.h5`
+  - Resumable TF checkpoint: `checkpoints/pretrain/resumable/` (`ckpt-1`, `resumable_state.json`)
   - Loss plot: `logs/pretrain_loss.png`
-  - Full step metrics: `logs/pretrain_metrics.json`
+  - Step metrics: `logs/pretrain_metrics.json`
 
-## 4. Observations & Limitations
+## 3. Observations & Limitations
 
-- Validation loss decreased monotonically from `8.7408` (random uniform entropy $\approx \ln 6000 = 8.6995$) to `6.7455` (~`0.90` epoch across `912,790` training tokens) with stable gradient norms and zero NaNs.
-- Because `200` updates cover less than one full pass over the training corpus, the model has learned initial token frequencies and local cryptography syntax, **not** fluent question answering. Longer pretraining (e.g., `1,500–2,500` updates) and SFT on human-verified Q&A pairs are required in GO 3 before coherent Q&A generation can be expected.
+- Validation loss improved steadily across all `400` updates (`8.7590 -> 6.2331`), confirming stable learning on the OOAD textbook corpus with zero NaNs or divergence.
+- Current model status remains **`pretrained_only_no_sft`** (experimental). Because `0` human-verified OOAD Q&A pairs exist (`data/training/qa_verified.jsonl` is empty), supervised fine-tuning has not been executed and generated text may still be incoherent.

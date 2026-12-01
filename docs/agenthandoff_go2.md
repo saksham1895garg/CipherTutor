@@ -1,4 +1,7 @@
-# CipherTutor AI — GO 2 Handoff Report
+> [!IMPORTANT]
+> **Legacy Migration Notice (2026-12-01):** This GO 2 handoff is preserved as a historical record of the legacy `CipherTutor AI` (Cryptography & Network Security) build. On `2026-12-01`, the workspace was audited and rebuilt cleanly into **OOAD Tutor AI** grounded solely in *Object-Oriented Modeling and Design with UML, 2nd Edition* by Michael Blaha & James Rumbaugh. See [README.md](../README.md), [PROJECT_STATE.md](../PROJECT_STATE.md), [DATASET_CARD.md](DATASET_CARD.md), and [TRAINING_REPORT.md](TRAINING_REPORT.md) for active OOAD artifacts. Legacy crypto checkpoints/data are archived in `backups/legacy_crypto_2026-12-01/`.
+
+# CipherTutor AI — GO 2 Handoff Report (Legacy Cryptography Phase)
 
 > **Status labels used throughout this document:**
 > - **VERIFIED**: Directly executed, measured, or tested in this session.

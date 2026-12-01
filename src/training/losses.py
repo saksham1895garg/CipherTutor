@@ -1,4 +1,4 @@
-"""Loss functions and learning rate schedule for CipherTutorGPT pretraining and SFT."""
+"""Loss functions and learning rate schedule for OOADTutorGPT pretraining and SFT."""
 
 import math
 import tensorflow as tf

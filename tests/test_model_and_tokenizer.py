@@ -1,12 +1,12 @@
-"""Automated validation suite for CipherTutorGPT architecture, masking, weight tying, and tokenizer."""
+"""Automated validation suite for OOADTutorGPT architecture, masking, weight tying, and tokenizer."""
 
 from pathlib import Path
 import numpy as np
 import pytest
 import tensorflow as tf
 
-from src.data.train_tokenizer import CipherTokenizer
-from src.model.language_model import CipherTutorGPT, build_ciphertutor_model
+from src.data.train_tokenizer import OOADTokenizer
+from src.model.language_model import OOADTutorGPT, build_ooad_tutor_model
 from src.training.losses import masked_sparse_cross_entropy
 from src.utils import configure_gpu, load_config, set_global_seed
 
@@ -20,11 +20,11 @@ def cfg():
 
 @pytest.fixture(scope="module")
 def model(cfg):
-    return build_ciphertutor_model(cfg)
+    return build_ooad_tutor_model(cfg)
 
 
 def test_1_model_instantiation(model):
-    assert isinstance(model, CipherTutorGPT)
+    assert isinstance(model, OOADTutorGPT)
     assert model.num_layers == 5
     assert model.num_heads == 4
     assert model.d_model == 256
@@ -58,7 +58,6 @@ def test_3_output_tensor_dimensions(model):
 
 
 def test_4_causal_masking(model):
-    # Changing future tokens at t >= 5 must NOT alter logits at positions 0..4.
     seq_a = np.array([[10, 25, 42, 77, 99, 120, 240, 360]], dtype=np.int32)
     seq_b = np.array([[10, 25, 42, 77, 99, 555, 888, 999]], dtype=np.int32)
 
@@ -66,12 +65,10 @@ def test_4_causal_masking(model):
     logits_b = model(tf.constant(seq_b), training=False).numpy()
 
     np.testing.assert_allclose(logits_a[:, :5, :], logits_b[:, :5, :], atol=1e-6, rtol=1e-6)
-    # Position 5 onward differs because inputs at 5..7 changed
     assert np.max(np.abs(logits_a[:, 5:, :] - logits_b[:, 5:, :])) > 1e-4
 
 
 def test_5_padding_and_loss_masking():
-    # Changing logits/targets where loss_mask == 0 must NOT change the loss.
     targets_1 = tf.constant([[5, 10, 15, 0]], dtype=tf.int32)
     targets_2 = tf.constant([[5, 10, 15, 19]], dtype=tf.int32)
     logits_1 = tf.random.normal((1, 4, 20), seed=1)
@@ -84,14 +81,12 @@ def test_5_padding_and_loss_masking():
 
 
 def test_6_weight_tying(model):
-    # Ensure only one vocabulary-sized weight matrix (6000 x 256) exists across trainable vars.
     vocab_sized_vars = [
         v for v in model.trainable_variables if tuple(v.shape) in ((6000, 256), (256, 6000))
     ]
     assert len(vocab_sized_vars) == 1
     assert vocab_sized_vars[0] is model.embedding.token_emb.embeddings
 
-    # Verify logits equal matmul(final_hidden, token_emb.embeddings^T)
     x = tf.constant([[2, 45, 120, 3]], dtype=tf.int32)
     h = model.embedding(x, training=False)
     for blk in model.blocks:
@@ -103,7 +98,7 @@ def test_6_weight_tying(model):
 
 
 def test_7_8_9_gradients_step_and_no_nan(cfg):
-    m = build_ciphertutor_model(cfg)
+    m = build_ooad_tutor_model(cfg)
     opt = tf.keras.optimizers.AdamW(learning_rate=3e-4, weight_decay=0.05)
     x = tf.random.uniform((2, 16), maxval=6000, dtype=tf.int32)
     y = tf.random.uniform((2, 16), maxval=6000, dtype=tf.int32)
@@ -125,14 +120,14 @@ def test_7_8_9_gradients_step_and_no_nan(cfg):
 
 
 def test_10_checkpoint_save_and_reload(tmp_path, cfg):
-    m1 = build_ciphertutor_model(cfg)
+    m1 = build_ooad_tutor_model(cfg)
     x = tf.constant([[2, 11, 22, 33, 3]], dtype=tf.int32)
     logits_before = m1(x, training=False).numpy()
 
     ckpt_path = tmp_path / "test_model.weights.h5"
     m1.save_weights(str(ckpt_path))
 
-    m2 = build_ciphertutor_model(cfg)
+    m2 = build_ooad_tutor_model(cfg)
     m2.load_weights(str(ckpt_path))
     logits_after = m2(x, training=False).numpy()
 
@@ -143,7 +138,7 @@ def test_10_checkpoint_save_and_reload(tmp_path, cfg):
 def test_11_tokenizer_encode_decode():
     tok_path = Path("tokenizer/tokenizer.model")
     assert tok_path.exists()
-    tok = CipherTokenizer(tok_path)
+    tok = OOADTokenizer(tok_path)
     assert tok.vocab_size == 6000
     assert tok.pad_id == 0
     assert tok.unk_id == 1
@@ -151,15 +146,16 @@ def test_11_tokenizer_encode_decode():
     assert tok.eos_id == 3
 
     for phrase in [
-        "AES",
-        "SubBytes",
-        "GF(2^8)",
-        "Diffie-Hellman",
-        "SHA-256",
-        "HMAC",
-        "X.509",
-        "RSA",
-        "elliptic curve cryptography",
+        "Object-oriented modeling",
+        "Encapsulation",
+        "Inheritance",
+        "Polymorphism",
+        "Class diagrams",
+        "State diagrams",
+        "Sequence diagrams",
+        "Aggregation",
+        "Use cases",
+        "Domain analysis",
     ]:
         ids = tok.encode(phrase)
         assert tok.unk_id not in ids

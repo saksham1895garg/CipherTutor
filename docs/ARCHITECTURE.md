@@ -1,6 +1,8 @@
-# CipherTutorGPT Architecture
+# OOAD Tutor AI (`OOADTutorGPT`) Architecture
 
-`CipherTutorGPT` is a small, educational, Pre-LayerNorm decoder-only Transformer implemented from scratch using `tf.keras.layers` and `tf.keras.Model`.
+**Subtitle:** An AI Learning Assistant for Object-Oriented Analysis and Design
+
+`OOADTutorGPT` is a small, educational, Pre-LayerNorm decoder-only Transformer implemented from scratch using `tf.keras.layers` and `tf.keras.Model`.
 
 ## Hyperparameters
 
